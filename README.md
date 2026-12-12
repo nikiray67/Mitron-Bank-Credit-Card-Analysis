@@ -1,9 +1,18 @@
+
 # Mitron Bank – Credit Card Launch Analysis
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Visualization-yellow)
-![DAX](https://img.shields.io/badge/DAX-Data%20Analysis-blue)
-![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Transformation-green)
-![SQL](https://img.shields.io/badge/SQL-Data%20Analysis-orange)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Visualization-yellow)](https://powerbi.microsoft.com/)
+[![DAX](https://img.shields.io/badge/DAX-Data%20Analysis-blue)](https://learn.microsoft.com/en-us/dax/)
+[![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Transformation-green)](https://learn.microsoft.com/en-us/power-query/)
+[![SQL](https://img.shields.io/badge/SQL-Data%20Analysis-orange)](https://www.mysql.com/)
+
+## 🚀 Live Interactive Dashboard
+
+**[👉 Click Here to Explore the Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2UwZTdjMjUtMjg5Mi00NTU4LWJlMWEtOGZiMThjMDI5Y2Q0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)**
+
+Explore the interactive dashboard to analyze customer spending patterns, payment behaviour, customer segments, city-level performance, and business recommendations.
+
+---
 
 ## 📌 Project Overview
 
@@ -117,6 +126,7 @@ DIVIDE(
 ## 🔍 Key Findings
 
 ### 1. Age
+
 Customers aged 25–45 contribute **74.21%** of total spending, making this the primary audience for the proposed card.
 
 ### 2. Payment Behaviour
@@ -167,6 +177,7 @@ Mumbai leads on both total spend and income utilization.
 Salaried IT employees drive the highest total spend; business owners hold the highest average income — two distinct dimensions of customer value.
 
 ### 6. Marital Status
+
 Married customers make up 78.4% of the base and contribute **80.81%** of spending, pointing to household-oriented categories.
 
 ### 7. Monthly Trend
@@ -217,6 +228,8 @@ The opportunity sits in the mass-market ₹40K–₹80K band, not the premium se
 ---
 
 ## 📊 Power BI Dashboard
+
+**[🔗 View Live Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2UwZTdjMjUtMjg5Mi00NTU4LWJlMWEtOGZiMThjMDI5Y2Q0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)**
 
 | Page | Contents |
 |---|---|
