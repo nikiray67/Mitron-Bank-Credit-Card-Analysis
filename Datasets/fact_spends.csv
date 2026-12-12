@@ -1,0 +1,4001 @@
+customer_id,month,category,payment_type,spend
+ATQCUS1371,July,Health & Wellness,Credit Card,1114
+ATQCUS0368,October,Groceries,Credit Card,1466
+ATQCUS0595,May,Health & Wellness,Credit Card,387
+ATQCUS0667,October,Electronics,Credit Card,1137
+ATQCUS3477,September,Bills,UPI,2102
+ATQCUS1972,October,Health & Wellness,UPI,243
+ATQCUS2843,June,Entertainment,Credit Card,268
+ATQCUS2634,August,Apparel,Debit Card,737
+ATQCUS2165,July,Food,UPI,506
+ATQCUS0908,September,Others,UPI,380
+ATQCUS1115,May,Food,UPI,361
+ATQCUS1279,August,Entertainment,Debit Card,443
+ATQCUS0108,September,Groceries,Credit Card,361
+ATQCUS3883,May,Groceries,Credit Card,56
+ATQCUS2594,October,Electronics,Credit Card,873
+ATQCUS0558,June,Apparel,Net Banking,51
+ATQCUS0650,August,Groceries,UPI,1273
+ATQCUS1019,August,Bills,Net Banking,555
+ATQCUS1521,October,Groceries,Net Banking,410
+ATQCUS2564,May,Health & Wellness,Debit Card,2158
+ATQCUS2867,August,Health & Wellness,Net Banking,463
+ATQCUS3551,August,Electronics,UPI,1104
+ATQCUS0700,May,Travel,Debit Card,245
+ATQCUS0829,September,Entertainment,UPI,405
+ATQCUS2026,July,Apparel,Credit Card,945
+ATQCUS0394,June,Travel,Credit Card,1573
+ATQCUS3907,August,Apparel,Credit Card,1079
+ATQCUS1524,August,Health & Wellness,UPI,706
+ATQCUS1515,July,Bills,Credit Card,1179
+ATQCUS0740,May,Bills,Credit Card,884
+ATQCUS2019,October,Apparel,Debit Card,928
+ATQCUS1665,May,Entertainment,Debit Card,407
+ATQCUS0699,July,Bills,UPI,806
+ATQCUS3174,September,Apparel,Credit Card,650
+ATQCUS0167,June,Food,UPI,608
+ATQCUS0627,May,Bills,UPI,1496
+ATQCUS3785,May,Food,Credit Card,365
+ATQCUS3915,August,Travel,UPI,1687
+ATQCUS2450,June,Health & Wellness,UPI,239
+ATQCUS3705,September,Electronics,Debit Card,617
+ATQCUS2847,July,Health & Wellness,Credit Card,1125
+ATQCUS2103,September,Food,UPI,1007
+ATQCUS1712,May,Electronics,Debit Card,464
+ATQCUS3368,July,Entertainment,UPI,1167
+ATQCUS1118,August,Apparel,Net Banking,115
+ATQCUS1744,June,Electronics,UPI,219
+ATQCUS3212,May,Bills,UPI,305
+ATQCUS2778,July,Electronics,UPI,329
+ATQCUS1564,July,Electronics,Net Banking,300
+ATQCUS1956,July,Health & Wellness,Net Banking,283
+ATQCUS1908,September,Travel,Debit Card,739
+ATQCUS2627,October,Food,Debit Card,517
+ATQCUS2795,September,Groceries,Credit Card,968
+ATQCUS1295,May,Bills,Debit Card,877
+ATQCUS3374,October,Electronics,Net Banking,161
+ATQCUS2917,September,Travel,Net Banking,213
+ATQCUS3265,June,Entertainment,Debit Card,1309
+ATQCUS2463,July,Bills,Net Banking,266
+ATQCUS1584,May,Apparel,Net Banking,68
+ATQCUS0112,July,Bills,Debit Card,245
+ATQCUS3997,September,Entertainment,Credit Card,187
+ATQCUS2483,August,Groceries,Debit Card,460
+ATQCUS0725,May,Apparel,Credit Card,89
+ATQCUS0166,June,Entertainment,UPI,628
+ATQCUS3756,May,Travel,UPI,357
+ATQCUS1621,October,Others,Net Banking,29
+ATQCUS2175,September,Groceries,Credit Card,1052
+ATQCUS0163,October,Health & Wellness,Credit Card,766
+ATQCUS2663,August,Electronics,UPI,385
+ATQCUS1462,June,Apparel,Credit Card,278
+ATQCUS2391,October,Food,Net Banking,83
+ATQCUS2921,July,Others,UPI,113
+ATQCUS1395,July,Apparel,Net Banking,40
+ATQCUS2964,August,Others,UPI,228
+ATQCUS3571,July,Travel,Credit Card,1390
+ATQCUS2711,October,Entertainment,Credit Card,253
+ATQCUS3759,October,Bills,Net Banking,106
+ATQCUS2362,May,Entertainment,Credit Card,290
+ATQCUS2037,October,Bills,UPI,102
+ATQCUS3441,June,Apparel,Debit Card,233
+ATQCUS0919,October,Food,Debit Card,922
+ATQCUS1386,July,Food,Net Banking,161
+ATQCUS2849,July,Food,UPI,203
+ATQCUS2489,July,Entertainment,Debit Card,89
+ATQCUS3451,August,Groceries,UPI,2776
+ATQCUS2590,July,Travel,Net Banking,197
+ATQCUS3726,September,Electronics,Debit Card,929
+ATQCUS0184,June,Entertainment,Credit Card,639
+ATQCUS1351,June,Health & Wellness,Credit Card,1093
+ATQCUS2298,August,Health & Wellness,UPI,1293
+ATQCUS2325,August,Electronics,Credit Card,896
+ATQCUS0669,May,Bills,Credit Card,937
+ATQCUS0321,August,Bills,Debit Card,2078
+ATQCUS1855,May,Travel,Debit Card,462
+ATQCUS1726,August,Groceries,UPI,1292
+ATQCUS3157,June,Entertainment,Net Banking,604
+ATQCUS0307,June,Health & Wellness,UPI,238
+ATQCUS0181,July,Entertainment,UPI,345
+ATQCUS2529,May,Travel,Net Banking,267
+ATQCUS2185,September,Food,Debit Card,470
+ATQCUS0712,July,Bills,Debit Card,574
+ATQCUS2152,August,Food,UPI,916
+ATQCUS1560,September,Food,Credit Card,539
+ATQCUS2860,October,Bills,Credit Card,563
+ATQCUS3566,May,Travel,UPI,589
+ATQCUS2377,June,Electronics,Debit Card,391
+ATQCUS2119,June,Electronics,Net Banking,172
+ATQCUS2672,May,Entertainment,Net Banking,36
+ATQCUS3696,September,Apparel,Credit Card,573
+ATQCUS1528,May,Electronics,Debit Card,898
+ATQCUS0269,August,Apparel,Credit Card,328
+ATQCUS1514,June,Entertainment,Net Banking,71
+ATQCUS2858,October,Others,Net Banking,63
+ATQCUS3218,September,Health & Wellness,UPI,310
+ATQCUS3732,May,Entertainment,Credit Card,463
+ATQCUS2137,May,Apparel,Credit Card,532
+ATQCUS2599,May,Travel,Credit Card,655
+ATQCUS2158,June,Electronics,Net Banking,149
+ATQCUS3991,August,Food,Credit Card,497
+ATQCUS2014,July,Health & Wellness,Credit Card,601
+ATQCUS2189,June,Bills,Debit Card,1342
+ATQCUS2479,September,Health & Wellness,UPI,1243
+ATQCUS0521,October,Bills,Net Banking,428
+ATQCUS1109,July,Apparel,UPI,154
+ATQCUS3192,May,Bills,Credit Card,193
+ATQCUS0689,August,Travel,Credit Card,1122
+ATQCUS3498,August,Health & Wellness,Debit Card,352
+ATQCUS0306,August,Food,UPI,345
+ATQCUS2938,May,Electronics,Net Banking,117
+ATQCUS2077,October,Others,Debit Card,39
+ATQCUS0142,September,Health & Wellness,UPI,565
+ATQCUS0868,July,Health & Wellness,Net Banking,93
+ATQCUS2498,September,Food,Net Banking,117
+ATQCUS1568,June,Entertainment,Debit Card,176
+ATQCUS3642,August,Entertainment,Net Banking,98
+ATQCUS2882,May,Apparel,Debit Card,280
+ATQCUS0448,June,Groceries,Net Banking,236
+ATQCUS3837,September,Others,UPI,424
+ATQCUS1934,August,Entertainment,Debit Card,242
+ATQCUS0085,August,Others,UPI,123
+ATQCUS1379,June,Others,Net Banking,69
+ATQCUS0323,September,Entertainment,Net Banking,245
+ATQCUS2422,August,Electronics,Net Banking,149
+ATQCUS1571,May,Apparel,Net Banking,55
+ATQCUS2355,October,Others,Debit Card,76
+ATQCUS1396,October,Food,Credit Card,400
+ATQCUS1022,June,Health & Wellness,UPI,765
+ATQCUS0889,September,Health & Wellness,Credit Card,534
+ATQCUS0641,October,Bills,Credit Card,1594
+ATQCUS2151,May,Food,Credit Card,690
+ATQCUS3204,October,Entertainment,Net Banking,514
+ATQCUS0341,October,Groceries,Net Banking,826
+ATQCUS3196,September,Health & Wellness,Debit Card,278
+ATQCUS2779,August,Entertainment,Net Banking,123
+ATQCUS1210,September,Health & Wellness,Net Banking,287
+ATQCUS1799,October,Bills,Credit Card,1873
+ATQCUS1125,September,Apparel,Credit Card,410
+ATQCUS2825,July,Health & Wellness,Credit Card,1194
+ATQCUS0422,July,Entertainment,Debit Card,173
+ATQCUS2864,September,Apparel,UPI,421
+ATQCUS1732,October,Apparel,Credit Card,149
+ATQCUS3235,June,Electronics,UPI,1031
+ATQCUS0316,May,Apparel,Credit Card,332
+ATQCUS3958,September,Apparel,Net Banking,122
+ATQCUS2204,August,Health & Wellness,Debit Card,1071
+ATQCUS1233,September,Health & Wellness,Credit Card,2705
+ATQCUS2682,August,Apparel,Debit Card,620
+ATQCUS1392,October,Entertainment,UPI,297
+ATQCUS0274,May,Travel,Credit Card,960
+ATQCUS0996,June,Travel,Credit Card,1090
+ATQCUS0016,June,Groceries,Net Banking,117
+ATQCUS2776,July,Bills,Credit Card,749
+ATQCUS2694,May,Bills,Debit Card,552
+ATQCUS2426,August,Electronics,Debit Card,253
+ATQCUS0693,August,Travel,Net Banking,157
+ATQCUS2100,September,Travel,Debit Card,1354
+ATQCUS1765,May,Groceries,Debit Card,481
+ATQCUS1148,September,Electronics,Debit Card,2068
+ATQCUS2619,May,Health & Wellness,UPI,1690
+ATQCUS2999,August,Bills,UPI,716
+ATQCUS0956,October,Food,Net Banking,189
+ATQCUS2048,July,Others,Debit Card,66
+ATQCUS1993,May,Food,UPI,203
+ATQCUS3200,July,Apparel,UPI,582
+ATQCUS2712,October,Groceries,UPI,492
+ATQCUS3193,October,Groceries,Net Banking,93
+ATQCUS0205,October,Others,Net Banking,60
+ATQCUS3493,June,Travel,Net Banking,137
+ATQCUS1729,August,Travel,Credit Card,1237
+ATQCUS1278,June,Apparel,Debit Card,209
+ATQCUS3345,August,Food,Credit Card,306
+ATQCUS2888,May,Entertainment,UPI,172
+ATQCUS1372,June,Food,Credit Card,658
+ATQCUS3342,May,Food,Net Banking,113
+ATQCUS1704,August,Health & Wellness,Net Banking,863
+ATQCUS1090,October,Travel,UPI,752
+ATQCUS0039,July,Electronics,Debit Card,522
+ATQCUS3902,July,Entertainment,Net Banking,194
+ATQCUS0702,October,Travel,Net Banking,213
+ATQCUS3731,July,Electronics,UPI,541
+ATQCUS1609,August,Entertainment,UPI,228
+ATQCUS2053,May,Health & Wellness,Credit Card,350
+ATQCUS1865,July,Apparel,UPI,171
+ATQCUS3568,September,Groceries,Debit Card,1176
+ATQCUS2218,June,Electronics,UPI,916
+ATQCUS1190,July,Bills,Net Banking,433
+ATQCUS0114,September,Apparel,UPI,421
+ATQCUS1666,August,Electronics,UPI,1121
+ATQCUS0579,August,Others,Debit Card,122
+ATQCUS0639,June,Groceries,Net Banking,358
+ATQCUS2819,July,Apparel,Net Banking,138
+ATQCUS3409,August,Food,Credit Card,714
+ATQCUS1654,September,Groceries,UPI,2282
+ATQCUS0037,June,Bills,UPI,143
+ATQCUS2773,May,Apparel,Debit Card,399
+ATQCUS2692,July,Food,Net Banking,165
+ATQCUS1834,July,Bills,Credit Card,1305
+ATQCUS1027,June,Travel,UPI,620
+ATQCUS2447,August,Groceries,Net Banking,84
+ATQCUS0489,September,Bills,Debit Card,3220
+ATQCUS0471,June,Food,Net Banking,234
+ATQCUS2461,September,Entertainment,UPI,482
+ATQCUS0775,June,Food,Credit Card,1076
+ATQCUS2925,September,Food,Credit Card,420
+ATQCUS0257,June,Entertainment,UPI,386
+ATQCUS1487,August,Groceries,Credit Card,776
+ATQCUS1640,September,Entertainment,Net Banking,138
+ATQCUS2767,October,Travel,Debit Card,392
+ATQCUS1287,August,Bills,UPI,2240
+ATQCUS0611,October,Bills,Net Banking,463
+ATQCUS0672,May,Apparel,UPI,77
+ATQCUS1021,August,Groceries,Debit Card,1517
+ATQCUS2541,September,Food,Credit Card,1388
+ATQCUS1852,June,Electronics,UPI,392
+ATQCUS1873,July,Travel,Credit Card,650
+ATQCUS2309,September,Apparel,UPI,388
+ATQCUS2392,July,Travel,Debit Card,217
+ATQCUS3941,July,Groceries,UPI,1185
+ATQCUS1029,July,Travel,UPI,780
+ATQCUS0025,August,Others,Credit Card,157
+ATQCUS1602,July,Others,UPI,98
+ATQCUS3957,August,Entertainment,Net Banking,64
+ATQCUS1384,October,Travel,Net Banking,184
+ATQCUS1048,May,Bills,Debit Card,1213
+ATQCUS0759,June,Food,UPI,194
+ATQCUS2303,September,Health & Wellness,Credit Card,2442
+ATQCUS3681,June,Others,Net Banking,57
+ATQCUS0946,July,Apparel,Net Banking,116
+ATQCUS3352,September,Travel,Debit Card,180
+ATQCUS0127,July,Food,UPI,989
+ATQCUS2684,September,Travel,UPI,1292
+ATQCUS2637,June,Electronics,UPI,1013
+ATQCUS0792,June,Entertainment,Net Banking,115
+ATQCUS1662,September,Groceries,Credit Card,3163
+ATQCUS1025,October,Travel,Net Banking,145
+ATQCUS2982,July,Electronics,Debit Card,330
+ATQCUS1133,June,Others,UPI,191
+ATQCUS3764,July,Entertainment,Net Banking,291
+ATQCUS3865,July,Electronics,Debit Card,195
+ATQCUS0283,May,Groceries,Debit Card,696
+ATQCUS1231,May,Health & Wellness,UPI,692
+ATQCUS0453,May,Travel,Credit Card,1071
+ATQCUS2351,May,Food,UPI,293
+ATQCUS1355,September,Groceries,Credit Card,1950
+ATQCUS3467,August,Groceries,Credit Card,2082
+ATQCUS2562,August,Groceries,Net Banking,633
+ATQCUS1764,September,Health & Wellness,Debit Card,948
+ATQCUS1694,May,Others,UPI,147
+ATQCUS2003,October,Travel,Debit Card,265
+ATQCUS2478,May,Electronics,UPI,463
+ATQCUS2697,October,Bills,Net Banking,279
+ATQCUS2949,June,Electronics,Net Banking,103
+ATQCUS3509,June,Groceries,Credit Card,2719
+ATQCUS2768,September,Apparel,Debit Card,436
+ATQCUS2880,September,Entertainment,UPI,98
+ATQCUS2231,June,Groceries,Debit Card,456
+ATQCUS1224,May,Apparel,Debit Card,223
+ATQCUS3916,August,Food,Debit Card,597
+ATQCUS0674,May,Bills,UPI,498
+ATQCUS1936,September,Bills,UPI,1043
+ATQCUS3849,October,Electronics,Credit Card,657
+ATQCUS1885,October,Apparel,Net Banking,110
+ATQCUS3540,June,Apparel,Debit Card,199
+ATQCUS2664,August,Apparel,Credit Card,818
+ATQCUS3917,June,Travel,UPI,1211
+ATQCUS2611,June,Food,Credit Card,682
+ATQCUS1881,August,Others,UPI,69
+ATQCUS3480,May,Groceries,Debit Card,994
+ATQCUS0731,May,Apparel,Net Banking,21
+ATQCUS2385,August,Health & Wellness,UPI,808
+ATQCUS0615,July,Groceries,Credit Card,2474
+ATQCUS2411,September,Entertainment,Net Banking,58
+ATQCUS3405,October,Bills,Debit Card,200
+ATQCUS0423,June,Groceries,Credit Card,1071
+ATQCUS2607,October,Health & Wellness,Credit Card,2734
+ATQCUS3811,May,Electronics,Credit Card,509
+ATQCUS2690,September,Others,Debit Card,324
+ATQCUS1271,June,Groceries,UPI,1030
+ATQCUS1192,September,Apparel,UPI,140
+ATQCUS0494,August,Food,Net Banking,105
+ATQCUS2798,September,Health & Wellness,Credit Card,4128
+ATQCUS2954,June,Travel,Credit Card,498
+ATQCUS2589,May,Others,UPI,125
+ATQCUS2516,September,Apparel,Net Banking,74
+ATQCUS0118,May,Entertainment,UPI,1065
+ATQCUS3545,May,Food,Credit Card,341
+ATQCUS0884,July,Bills,Credit Card,1616
+ATQCUS0879,October,Health & Wellness,Debit Card,124
+ATQCUS1442,August,Travel,Debit Card,705
+ATQCUS2224,September,Travel,Credit Card,1313
+ATQCUS0728,May,Others,Credit Card,86
+ATQCUS1974,September,Travel,Net Banking,473
+ATQCUS3034,July,Others,Credit Card,240
+ATQCUS2335,September,Apparel,Net Banking,186
+ATQCUS1203,August,Food,UPI,310
+ATQCUS0774,September,Bills,Debit Card,1967
+ATQCUS1345,October,Health & Wellness,Debit Card,612
+ATQCUS0538,September,Groceries,Debit Card,1634
+ATQCUS2974,July,Apparel,Credit Card,1090
+ATQCUS2192,October,Health & Wellness,Credit Card,3268
+ATQCUS3691,June,Food,UPI,490
+ATQCUS1420,July,Others,Net Banking,47
+ATQCUS1445,October,Food,Credit Card,539
+ATQCUS1474,June,Electronics,Debit Card,519
+ATQCUS1382,June,Groceries,UPI,1122
+ATQCUS2073,June,Entertainment,Credit Card,828
+ATQCUS3844,August,Apparel,UPI,1708
+ATQCUS0057,October,Entertainment,Debit Card,768
+ATQCUS2793,May,Others,Net Banking,78
+ATQCUS0286,October,Others,Credit Card,132
+ATQCUS2803,October,Travel,Net Banking,232
+ATQCUS3063,June,Health & Wellness,Credit Card,1351
+ATQCUS0160,June,Health & Wellness,Credit Card,1166
+ATQCUS0367,May,Travel,Debit Card,273
+ATQCUS2790,August,Travel,Credit Card,1529
+ATQCUS0043,August,Electronics,UPI,2041
+ATQCUS3546,September,Apparel,Net Banking,103
+ATQCUS0385,October,Apparel,UPI,117
+ATQCUS3666,October,Food,Net Banking,206
+ATQCUS1874,October,Travel,Net Banking,425
+ATQCUS1211,July,Health & Wellness,Net Banking,170
+ATQCUS1424,June,Electronics,Credit Card,777
+ATQCUS3931,July,Travel,Debit Card,709
+ATQCUS2666,May,Entertainment,UPI,117
+ATQCUS1495,May,Others,UPI,78
+ATQCUS3950,May,Bills,Debit Card,344
+ATQCUS1678,September,Electronics,UPI,954
+ATQCUS2193,August,Groceries,Credit Card,2174
+ATQCUS0300,June,Groceries,Net Banking,330
+ATQCUS2845,October,Entertainment,Debit Card,73
+ATQCUS0278,August,Food,Net Banking,68
+ATQCUS1596,August,Bills,Debit Card,1690
+ATQCUS1544,August,Bills,Credit Card,3707
+ATQCUS0619,May,Health & Wellness,Net Banking,106
+ATQCUS3317,May,Apparel,Net Banking,178
+ATQCUS3648,May,Apparel,UPI,198
+ATQCUS1960,October,Bills,Debit Card,1735
+ATQCUS3614,September,Electronics,UPI,797
+ATQCUS2905,May,Groceries,Credit Card,1026
+ATQCUS0158,July,Electronics,Debit Card,1344
+ATQCUS1475,June,Entertainment,Net Banking,85
+ATQCUS2701,June,Others,Credit Card,197
+ATQCUS3457,June,Food,Credit Card,882
+ATQCUS0012,August,Entertainment,Credit Card,2823
+ATQCUS1854,September,Health & Wellness,Credit Card,1334
+ATQCUS3328,October,Travel,UPI,298
+ATQCUS1949,May,Apparel,UPI,34
+ATQCUS0664,June,Entertainment,Credit Card,419
+ATQCUS1607,September,Food,Credit Card,407
+ATQCUS2115,June,Food,Net Banking,211
+ATQCUS3537,August,Food,UPI,1054
+ATQCUS2643,June,Travel,Debit Card,582
+ATQCUS2504,October,Others,Net Banking,29
+ATQCUS0455,October,Entertainment,Credit Card,579
+ATQCUS2261,September,Apparel,Credit Card,981
+ATQCUS1950,May,Health & Wellness,Debit Card,215
+ATQCUS2476,May,Others,Net Banking,41
+ATQCUS1081,August,Groceries,UPI,3012
+ATQCUS1668,May,Others,UPI,208
+ATQCUS0064,July,Others,Credit Card,263
+ATQCUS0019,August,Health & Wellness,Credit Card,314
+ATQCUS1039,August,Bills,Debit Card,2235
+ATQCUS2799,May,Others,Credit Card,302
+ATQCUS3395,May,Apparel,Debit Card,176
+ATQCUS0218,August,Groceries,UPI,2321
+ATQCUS0668,October,Groceries,Net Banking,236
+ATQCUS3331,August,Electronics,UPI,1301
+ATQCUS2708,September,Food,Debit Card,488
+ATQCUS3870,June,Electronics,UPI,320
+ATQCUS1323,July,Bills,Net Banking,333
+ATQCUS1763,June,Groceries,Credit Card,702
+ATQCUS3682,October,Health & Wellness,Net Banking,220
+ATQCUS2035,July,Electronics,Credit Card,335
+ATQCUS1473,July,Electronics,UPI,428
+ATQCUS0945,May,Health & Wellness,UPI,851
+ATQCUS1083,July,Groceries,Credit Card,1644
+ATQCUS3798,October,Apparel,Debit Card,626
+ATQCUS2496,August,Entertainment,Debit Card,132
+ATQCUS2653,June,Apparel,Credit Card,686
+ATQCUS2418,July,Health & Wellness,UPI,303
+ATQCUS3878,June,Groceries,Net Banking,29
+ATQCUS1466,September,Food,Net Banking,120
+ATQCUS0113,June,Electronics,Debit Card,356
+ATQCUS3420,October,Travel,Net Banking,98
+ATQCUS0539,July,Apparel,Net Banking,63
+ATQCUS3927,October,Apparel,Credit Card,803
+ATQCUS0891,July,Entertainment,Debit Card,668
+ATQCUS0652,August,Health & Wellness,Credit Card,285
+ATQCUS0468,September,Others,Debit Card,249
+ATQCUS0860,October,Food,UPI,357
+ATQCUS1819,July,Apparel,Debit Card,185
+ATQCUS0502,August,Entertainment,Debit Card,185
+ATQCUS3819,June,Apparel,Credit Card,1744
+ATQCUS0162,September,Health & Wellness,UPI,779
+ATQCUS0686,October,Apparel,Net Banking,49
+ATQCUS2884,May,Others,Credit Card,126
+ATQCUS0678,June,Others,UPI,92
+ATQCUS2801,July,Travel,UPI,461
+ATQCUS2636,May,Bills,Debit Card,1131
+ATQCUS3269,July,Bills,Credit Card,271
+ATQCUS3108,October,Bills,Credit Card,718
+ATQCUS1588,June,Entertainment,UPI,355
+ATQCUS0365,August,Others,Credit Card,337
+ATQCUS3638,May,Electronics,Net Banking,144
+ATQCUS1895,October,Apparel,Credit Card,156
+ATQCUS2648,June,Travel,Debit Card,834
+ATQCUS0031,August,Others,Debit Card,126
+ATQCUS0642,July,Health & Wellness,Credit Card,298
+ATQCUS0881,July,Electronics,UPI,627
+ATQCUS0509,August,Apparel,Debit Card,136
+ATQCUS3626,June,Others,Debit Card,52
+ATQCUS3588,September,Travel,UPI,499
+ATQCUS2511,September,Apparel,Debit Card,275
+ATQCUS2163,July,Apparel,Debit Card,283
+ATQCUS1174,June,Apparel,Net Banking,56
+ATQCUS0013,July,Food,UPI,1419
+ATQCUS0054,October,Bills,UPI,302
+ATQCUS3995,July,Bills,Credit Card,1050
+ATQCUS0288,June,Electronics,UPI,1366
+ATQCUS1711,May,Groceries,Credit Card,1076
+ATQCUS1809,June,Entertainment,UPI,126
+ATQCUS0028,June,Groceries,UPI,960
+ATQCUS3071,October,Food,UPI,327
+ATQCUS3152,May,Electronics,Debit Card,672
+ATQCUS1576,October,Others,Net Banking,34
+ATQCUS0084,May,Food,Net Banking,86
+ATQCUS3318,August,Groceries,Debit Card,818
+ATQCUS1643,June,Health & Wellness,Net Banking,134
+ATQCUS1283,May,Electronics,Debit Card,812
+ATQCUS0034,September,Others,Debit Card,114
+ATQCUS3429,July,Apparel,UPI,329
+ATQCUS1946,September,Travel,Credit Card,896
+ATQCUS3858,June,Groceries,UPI,231
+ATQCUS0803,May,Bills,UPI,493
+ATQCUS0529,September,Bills,UPI,2384
+ATQCUS1717,May,Food,Debit Card,219
+ATQCUS1139,June,Bills,Net Banking,527
+ATQCUS2286,October,Bills,Net Banking,404
+ATQCUS0128,June,Food,Net Banking,244
+ATQCUS0336,October,Groceries,Credit Card,2740
+ATQCUS2006,July,Others,Debit Card,208
+ATQCUS1076,September,Apparel,Net Banking,244
+ATQCUS1939,August,Travel,Net Banking,412
+ATQCUS2407,August,Others,Net Banking,29
+ATQCUS3356,May,Others,UPI,90
+ATQCUS3198,August,Entertainment,Debit Card,1110
+ATQCUS3050,May,Entertainment,Net Banking,128
+ATQCUS2994,July,Food,Net Banking,294
+ATQCUS0738,July,Apparel,Debit Card,37
+ATQCUS3923,June,Groceries,Net Banking,206
+ATQCUS0697,June,Health & Wellness,Credit Card,355
+ATQCUS3089,September,Entertainment,Net Banking,149
+ATQCUS3496,September,Apparel,Debit Card,94
+ATQCUS1776,September,Entertainment,Net Banking,250
+ATQCUS1835,May,Bills,Credit Card,1350
+ATQCUS0612,May,Apparel,Credit Card,163
+ATQCUS2605,June,Bills,Net Banking,485
+ATQCUS1709,September,Apparel,Debit Card,202
+ATQCUS0635,October,Others,UPI,105
+ATQCUS1266,July,Apparel,UPI,98
+ATQCUS0545,July,Electronics,Net Banking,297
+ATQCUS3653,September,Bills,Net Banking,533
+ATQCUS1246,October,Travel,Credit Card,1642
+ATQCUS1546,August,Entertainment,Credit Card,800
+ATQCUS0276,October,Health & Wellness,Net Banking,77
+ATQCUS0254,August,Travel,Credit Card,1549
+ATQCUS3183,August,Apparel,Credit Card,546
+ATQCUS3248,August,Health & Wellness,UPI,206
+ATQCUS0831,August,Others,Debit Card,153
+ATQCUS1963,June,Apparel,Net Banking,172
+ATQCUS3256,October,Travel,Debit Card,299
+ATQCUS0395,August,Groceries,Debit Card,1279
+ATQCUS1540,August,Groceries,Credit Card,2120
+ATQCUS2621,July,Food,Credit Card,464
+ATQCUS3775,October,Others,Credit Card,92
+ATQCUS0848,August,Health & Wellness,Debit Card,266
+ATQCUS3298,August,Health & Wellness,Debit Card,264
+ATQCUS0063,June,Electronics,UPI,1469
+ATQCUS3873,May,Health & Wellness,Debit Card,387
+ATQCUS0563,September,Others,Debit Card,86
+ATQCUS0090,July,Food,Debit Card,452
+ATQCUS3701,October,Others,Debit Card,130
+ATQCUS2769,October,Apparel,Net Banking,168
+ATQCUS2814,September,Groceries,Debit Card,1314
+ATQCUS3664,August,Travel,Debit Card,868
+ATQCUS1734,July,Entertainment,UPI,260
+ATQCUS0556,August,Bills,Net Banking,313
+ATQCUS0914,September,Food,Credit Card,1527
+ATQCUS1160,July,Groceries,UPI,1346
+ATQCUS0333,September,Groceries,Credit Card,3912
+ATQCUS3659,May,Travel,Net Banking,216
+ATQCUS0022,August,Travel,Net Banking,105
+ATQCUS1923,October,Bills,UPI,545
+ATQCUS1164,October,Health & Wellness,UPI,791
+ATQCUS2331,October,Bills,Credit Card,889
+ATQCUS1293,October,Bills,UPI,1077
+ATQCUS1971,May,Electronics,Debit Card,311
+ATQCUS2132,October,Health & Wellness,Debit Card,611
+ATQCUS1774,July,Travel,UPI,308
+ATQCUS3226,May,Bills,UPI,204
+ATQCUS1891,June,Apparel,Debit Card,189
+ATQCUS1586,July,Entertainment,Credit Card,498
+ATQCUS0074,July,Health & Wellness,Debit Card,315
+ATQCUS1094,May,Travel,Debit Card,561
+ATQCUS0675,May,Food,Net Banking,49
+ATQCUS2078,September,Others,Credit Card,62
+ATQCUS2170,August,Bills,Net Banking,260
+ATQCUS3640,May,Health & Wellness,UPI,182
+ATQCUS2985,May,Groceries,Debit Card,348
+ATQCUS3550,June,Apparel,Debit Card,121
+ATQCUS1028,October,Groceries,UPI,1198
+ATQCUS3348,July,Electronics,Credit Card,819
+ATQCUS2940,October,Apparel,Debit Card,687
+ATQCUS3271,May,Apparel,Credit Card,372
+ATQCUS1840,May,Health & Wellness,UPI,183
+ATQCUS2477,August,Health & Wellness,UPI,1111
+ATQCUS2771,October,Bills,UPI,915
+ATQCUS2308,June,Groceries,Debit Card,368
+ATQCUS0607,June,Food,Net Banking,78
+ATQCUS0206,June,Travel,Net Banking,119
+ATQCUS3688,October,Health & Wellness,Net Banking,192
+ATQCUS3492,May,Apparel,Credit Card,132
+ATQCUS2055,May,Health & Wellness,UPI,197
+ATQCUS2000,June,Health & Wellness,Debit Card,279
+ATQCUS2120,May,Bills,Credit Card,1354
+ATQCUS1331,August,Bills,Net Banking,441
+ATQCUS2240,September,Food,Debit Card,263
+ATQCUS2766,September,Bills,Net Banking,287
+ATQCUS1284,October,Apparel,UPI,178
+ATQCUS3153,May,Travel,Net Banking,96
+ATQCUS3222,June,Apparel,Debit Card,365
+ATQCUS2649,October,Apparel,UPI,633
+ATQCUS0636,June,Groceries,Credit Card,2040
+ATQCUS1406,June,Food,UPI,401
+ATQCUS3942,July,Health & Wellness,Net Banking,258
+ATQCUS2281,May,Electronics,Debit Card,372
+ATQCUS2043,May,Others,Credit Card,265
+ATQCUS1615,October,Health & Wellness,Credit Card,531
+ATQCUS2465,September,Travel,Net Banking,299
+ATQCUS3073,October,Apparel,Net Banking,375
+ATQCUS2532,September,Travel,UPI,1031
+ATQCUS2866,October,Entertainment,UPI,113
+ATQCUS1033,September,Groceries,Debit Card,1635
+ATQCUS1858,October,Entertainment,Debit Card,345
+ATQCUS3511,June,Travel,Debit Card,581
+ATQCUS0362,August,Bills,Net Banking,380
+ATQCUS1907,June,Others,UPI,156
+ATQCUS0050,June,Food,Net Banking,167
+ATQCUS1010,May,Health & Wellness,Net Banking,266
+ATQCUS3086,July,Groceries,Debit Card,413
+ATQCUS0755,June,Groceries,UPI,694
+ATQCUS0099,July,Travel,Credit Card,151
+ATQCUS3423,August,Travel,Credit Card,228
+ATQCUS1969,September,Apparel,Debit Card,226
+ATQCUS0594,July,Others,UPI,69
+ATQCUS0806,September,Others,Credit Card,221
+ATQCUS1013,May,Apparel,Net Banking,91
+ATQCUS3655,May,Entertainment,Net Banking,76
+ATQCUS0917,May,Apparel,Credit Card,266
+ATQCUS3390,July,Health & Wellness,Net Banking,99
+ATQCUS3024,October,Groceries,UPI,422
+ATQCUS3960,May,Travel,Net Banking,314
+ATQCUS3422,October,Food,Debit Card,567
+ATQCUS2125,May,Bills,Debit Card,533
+ATQCUS0311,May,Entertainment,Net Banking,52
+ATQCUS1184,June,Others,Debit Card,137
+ATQCUS3948,September,Bills,UPI,2432
+ATQCUS3683,May,Travel,Debit Card,281
+ATQCUS0616,September,Groceries,Debit Card,1527
+ATQCUS0621,June,Others,Debit Card,81
+ATQCUS0264,August,Others,Net Banking,43
+ATQCUS0068,October,Health & Wellness,Net Banking,133
+ATQCUS1690,July,Apparel,Debit Card,136
+ATQCUS3369,July,Groceries,Debit Card,195
+ATQCUS0825,May,Entertainment,Net Banking,91
+ATQCUS3458,August,Bills,Debit Card,2100
+ATQCUS3388,June,Travel,Credit Card,146
+ATQCUS0035,May,Entertainment,Net Banking,325
+ATQCUS3308,May,Others,Debit Card,94
+ATQCUS1309,October,Bills,Debit Card,1004
+ATQCUS3609,August,Travel,UPI,777
+ATQCUS3739,May,Electronics,Credit Card,1072
+ATQCUS1496,July,Health & Wellness,Debit Card,425
+ATQCUS3832,May,Food,Debit Card,264
+ATQCUS3838,September,Travel,Net Banking,158
+ATQCUS3657,May,Food,Net Banking,115
+ATQCUS1346,September,Food,Debit Card,688
+ATQCUS0520,October,Electronics,Net Banking,361
+ATQCUS2188,October,Health & Wellness,Credit Card,2419
+ATQCUS1795,June,Electronics,Debit Card,483
+ATQCUS1525,August,Electronics,Debit Card,1841
+ATQCUS2348,May,Travel,Credit Card,936
+ATQCUS1036,July,Entertainment,UPI,276
+ATQCUS2693,August,Travel,UPI,641
+ATQCUS3424,June,Health & Wellness,Net Banking,54
+ATQCUS3685,July,Groceries,Debit Card,1389
+ATQCUS1339,May,Food,Credit Card,371
+ATQCUS0332,July,Travel,Debit Card,563
+ATQCUS1253,August,Apparel,UPI,128
+ATQCUS0396,August,Groceries,Debit Card,1301
+ATQCUS1693,August,Apparel,UPI,186
+ATQCUS0505,July,Apparel,UPI,75
+ATQCUS1306,June,Apparel,Debit Card,194
+ATQCUS2195,September,Travel,Credit Card,4600
+ATQCUS3478,May,Bills,Debit Card,1133
+ATQCUS2274,August,Apparel,Credit Card,1069
+ATQCUS1054,August,Travel,Debit Card,672
+ATQCUS3516,September,Bills,UPI,1974
+ATQCUS1597,August,Others,Debit Card,282
+ATQCUS1890,September,Health & Wellness,Net Banking,372
+ATQCUS2978,October,Bills,Debit Card,701
+ATQCUS1808,September,Groceries,Debit Card,1348
+ATQCUS3438,May,Others,UPI,56
+ATQCUS2339,June,Bills,Net Banking,136
+ATQCUS2853,October,Electronics,Net Banking,132
+ATQCUS0030,May,Food,Net Banking,109
+ATQCUS0021,August,Apparel,Debit Card,427
+ATQCUS1836,September,Food,Net Banking,236
+ATQCUS1177,July,Health & Wellness,UPI,717
+ATQCUS1265,May,Apparel,Net Banking,40
+ATQCUS2900,June,Apparel,UPI,381
+ATQCUS3523,September,Others,Net Banking,114
+ATQCUS2457,August,Electronics,Debit Card,289
+ATQCUS2593,September,Apparel,Net Banking,144
+ATQCUS0457,September,Travel,Debit Card,448
+ATQCUS0020,May,Entertainment,Net Banking,246
+ATQCUS1322,May,Groceries,Net Banking,232
+ATQCUS0122,September,Food,Net Banking,109
+ATQCUS0981,June,Apparel,UPI,214
+ATQCUS3533,October,Others,Credit Card,252
+ATQCUS2356,September,Apparel,UPI,583
+ATQCUS1430,September,Travel,Net Banking,121
+ATQCUS2527,July,Travel,UPI,1140
+ATQCUS3564,October,Groceries,UPI,1722
+ATQCUS2371,July,Health & Wellness,Credit Card,1384
+ATQCUS3216,October,Entertainment,UPI,1831
+ATQCUS2133,October,Entertainment,Debit Card,100
+ATQCUS0483,June,Health & Wellness,Credit Card,1152
+ATQCUS0318,September,Entertainment,Net Banking,241
+ATQCUS3527,May,Travel,Debit Card,375
+ATQCUS0514,October,Health & Wellness,UPI,190
+ATQCUS3595,October,Entertainment,Credit Card,488
+ATQCUS3632,July,Apparel,Net Banking,72
+ATQCUS3300,June,Apparel,Credit Card,370
+ATQCUS0378,July,Apparel,UPI,92
+ATQCUS2015,June,Travel,Net Banking,89
+ATQCUS0856,October,Others,Net Banking,39
+ATQCUS2352,June,Entertainment,UPI,335
+ATQCUS3005,June,Electronics,Net Banking,119
+ATQCUS3278,May,Electronics,Debit Card,390
+ATQCUS0971,August,Travel,Credit Card,1322
+ATQCUS3547,September,Electronics,Debit Card,477
+ATQCUS2088,June,Travel,Credit Card,2519
+ATQCUS1044,June,Apparel,Net Banking,95
+ATQCUS3793,September,Groceries,Debit Card,140
+ATQCUS1896,August,Travel,Credit Card,940
+ATQCUS2239,October,Food,Net Banking,90
+ATQCUS2387,October,Health & Wellness,Debit Card,507
+ATQCUS1119,July,Apparel,Credit Card,259
+ATQCUS0570,May,Entertainment,Debit Card,167
+ATQCUS1859,September,Groceries,Net Banking,1571
+ATQCUS0495,May,Travel,UPI,587
+ATQCUS0223,May,Bills,Net Banking,452
+ATQCUS2018,May,Entertainment,Credit Card,553
+ATQCUS2172,September,Electronics,Credit Card,1188
+ATQCUS0709,October,Entertainment,Net Banking,76
+ATQCUS0414,September,Travel,UPI,1054
+ATQCUS3678,October,Apparel,Net Banking,119
+ATQCUS3470,August,Food,Net Banking,204
+ATQCUS3922,September,Health & Wellness,Credit Card,4878
+ATQCUS3541,August,Health & Wellness,Debit Card,613
+ATQCUS3293,October,Apparel,Debit Card,247
+ATQCUS2128,May,Electronics,UPI,467
+ATQCUS1107,August,Health & Wellness,Credit Card,1253
+ATQCUS3970,May,Travel,Net Banking,132
+ATQCUS2569,July,Apparel,UPI,635
+ATQCUS2409,August,Health & Wellness,Debit Card,418
+ATQCUS0420,August,Travel,Credit Card,1066
+ATQCUS0490,September,Travel,Debit Card,784
+ATQCUS3560,October,Travel,Credit Card,765
+ATQCUS1249,September,Food,Credit Card,1367
+ATQCUS0360,October,Groceries,UPI,2335
+ATQCUS3141,May,Travel,Debit Card,208
+ATQCUS1882,May,Bills,Credit Card,841
+ATQCUS1235,August,Groceries,Credit Card,3128
+ATQCUS2436,May,Apparel,Debit Card,127
+ATQCUS2139,October,Bills,Debit Card,465
+ATQCUS1312,May,Electronics,Net Banking,231
+ATQCUS1877,June,Others,Net Banking,62
+ATQCUS1932,May,Apparel,Debit Card,109
+ATQCUS3391,October,Bills,UPI,316
+ATQCUS0400,June,Groceries,UPI,1751
+ATQCUS3920,October,Entertainment,Debit Card,412
+ATQCUS2011,June,Bills,Credit Card,246
+ATQCUS2310,May,Entertainment,UPI,216
+ATQCUS0985,October,Electronics,Net Banking,255
+ATQCUS2136,October,Others,Debit Card,137
+ATQCUS2089,May,Travel,UPI,1009
+ATQCUS1053,August,Apparel,Net Banking,73
+ATQCUS2961,October,Food,Net Banking,115
+ATQCUS2020,August,Apparel,Debit Card,1285
+ATQCUS2024,May,Others,Debit Card,51
+ATQCUS1071,September,Health & Wellness,Net Banking,732
+ATQCUS0753,October,Travel,Debit Card,271
+ATQCUS3004,September,Health & Wellness,Net Banking,894
+ATQCUS1761,September,Travel,UPI,1272
+ATQCUS1999,June,Groceries,Debit Card,823
+ATQCUS1600,June,Apparel,UPI,162
+ATQCUS0282,October,Electronics,Net Banking,391
+ATQCUS3539,May,Groceries,Debit Card,1704
+ATQCUS0421,October,Bills,Net Banking,308
+ATQCUS1599,July,Health & Wellness,Net Banking,194
+ATQCUS0100,October,Health & Wellness,UPI,223
+ATQCUS2787,June,Groceries,UPI,717
+ATQCUS3175,June,Entertainment,UPI,1430
+ATQCUS2513,June,Groceries,Credit Card,764
+ATQCUS2907,October,Bills,Credit Card,1326
+ATQCUS2368,May,Groceries,Debit Card,262
+ATQCUS0088,October,Food,UPI,1144
+ATQCUS1064,July,Bills,Net Banking,362
+ATQCUS2169,July,Food,UPI,373
+ATQCUS3006,September,Electronics,UPI,213
+ATQCUS0314,October,Food,Net Banking,89
+ATQCUS1741,October,Others,Debit Card,93
+ATQCUS1468,June,Travel,Net Banking,79
+ATQCUS0240,July,Travel,Net Banking,338
+ATQCUS2951,September,Health & Wellness,Credit Card,1611
+ATQCUS0618,October,Others,UPI,189
+ATQCUS3401,May,Electronics,Net Banking,89
+ATQCUS2256,August,Others,Net Banking,44
+ATQCUS0004,October,Food,UPI,1124
+ATQCUS3363,October,Others,Credit Card,116
+ATQCUS1676,July,Groceries,UPI,802
+ATQCUS1376,May,Bills,Credit Card,2150
+ATQCUS1441,September,Groceries,Credit Card,1942
+ATQCUS2439,October,Apparel,Credit Card,308
+ATQCUS0062,October,Travel,UPI,169
+ATQCUS0876,October,Entertainment,Debit Card,134
+ATQCUS1802,October,Health & Wellness,Net Banking,344
+ATQCUS2131,September,Travel,Net Banking,179
+ATQCUS2713,August,Others,UPI,447
+ATQCUS0401,July,Bills,Debit Card,1067
+ATQCUS0245,October,Entertainment,Net Banking,133
+ATQCUS3099,August,Health & Wellness,UPI,1123
+ATQCUS3220,August,Bills,UPI,309
+ATQCUS0613,July,Others,UPI,192
+ATQCUS3780,June,Groceries,UPI,204
+ATQCUS1682,October,Bills,Net Banking,1025
+ATQCUS1947,June,Health & Wellness,UPI,270
+ATQCUS2161,May,Health & Wellness,Debit Card,403
+ATQCUS3326,August,Entertainment,Debit Card,613
+ATQCUS3505,June,Bills,UPI,2693
+ATQCUS3711,September,Apparel,Credit Card,528
+ATQCUS0003,October,Travel,Debit Card,349
+ATQCUS0836,August,Health & Wellness,Net Banking,120
+ATQCUS0116,October,Electronics,UPI,869
+ATQCUS1830,May,Apparel,Credit Card,483
+ATQCUS3803,June,Others,UPI,103
+ATQCUS3260,July,Bills,Credit Card,575
+ATQCUS0430,July,Electronics,UPI,1080
+ATQCUS3110,May,Electronics,Net Banking,126
+ATQCUS3660,September,Apparel,Debit Card,177
+ATQCUS1889,October,Food,Net Banking,254
+ATQCUS0343,May,Groceries,Debit Card,1466
+ATQCUS3919,July,Groceries,Credit Card,1097
+ATQCUS1593,September,Apparel,Debit Card,466
+ATQCUS3536,October,Entertainment,UPI,746
+ATQCUS3047,August,Apparel,UPI,438
+ATQCUS2794,August,Health & Wellness,Debit Card,2181
+ATQCUS0677,July,Groceries,Credit Card,969
+ATQCUS2587,July,Travel,UPI,694
+ATQCUS0899,June,Food,UPI,660
+ATQCUS3100,May,Food,Net Banking,105
+ATQCUS0666,August,Groceries,Credit Card,1335
+ATQCUS0376,October,Groceries,Net Banking,354
+ATQCUS1193,September,Entertainment,Debit Card,319
+ATQCUS3048,June,Travel,UPI,1020
+ATQCUS3172,July,Health & Wellness,Net Banking,146
+ATQCUS0992,May,Groceries,Debit Card,1452
+ATQCUS0015,July,Health & Wellness,Debit Card,285
+ATQCUS3569,July,Entertainment,Debit Card,275
+ATQCUS0993,August,Travel,UPI,636
+ATQCUS3398,June,Travel,UPI,148
+ATQCUS2442,June,Groceries,Credit Card,597
+ATQCUS1006,July,Entertainment,Net Banking,186
+ATQCUS3982,June,Apparel,Debit Card,235
+ATQCUS2936,October,Entertainment,Credit Card,361
+ATQCUS0008,September,Electronics,Credit Card,2403
+ATQCUS2586,July,Food,Net Banking,234
+ATQCUS1824,June,Apparel,Net Banking,229
+ATQCUS0150,September,Food,Debit Card,498
+ATQCUS2702,July,Bills,Credit Card,968
+ATQCUS2178,August,Travel,Net Banking,263
+ATQCUS1735,August,Others,Debit Card,111
+ATQCUS1068,May,Apparel,Debit Card,285
+ATQCUS0523,September,Groceries,Net Banking,629
+ATQCUS0690,September,Electronics,UPI,1212
+ATQCUS3075,May,Food,Net Banking,296
+ATQCUS0151,August,Electronics,Net Banking,611
+ATQCUS3224,August,Apparel,UPI,795
+ATQCUS3758,August,Others,Net Banking,89
+ATQCUS3402,July,Travel,Debit Card,97
+ATQCUS3708,June,Groceries,UPI,749
+ATQCUS1935,June,Apparel,Credit Card,230
+ATQCUS2342,July,Food,UPI,418
+ATQCUS2585,May,Bills,Debit Card,1023
+ATQCUS1330,July,Electronics,Credit Card,984
+ATQCUS0159,September,Others,Net Banking,108
+ATQCUS3066,September,Entertainment,Net Banking,62
+ATQCUS3228,August,Bills,Net Banking,92
+ATQCUS2500,October,Others,Credit Card,308
+ATQCUS0871,August,Travel,Debit Card,316
+ATQCUS0258,October,Travel,UPI,570
+ATQCUS1196,June,Health & Wellness,Net Banking,157
+ATQCUS2276,October,Entertainment,Debit Card,96
+ATQCUS3887,October,Food,Net Banking,96
+ATQCUS3211,September,Bills,UPI,516
+ATQCUS2338,August,Groceries,Net Banking,131
+ATQCUS3733,May,Groceries,Net Banking,230
+ATQCUS3023,August,Groceries,Net Banking,329
+ATQCUS3745,May,Travel,Credit Card,417
+ATQCUS0591,August,Others,Debit Card,114
+ATQCUS1041,May,Bills,Credit Card,1107
+ATQCUS2830,May,Apparel,Debit Card,239
+ATQCUS2841,July,Travel,UPI,264
+ATQCUS0464,October,Entertainment,Net Banking,159
+ATQCUS2291,July,Electronics,Net Banking,241
+ATQCUS1316,August,Entertainment,Net Banking,129
+ATQCUS3121,July,Apparel,Credit Card,724
+ATQCUS0632,September,Health & Wellness,Debit Card,325
+ATQCUS1500,June,Health & Wellness,UPI,246
+ATQCUS2785,May,Travel,Net Banking,236
+ATQCUS2645,October,Travel,Debit Card,1072
+ATQCUS2373,August,Health & Wellness,Net Banking,242
+ATQCUS2047,September,Electronics,UPI,838
+ATQCUS0213,May,Bills,UPI,1208
+ATQCUS1337,June,Health & Wellness,UPI,306
+ATQCUS3556,September,Entertainment,Debit Card,294
+ATQCUS2493,May,Others,Debit Card,44
+ATQCUS2364,June,Travel,Credit Card,1512
+ATQCUS0136,September,Groceries,UPI,3709
+ATQCUS3167,September,Food,UPI,1605
+ATQCUS0555,September,Bills,UPI,1576
+ATQCUS2287,October,Entertainment,Debit Card,217
+ATQCUS0653,June,Groceries,Debit Card,422
+ATQCUS3906,October,Food,Credit Card,276
+ATQCUS1393,September,Health & Wellness,UPI,321
+ATQCUS1504,May,Groceries,Credit Card,405
+ATQCUS3897,August,Apparel,UPI,1280
+ATQCUS0762,June,Food,Credit Card,318
+ATQCUS0768,September,Others,Net Banking,33
+ATQCUS1343,September,Groceries,Net Banking,587
+ATQCUS0342,July,Bills,Net Banking,917
+ATQCUS1628,June,Travel,Net Banking,140
+ATQCUS0974,August,Food,UPI,678
+ATQCUS1277,August,Travel,Credit Card,973
+ATQCUS2278,October,Apparel,UPI,527
+ATQCUS2950,October,Apparel,UPI,339
+ATQCUS0059,June,Groceries,Credit Card,161
+ATQCUS3579,August,Others,Debit Card,87
+ATQCUS3289,August,Entertainment,Net Banking,311
+ATQCUS3901,October,Electronics,Debit Card,453
+ATQCUS1422,August,Electronics,Net Banking,243
+ATQCUS2065,July,Food,Debit Card,146
+ATQCUS0802,June,Bills,Credit Card,1257
+ATQCUS2140,September,Health & Wellness,Debit Card,834
+ATQCUS1647,August,Health & Wellness,UPI,265
+ATQCUS0109,May,Travel,Credit Card,275
+ATQCUS2782,June,Apparel,Net Banking,177
+ATQCUS2786,August,Bills,Debit Card,965
+ATQCUS2862,June,Groceries,Net Banking,83
+ATQCUS2223,September,Electronics,Debit Card,504
+ATQCUS1399,May,Bills,Debit Card,589
+ATQCUS0805,September,Groceries,Credit Card,1477
+ATQCUS2215,September,Groceries,Net Banking,445
+ATQCUS3473,October,Food,UPI,843
+ATQCUS2556,September,Bills,Credit Card,3918
+ATQCUS0047,October,Entertainment,Debit Card,1225
+ATQCUS0027,August,Travel,Net Banking,108
+ATQCUS3437,May,Travel,Debit Card,61
+ATQCUS3132,May,Food,Net Banking,175
+ATQCUS3435,September,Electronics,Credit Card,1286
+ATQCUS1614,August,Entertainment,Net Banking,115
+ATQCUS0304,July,Health & Wellness,Net Banking,102
+ATQCUS2903,September,Travel,Credit Card,1576
+ATQCUS1037,June,Electronics,Net Banking,247
+ATQCUS3375,October,Entertainment,Debit Card,577
+ATQCUS2406,June,Travel,Debit Card,320
+ATQCUS3955,June,Health & Wellness,Debit Card,465
+ATQCUS0507,May,Bills,Credit Card,1540
+ATQCUS1047,June,Travel,Credit Card,442
+ATQCUS2861,May,Entertainment,Credit Card,113
+ATQCUS0346,July,Health & Wellness,Debit Card,496
+ATQCUS2243,June,Groceries,Net Banking,205
+ATQCUS3847,October,Groceries,Debit Card,290
+ATQCUS0079,September,Food,Net Banking,141
+ATQCUS0232,July,Food,UPI,632
+ATQCUS2591,June,Bills,UPI,359
+ATQCUS2503,May,Electronics,Debit Card,275
+ATQCUS1491,May,Others,Net Banking,27
+ATQCUS0337,August,Groceries,Debit Card,1959
+ATQCUS1085,May,Groceries,UPI,2034
+ATQCUS2592,May,Food,Debit Card,288
+ATQCUS0217,August,Groceries,Net Banking,661
+ATQCUS0026,July,Entertainment,UPI,1570
+ATQCUS2777,July,Food,Debit Card,354
+ATQCUS0906,August,Others,Credit Card,887
+ATQCUS2039,August,Entertainment,Credit Card,566
+ATQCUS1163,September,Bills,Net Banking,591
+ATQCUS2283,August,Apparel,UPI,402
+ATQCUS2268,October,Health & Wellness,Debit Card,455
+ATQCUS0878,September,Food,UPI,341
+ATQCUS0852,August,Bills,Debit Card,764
+ATQCUS3663,May,Apparel,UPI,238
+ATQCUS1419,October,Groceries,UPI,691
+ATQCUS3397,June,Groceries,Credit Card,159
+ATQCUS3898,August,Travel,UPI,382
+ATQCUS2424,May,Electronics,Net Banking,149
+ATQCUS1122,August,Travel,Net Banking,158
+ATQCUS1803,September,Entertainment,Credit Card,464
+ATQCUS1968,August,Bills,Credit Card,1391
+ATQCUS0375,June,Electronics,Net Banking,245
+ATQCUS0911,July,Electronics,UPI,1711
+ATQCUS3823,October,Groceries,Net Banking,52
+ATQCUS2740,June,Entertainment,Net Banking,63
+ATQCUS0117,June,Health & Wellness,Credit Card,299
+ATQCUS3932,June,Electronics,Credit Card,814
+ATQCUS0837,May,Travel,Credit Card,1005
+ATQCUS3128,July,Food,UPI,152
+ATQCUS2067,July,Health & Wellness,UPI,252
+ATQCUS0819,October,Food,Credit Card,571
+ATQCUS0842,June,Groceries,Net Banking,378
+ATQCUS2269,August,Others,Debit Card,127
+ATQCUS0146,August,Travel,Debit Card,705
+ATQCUS3313,May,Bills,UPI,276
+ATQCUS2718,September,Health & Wellness,Credit Card,5008
+ATQCUS1380,June,Travel,Debit Card,723
+ATQCUS2723,July,Others,Credit Card,446
+ATQCUS2975,September,Apparel,Credit Card,1474
+ATQCUS0355,August,Entertainment,Net Banking,285
+ATQCUS3748,October,Travel,Net Banking,118
+ATQCUS1925,September,Entertainment,UPI,186
+ATQCUS3810,July,Bills,UPI,164
+ATQCUS1622,May,Apparel,Net Banking,53
+ATQCUS2129,May,Travel,UPI,564
+ATQCUS2559,July,Bills,UPI,1499
+ATQCUS2028,September,Others,Net Banking,123
+ATQCUS3728,September,Entertainment,Credit Card,652
+ATQCUS2415,July,Food,UPI,375
+ATQCUS2063,September,Groceries,Credit Card,120
+ATQCUS1888,August,Apparel,Debit Card,162
+ATQCUS2358,July,Apparel,Credit Card,757
+ATQCUS0847,October,Travel,UPI,749
+ATQCUS0893,June,Others,Net Banking,42
+ATQCUS2748,May,Entertainment,UPI,137
+ATQCUS3436,May,Electronics,Credit Card,640
+ATQCUS2382,July,Bills,Net Banking,231
+ATQCUS3707,September,Apparel,Debit Card,85
+ATQCUS2838,September,Others,Net Banking,32
+ATQCUS1831,September,Health & Wellness,UPI,545
+ATQCUS2660,September,Health & Wellness,Credit Card,4020
+ATQCUS3297,July,Travel,UPI,172
+ATQCUS1723,September,Electronics,Debit Card,478
+ATQCUS3607,July,Apparel,UPI,104
+ATQCUS0541,September,Travel,Net Banking,154
+ATQCUS3673,October,Bills,Net Banking,544
+ATQCUS3718,September,Others,Credit Card,242
+ATQCUS3291,May,Electronics,Credit Card,551
+ATQCUS2625,June,Apparel,Credit Card,535
+ATQCUS3944,September,Travel,Credit Card,3451
+ATQCUS3208,May,Others,Credit Card,146
+ATQCUS2574,October,Apparel,Net Banking,338
+ATQCUS1920,July,Entertainment,Net Banking,98
+ATQCUS0208,July,Bills,Credit Card,2244
+ATQCUS3237,July,Others,UPI,138
+ATQCUS3989,August,Health & Wellness,Credit Card,870
+ATQCUS3124,October,Entertainment,Debit Card,62
+ATQCUS1904,August,Health & Wellness,Credit Card,1027
+ATQCUS1749,June,Travel,Net Banking,554
+ATQCUS3299,September,Apparel,UPI,456
+ATQCUS2506,July,Travel,UPI,574
+ATQCUS2873,August,Others,UPI,100
+ATQCUS0732,September,Travel,Credit Card,849
+ATQCUS3416,July,Health & Wellness,Credit Card,470
+ATQCUS1927,July,Travel,UPI,367
+ATQCUS0499,May,Health & Wellness,Debit Card,138
+ATQCUS0542,July,Bills,Credit Card,1877
+ATQCUS0920,October,Food,UPI,1157
+ATQCUS0193,June,Bills,UPI,1045
+ATQCUS0551,August,Bills,Credit Card,2285
+ATQCUS2109,September,Health & Wellness,Net Banking,587
+ATQCUS0224,June,Electronics,Credit Card,2694
+ATQCUS3466,June,Health & Wellness,Net Banking,83
+ATQCUS3964,June,Others,UPI,340
+ATQCUS1032,August,Apparel,Debit Card,294
+ATQCUS2033,June,Health & Wellness,Net Banking,455
+ATQCUS3169,October,Health & Wellness,Credit Card,525
+ATQCUS3481,May,Bills,Credit Card,3825
+ATQCUS3963,October,Travel,UPI,1125
+ATQCUS3324,September,Apparel,UPI,429
+ATQCUS1359,July,Entertainment,Credit Card,722
+ATQCUS1169,August,Apparel,Net Banking,91
+ATQCUS2806,October,Health & Wellness,Net Banking,721
+ATQCUS2134,July,Apparel,Debit Card,166
+ATQCUS3449,August,Food,Credit Card,1175
+ATQCUS2469,May,Entertainment,Credit Card,444
+ATQCUS0060,June,Others,Credit Card,123
+ATQCUS0134,July,Groceries,Credit Card,3225
+ATQCUS2487,June,Travel,Credit Card,1045
+ATQCUS0892,August,Others,UPI,408
+ATQCUS0734,June,Bills,Debit Card,389
+ATQCUS0765,October,Travel,Net Banking,89
+ATQCUS1451,October,Health & Wellness,Net Banking,278
+ATQCUS1797,May,Groceries,Credit Card,581
+ATQCUS2206,May,Entertainment,Credit Card,607
+ATQCUS0620,August,Others,Credit Card,337
+ATQCUS1659,June,Travel,Debit Card,1013
+ATQCUS0516,August,Electronics,Debit Card,535
+ATQCUS0164,June,Electronics,Credit Card,2811
+ATQCUS0659,July,Entertainment,Net Banking,43
+ATQCUS0780,June,Others,UPI,146
+ATQCUS1135,July,Groceries,Credit Card,634
+ATQCUS3930,September,Others,Credit Card,533
+ATQCUS3078,May,Electronics,Credit Card,182
+ATQCUS1132,August,Food,Debit Card,404
+ATQCUS1397,July,Travel,Debit Card,238
+ATQCUS2737,September,Food,UPI,1979
+ATQCUS2146,October,Apparel,UPI,467
+ATQCUS3600,October,Others,UPI,148
+ATQCUS2202,July,Health & Wellness,UPI,914
+ATQCUS1563,September,Apparel,UPI,163
+ATQCUS2831,August,Health & Wellness,Net Banking,336
+ATQCUS1344,October,Electronics,Debit Card,907
+ATQCUS3836,August,Food,Net Banking,351
+ATQCUS3801,October,Apparel,Net Banking,270
+ATQCUS0726,September,Travel,Debit Card,195
+ATQCUS0498,June,Travel,Credit Card,1090
+ATQCUS3372,June,Health & Wellness,Net Banking,59
+ATQCUS0239,August,Travel,Credit Card,1799
+ATQCUS2759,September,Health & Wellness,UPI,2086
+ATQCUS0451,August,Others,Debit Card,124
+ATQCUS2340,June,Health & Wellness,UPI,406
+ATQCUS3565,October,Travel,Debit Card,265
+ATQCUS0904,September,Bills,Net Banking,1440
+ATQCUS3306,July,Food,Debit Card,454
+ATQCUS1402,October,Entertainment,Credit Card,301
+ATQCUS0861,May,Others,UPI,121
+ATQCUS3026,July,Entertainment,UPI,62
+ATQCUS2764,May,Others,UPI,117
+ATQCUS2601,July,Others,Net Banking,61
+ATQCUS1987,August,Apparel,Debit Card,181
+ATQCUS0518,October,Travel,UPI,655
+ATQCUS2474,July,Electronics,Debit Card,368
+ATQCUS1822,September,Groceries,UPI,1900
+ATQCUS1476,June,Bills,Debit Card,996
+ATQCUS3827,May,Travel,Credit Card,199
+ATQCUS3627,August,Entertainment,Net Banking,72
+ATQCUS1433,August,Health & Wellness,Net Banking,110
+ATQCUS0599,September,Travel,UPI,1001
+ATQCUS3450,August,Electronics,Credit Card,4443
+ATQCUS0727,September,Travel,Net Banking,181
+ATQCUS0219,July,Others,Debit Card,124
+ATQCUS3567,October,Entertainment,UPI,483
+ATQCUS1057,May,Travel,Net Banking,91
+ATQCUS3676,October,Entertainment,Net Banking,106
+ATQCUS1334,July,Entertainment,Debit Card,321
+ATQCUS1444,September,Others,Debit Card,190
+ATQCUS0772,June,Bills,Debit Card,1192
+ATQCUS2106,August,Electronics,Debit Card,574
+ATQCUS3329,May,Health & Wellness,Net Banking,56
+ATQCUS0330,May,Groceries,UPI,2461
+ATQCUS1823,June,Food,Net Banking,444
+ATQCUS2280,September,Groceries,Debit Card,1375
+ATQCUS3928,August,Health & Wellness,UPI,784
+ATQCUS1453,June,Health & Wellness,Debit Card,459
+ATQCUS1110,October,Apparel,Net Banking,71
+ATQCUS3501,August,Food,Credit Card,1751
+ATQCUS0853,August,Health & Wellness,Debit Card,184
+ATQCUS1431,August,Electronics,Credit Card,1658
+ATQCUS0040,May,Travel,Credit Card,166
+ATQCUS1461,August,Bills,Net Banking,345
+ATQCUS0076,May,Entertainment,UPI,1495
+ATQCUS3763,September,Travel,UPI,587
+ATQCUS0053,July,Food,UPI,815
+ATQCUS0508,September,Health & Wellness,Credit Card,846
+ATQCUS0790,May,Groceries,UPI,1418
+ATQCUS0214,October,Health & Wellness,Debit Card,241
+ATQCUS1162,August,Groceries,Credit Card,1811
+ATQCUS1826,June,Food,Debit Card,404
+ATQCUS2651,June,Electronics,UPI,697
+ATQCUS1412,August,Food,Net Banking,120
+ATQCUS1876,August,Bills,Debit Card,823
+ATQCUS1315,May,Groceries,Debit Card,527
+ATQCUS3312,October,Electronics,Credit Card,1754
+ATQCUS2792,July,Others,Debit Card,193
+ATQCUS2869,September,Health & Wellness,UPI,1223
+ATQCUS2919,October,Food,Net Banking,95
+ATQCUS0924,September,Health & Wellness,Net Banking,918
+ATQCUS1296,July,Food,UPI,394
+ATQCUS1008,August,Bills,Net Banking,1188
+ATQCUS3442,October,Bills,Debit Card,147
+ATQCUS2813,October,Bills,Credit Card,1732
+ATQCUS2658,July,Travel,Credit Card,1181
+ATQCUS3603,May,Travel,Net Banking,100
+ATQCUS1913,September,Travel,Credit Card,1302
+ATQCUS0185,August,Apparel,Debit Card,106
+ATQCUS0154,September,Electronics,Debit Card,1385
+ATQCUS2656,May,Health & Wellness,UPI,1392
+ATQCUS0776,September,Bills,Credit Card,6347
+ATQCUS3880,July,Others,Credit Card,101
+ATQCUS3698,May,Electronics,Net Banking,135
+ATQCUS2330,May,Health & Wellness,UPI,447
+ATQCUS3044,August,Bills,Debit Card,1171
+ATQCUS1140,May,Groceries,Net Banking,618
+ATQCUS2618,October,Health & Wellness,UPI,1406
+ATQCUS1202,August,Travel,UPI,645
+ATQCUS2253,September,Entertainment,Debit Card,202
+ATQCUS0209,July,Others,UPI,88
+ATQCUS0009,October,Entertainment,UPI,2159
+ATQCUS1001,July,Groceries,UPI,1404
+ATQCUS3386,August,Groceries,Net Banking,103
+ATQCUS2977,August,Entertainment,Credit Card,408
+ATQCUS1307,September,Food,UPI,639
+ATQCUS0519,May,Groceries,Net Banking,324
+ATQCUS1537,July,Others,Net Banking,81
+ATQCUS0381,August,Food,Net Banking,136
+ATQCUS2729,October,Travel,UPI,742
+ATQCUS3984,October,Travel,Debit Card,477
+ATQCUS2327,August,Entertainment,Debit Card,111
+ATQCUS3302,July,Health & Wellness,UPI,455
+ATQCUS0791,June,Apparel,Net Banking,64
+ATQCUS0133,October,Electronics,Net Banking,471
+ATQCUS1223,September,Health & Wellness,Net Banking,612
+ATQCUS0415,October,Entertainment,Net Banking,123
+ATQCUS1239,October,Groceries,Debit Card,1821
+ATQCUS0648,June,Health & Wellness,Net Banking,47
+ATQCUS3221,May,Travel,Debit Card,120
+ATQCUS2761,September,Travel,Debit Card,638
+ATQCUS3612,June,Food,Debit Card,116
+ATQCUS2596,July,Bills,Net Banking,386
+ATQCUS0771,October,Travel,UPI,1346
+ATQCUS0979,August,Others,Credit Card,232
+ATQCUS1435,September,Groceries,Net Banking,293
+ATQCUS3305,May,Apparel,Net Banking,242
+ATQCUS3394,September,Food,Credit Card,335
+ATQCUS0487,August,Food,UPI,1548
+ATQCUS0886,September,Travel,Net Banking,143
+ATQCUS0527,May,Electronics,Debit Card,558
+ATQCUS0363,June,Apparel,Net Banking,43
+ATQCUS1692,May,Bills,UPI,1147
+ATQCUS3464,September,Groceries,Debit Card,1112
+ATQCUS1566,July,Others,UPI,127
+ATQCUS1842,September,Health & Wellness,UPI,336
+ATQCUS1186,May,Groceries,Net Banking,221
+ATQCUS0849,October,Others,Credit Card,289
+ATQCUS0706,September,Apparel,Debit Card,111
+ATQCUS1236,August,Groceries,Net Banking,712
+ATQCUS2826,July,Food,Credit Card,420
+ATQCUS0340,July,Bills,Net Banking,773
+ATQCUS1900,June,Groceries,Net Banking,445
+ATQCUS0203,September,Bills,Net Banking,510
+ATQCUS0658,August,Apparel,Debit Card,51
+ATQCUS3162,June,Apparel,Debit Card,767
+ATQCUS0042,May,Others,Credit Card,326
+ATQCUS3314,May,Electronics,Net Banking,323
+ATQCUS3286,May,Entertainment,Net Banking,317
+ATQCUS3914,October,Health & Wellness,Debit Card,854
+ATQCUS0828,July,Bills,Credit Card,2043
+ATQCUS1790,July,Entertainment,UPI,321
+ATQCUS2822,October,Groceries,Debit Card,388
+ATQCUS1917,June,Others,UPI,94
+ATQCUS1933,September,Groceries,Credit Card,965
+ATQCUS2835,August,Apparel,Credit Card,925
+ATQCUS1446,August,Apparel,Credit Card,341
+ATQCUS1489,June,Groceries,UPI,1088
+ATQCUS2428,May,Travel,Credit Card,817
+ATQCUS3488,June,Travel,Debit Card,341
+ATQCUS0962,September,Apparel,Credit Card,528
+ATQCUS2546,September,Entertainment,Credit Card,833
+ATQCUS3971,September,Travel,Credit Card,2449
+ATQCUS0770,July,Food,Credit Card,632
+ATQCUS2160,May,Travel,UPI,878
+ATQCUS0975,July,Others,Credit Card,318
+ATQCUS2217,August,Others,Debit Card,234
+ATQCUS3741,August,Apparel,Credit Card,2491
+ATQCUS3407,June,Apparel,UPI,848
+ATQCUS2948,October,Food,Debit Card,291
+ATQCUS3021,May,Bills,UPI,615
+ATQCUS1123,May,Groceries,Net Banking,270
+ATQCUS3485,October,Others,Credit Card,144
+ATQCUS0438,May,Others,Net Banking,27
+ATQCUS0874,July,Entertainment,Debit Card,180
+ATQCUS2413,July,Travel,Debit Card,183
+ATQCUS1274,October,Apparel,Net Banking,177
+ATQCUS0626,September,Groceries,Debit Card,1125
+ATQCUS1630,June,Electronics,Net Banking,182
+ATQCUS3230,September,Food,UPI,1855
+ATQCUS3120,September,Others,UPI,220
+ATQCUS2706,May,Entertainment,Credit Card,174
+ATQCUS0818,May,Travel,Net Banking,102
+ATQCUS2635,May,Bills,UPI,1023
+ATQCUS3830,June,Groceries,Net Banking,37
+ATQCUS2840,October,Others,Net Banking,35
+ATQCUS1642,August,Apparel,Net Banking,60
+ATQCUS1024,June,Apparel,Debit Card,261
+ATQCUS1893,October,Food,Credit Card,329
+ATQCUS3557,July,Food,Debit Card,160
+ATQCUS3888,June,Food,Credit Card,286
+ATQCUS2229,May,Electronics,Net Banking,157
+ATQCUS3833,July,Bills,UPI,71
+ATQCUS1755,May,Entertainment,Debit Card,489
+ATQCUS2179,June,Entertainment,UPI,135
+ATQCUS0530,July,Entertainment,Credit Card,682
+ATQCUS0463,July,Travel,Debit Card,717
+ATQCUS0195,October,Groceries,Credit Card,1500
+ATQCUS0671,October,Groceries,Net Banking,238
+ATQCUS3322,October,Entertainment,Net Banking,266
+ATQCUS2080,August,Travel,Credit Card,3111
+ATQCUS0427,September,Travel,Debit Card,505
+ATQCUS0720,August,Apparel,Debit Card,82
+ATQCUS1839,September,Groceries,UPI,885
+ATQCUS2248,June,Bills,Credit Card,1370
+ATQCUS0107,May,Entertainment,Debit Card,331
+ATQCUS0769,October,Health & Wellness,UPI,85
+ATQCUS0638,October,Food,Credit Card,932
+ATQCUS0325,October,Bills,Net Banking,786
+ATQCUS3176,October,Food,Net Banking,142
+ATQCUS1108,May,Entertainment,Net Banking,52
+ATQCUS1471,October,Groceries,Debit Card,920
+ATQCUS3202,May,Bills,Credit Card,216
+ATQCUS1533,August,Bills,Net Banking,801
+ATQCUS3734,June,Entertainment,Net Banking,357
+ATQCUS3053,June,Groceries,Debit Card,633
+ATQCUS1705,August,Entertainment,UPI,275
+ATQCUS1124,August,Health & Wellness,Debit Card,549
+ATQCUS3561,May,Food,Credit Card,308
+ATQCUS0935,August,Bills,UPI,2471
+ATQCUS1562,September,Food,Credit Card,588
+ATQCUS2889,August,Others,Debit Card,258
+ATQCUS1667,July,Bills,UPI,1704
+ATQCUS3687,September,Others,Debit Card,185
+ATQCUS2716,May,Health & Wellness,Net Banking,577
+ATQCUS3126,May,Others,Net Banking,67
+ATQCUS0711,June,Groceries,UPI,956
+ATQCUS3738,July,Entertainment,Debit Card,570
+ATQCUS2629,August,Others,UPI,165
+ATQCUS1986,October,Travel,Credit Card,790
+ATQCUS2227,June,Travel,Net Banking,218
+ATQCUS1232,June,Electronics,Credit Card,2620
+ATQCUS1159,August,Others,Net Banking,69
+ATQCUS1603,July,Bills,Net Banking,251
+ATQCUS0428,October,Health & Wellness,Debit Card,232
+ATQCUS0234,June,Electronics,UPI,1266
+ATQCUS3131,August,Entertainment,UPI,106
+ATQCUS1738,June,Electronics,Credit Card,775
+ATQCUS0247,June,Food,Debit Card,190
+ATQCUS0977,October,Entertainment,UPI,409
+ATQCUS2560,May,Groceries,Debit Card,1374
+ATQCUS2427,September,Electronics,UPI,900
+ATQCUS1837,October,Entertainment,UPI,175
+ATQCUS2581,August,Bills,UPI,651
+ATQCUS0331,October,Health & Wellness,UPI,430
+ATQCUS1957,June,Apparel,Debit Card,198
+ATQCUS1696,July,Food,Credit Card,416
+ATQCUS2361,August,Others,UPI,263
+ATQCUS0096,July,Travel,Net Banking,32
+ATQCUS3503,May,Groceries,UPI,1734
+ATQCUS2519,July,Apparel,UPI,133
+ATQCUS0724,October,Entertainment,UPI,238
+ATQCUS0491,September,Entertainment,Net Banking,144
+ATQCUS1292,September,Travel,UPI,586
+ATQCUS3526,July,Others,Debit Card,98
+ATQCUS0309,May,Food,Credit Card,522
+ATQCUS1220,October,Health & Wellness,Debit Card,1208
+ATQCUS0673,September,Health & Wellness,UPI,218
+ATQCUS2859,August,Electronics,Debit Card,466
+ATQCUS3699,June,Others,UPI,115
+ATQCUS2960,June,Electronics,Credit Card,216
+ATQCUS3018,May,Groceries,Credit Card,425
+ATQCUS2123,August,Groceries,Net Banking,321
+ATQCUS1329,May,Entertainment,Debit Card,256
+ATQCUS0273,May,Health & Wellness,Debit Card,264
+ATQCUS0721,May,Entertainment,Credit Card,197
+ATQCUS0737,June,Travel,UPI,331
+ATQCUS1204,June,Bills,Debit Card,2295
+ATQCUS0663,June,Apparel,Net Banking,17
+ATQCUS1144,August,Electronics,Credit Card,2639
+ATQCUS2049,May,Travel,Debit Card,114
+ATQCUS1205,May,Others,Credit Card,198
+ATQCUS1878,May,Electronics,UPI,308
+ATQCUS0504,August,Travel,Net Banking,245
+ATQCUS2944,June,Electronics,Net Banking,127
+ATQCUS1304,July,Apparel,Net Banking,37
+ATQCUS1958,May,Entertainment,Credit Card,379
+ATQCUS0821,October,Travel,UPI,584
+ATQCUS2495,September,Apparel,Credit Card,678
+ATQCUS3020,June,Entertainment,UPI,189
+ATQCUS1261,May,Apparel,Net Banking,72
+ATQCUS1034,June,Groceries,Debit Card,1300
+ATQCUS3040,September,Travel,Net Banking,363
+ATQCUS2833,August,Electronics,Net Banking,124
+ATQCUS0763,June,Food,Debit Card,82
+ATQCUS2677,June,Electronics,UPI,533
+ATQCUS2644,June,Others,Debit Card,344
+ATQCUS1074,September,Groceries,Debit Card,3734
+ATQCUS1321,May,Others,Debit Card,68
+ATQCUS2668,July,Food,Debit Card,379
+ATQCUS1733,June,Travel,Credit Card,522
+ATQCUS1526,May,Food,Debit Card,411
+ATQCUS1708,June,Others,Net Banking,134
+ATQCUS2084,September,Food,Net Banking,534
+ATQCUS1129,September,Others,UPI,202
+ATQCUS2091,July,Bills,Debit Card,941
+ATQCUS0969,May,Electronics,Net Banking,411
+ATQCUS3255,June,Food,UPI,1151
+ATQCUS2615,August,Travel,Debit Card,450
+ATQCUS3190,September,Travel,UPI,391
+ATQCUS2537,July,Bills,Net Banking,544
+ATQCUS1464,May,Groceries,Debit Card,671
+ATQCUS3980,September,Electronics,Debit Card,576
+ATQCUS3340,July,Food,UPI,616
+ATQCUS2075,September,Food,Debit Card,304
+ATQCUS2816,September,Others,Net Banking,56
+ATQCUS2367,August,Entertainment,UPI,334
+ATQCUS3150,June,Others,Debit Card,208
+ATQCUS2837,October,Travel,Net Banking,126
+ATQCUS2575,August,Entertainment,Credit Card,778
+ATQCUS0915,August,Food,Net Banking,346
+ATQCUS3787,July,Others,Net Banking,43
+ATQCUS3103,June,Groceries,Credit Card,285
+ATQCUS2980,September,Bills,Credit Card,1320
+ATQCUS3634,September,Health & Wellness,UPI,363
+ATQCUS0132,August,Food,Debit Card,502
+ATQCUS2064,June,Electronics,Debit Card,268
+ATQCUS0704,June,Apparel,UPI,99
+ATQCUS3482,October,Health & Wellness,Debit Card,222
+ATQCUS2724,June,Apparel,Debit Card,851
+ATQCUS1077,June,Electronics,Debit Card,1959
+ATQCUS0685,July,Apparel,Debit Card,82
+ATQCUS2230,June,Bills,UPI,803
+ATQCUS1101,May,Apparel,Net Banking,126
+ATQCUS3214,July,Food,Debit Card,445
+ATQCUS0843,June,Entertainment,Net Banking,110
+ATQCUS0531,May,Electronics,Debit Card,565
+ATQCUS3186,July,Others,Credit Card,102
+ATQCUS3721,August,Food,Debit Card,316
+ATQCUS3454,July,Bills,Debit Card,1719
+ATQCUS2696,September,Entertainment,Credit Card,312
+ATQCUS0407,June,Entertainment,Net Banking,126
+ATQCUS3119,August,Apparel,Net Banking,321
+ATQCUS0866,October,Apparel,Credit Card,189
+ATQCUS1394,July,Groceries,Net Banking,218
+ATQCUS3521,July,Groceries,UPI,1810
+ATQCUS1311,September,Travel,UPI,778
+ATQCUS1374,August,Others,Net Banking,65
+ATQCUS1481,October,Food,Net Banking,76
+ATQCUS3621,August,Apparel,Credit Card,333
+ATQCUS2241,May,Groceries,Debit Card,379
+ATQCUS3899,July,Groceries,Debit Card,277
+ATQCUS2962,October,Travel,Credit Card,1733
+ATQCUS3148,September,Bills,UPI,857
+ATQCUS1227,August,Travel,UPI,1278
+ATQCUS3277,October,Electronics,UPI,654
+ATQCUS1632,June,Travel,Net Banking,95
+ATQCUS2536,May,Electronics,Debit Card,857
+ATQCUS2911,October,Entertainment,UPI,178
+ATQCUS0808,June,Apparel,Net Banking,59
+ATQCUS3517,August,Electronics,Credit Card,2031
+ATQCUS1387,September,Health & Wellness,Credit Card,1327
+ATQCUS3074,May,Apparel,Debit Card,286
+ATQCUS0161,August,Bills,UPI,3452
+ATQCUS0735,September,Bills,Credit Card,2264
+ATQCUS1040,August,Groceries,Debit Card,1848
+ATQCUS1570,October,Food,Net Banking,127
+ATQCUS0692,September,Health & Wellness,Credit Card,631
+ATQCUS3637,July,Food,Credit Card,613
+ATQCUS1317,October,Groceries,Credit Card,1224
+ATQCUS3531,September,Electronics,Debit Card,599
+ATQCUS0859,August,Entertainment,UPI,367
+ATQCUS2347,May,Apparel,Net Banking,71
+ATQCUS0393,May,Food,Net Banking,104
+ATQCUS1185,September,Food,Net Banking,183
+ATQCUS1257,September,Apparel,Debit Card,337
+ATQCUS2817,July,Apparel,Credit Card,788
+ATQCUS0603,May,Entertainment,UPI,311
+ATQCUS3974,September,Groceries,Credit Card,985
+ATQCUS2747,August,Health & Wellness,Credit Card,2232
+ATQCUS0643,June,Groceries,Debit Card,409
+ATQCUS2212,June,Electronics,Credit Card,2768
+ATQCUS0462,August,Bills,Credit Card,4340
+ATQCUS2393,August,Travel,Net Banking,141
+ATQCUS2416,June,Others,Debit Card,42
+ATQCUS1513,October,Others,Debit Card,114
+ATQCUS1787,May,Electronics,Credit Card,714
+ATQCUS3572,August,Entertainment,Credit Card,719
+ATQCUS1215,May,Groceries,UPI,1524
+ATQCUS1165,September,Entertainment,Net Banking,152
+ATQCUS0077,July,Groceries,UPI,440
+ATQCUS3661,June,Travel,Net Banking,224
+ATQCUS2687,June,Groceries,Net Banking,276
+ATQCUS2927,May,Others,Credit Card,91
+ATQCUS3979,October,Electronics,Debit Card,311
+ATQCUS3549,August,Travel,Net Banking,127
+ATQCUS3744,May,Entertainment,Credit Card,976
+ATQCUS1553,June,Groceries,Credit Card,769
+ATQCUS0481,May,Bills,Debit Card,1007
+ATQCUS0073,July,Entertainment,Net Banking,300
+ATQCUS1188,June,Travel,UPI,484
+ATQCUS0782,May,Bills,Credit Card,2450
+ATQCUS1365,August,Groceries,Debit Card,1804
+ATQCUS2394,September,Food,Credit Card,572
+ATQCUS0143,June,Health & Wellness,Debit Card,635
+ATQCUS0098,May,Bills,Debit Card,80
+ATQCUS3292,October,Groceries,UPI,523
+ATQCUS2756,May,Bills,Net Banking,378
+ATQCUS3199,October,Health & Wellness,Net Banking,86
+ATQCUS2878,October,Health & Wellness,Net Banking,410
+ATQCUS0688,September,Entertainment,Credit Card,821
+ATQCUS1988,August,Others,Net Banking,128
+ATQCUS2898,October,Health & Wellness,Debit Card,2549
+ATQCUS0662,August,Food,UPI,268
+ATQCUS2214,June,Food,Net Banking,239
+ATQCUS1530,September,Electronics,Credit Card,2758
+ATQCUS2553,May,Electronics,UPI,765
+ATQCUS2410,September,Groceries,Debit Card,357
+ATQCUS3408,May,Groceries,UPI,517
+ATQCUS3737,August,Health & Wellness,Credit Card,2036
+ATQCUS0590,May,Others,Net Banking,13
+ATQCUS0938,September,Others,Net Banking,168
+ATQCUS1850,September,Entertainment,Credit Card,821
+ATQCUS3692,September,Food,Net Banking,203
+ATQCUS2121,August,Entertainment,UPI,251
+ATQCUS1000,July,Others,Net Banking,77
+ATQCUS0248,May,Health & Wellness,Net Banking,102
+ATQCUS0111,May,Travel,UPI,266
+ATQCUS1548,October,Food,Credit Card,447
+ATQCUS0857,June,Health & Wellness,UPI,351
+ATQCUS3426,August,Food,Net Banking,162
+ATQCUS2561,June,Health & Wellness,UPI,1790
+ATQCUS1014,October,Entertainment,Credit Card,633
+ATQCUS2083,May,Apparel,UPI,415
+ATQCUS1612,May,Others,Net Banking,25
+ATQCUS0995,August,Apparel,Credit Card,480
+ATQCUS3229,May,Entertainment,Net Banking,301
+ATQCUS3796,June,Apparel,Debit Card,552
+ATQCUS3677,September,Others,Debit Card,417
+ATQCUS2680,May,Travel,UPI,433
+ATQCUS3649,July,Bills,Net Banking,577
+ATQCUS3303,October,Apparel,Credit Card,781
+ATQCUS1062,June,Health & Wellness,Net Banking,308
+ATQCUS0834,August,Entertainment,Credit Card,648
+ATQCUS0102,October,Electronics,Debit Card,230
+ATQCUS1138,August,Food,UPI,518
+ATQCUS3371,October,Food,Debit Card,171
+ATQCUS3223,July,Apparel,Debit Card,462
+ATQCUS3978,September,Apparel,Debit Card,284
+ATQCUS0075,July,Food,Net Banking,173
+ATQCUS3083,September,Travel,UPI,347
+ATQCUS0905,July,Food,Debit Card,616
+ATQCUS1610,May,Entertainment,Net Banking,85
+ATQCUS2726,May,Electronics,Credit Card,1345
+ATQCUS3658,June,Travel,Credit Card,1092
+ATQCUS3770,September,Health & Wellness,Credit Card,699
+ATQCUS2604,May,Groceries,Net Banking,182
+ATQCUS0809,September,Bills,Credit Card,2212
+ATQCUS2255,September,Electronics,Debit Card,322
+ATQCUS3723,August,Health & Wellness,Credit Card,1494
+ATQCUS2839,August,Travel,Credit Card,429
+ATQCUS1244,May,Bills,Debit Card,2346
+ATQCUS2836,September,Food,UPI,396
+ATQCUS3601,May,Travel,Debit Card,217
+ATQCUS2856,June,Others,Net Banking,23
+ATQCUS3774,May,Electronics,Credit Card,506
+ATQCUS0440,September,Food,Credit Card,534
+ATQCUS0272,September,Others,Debit Card,138
+ATQCUS3514,September,Apparel,Debit Card,115
+ATQCUS0308,June,Entertainment,Net Banking,108
+ATQCUS3042,August,Groceries,Credit Card,356
+ATQCUS1698,July,Electronics,UPI,676
+ATQCUS2846,July,Bills,UPI,230
+ATQCUS2959,October,Food,Net Banking,88
+ATQCUS0121,July,Entertainment,Net Banking,238
+ATQCUS3740,August,Bills,Net Banking,124
+ATQCUS1977,June,Health & Wellness,Net Banking,338
+ATQCUS1669,August,Electronics,Debit Card,443
+ATQCUS3575,July,Groceries,Net Banking,562
+ATQCUS2097,June,Apparel,Net Banking,170
+ATQCUS2156,July,Apparel,Net Banking,106
+ATQCUS1336,June,Others,Debit Card,153
+ATQCUS1093,October,Others,Credit Card,507
+ATQCUS2912,August,Travel,UPI,1217
+ATQCUS1411,July,Electronics,Credit Card,955
+ATQCUS2472,September,Groceries,Debit Card,796
+ATQCUS0649,October,Apparel,Debit Card,67
+ATQCUS0994,August,Food,Debit Card,732
+ATQCUS1975,October,Health & Wellness,Net Banking,436
+ATQCUS0007,June,Health & Wellness,Credit Card,338
+ATQCUS2234,October,Travel,Net Banking,252
+ATQCUS2399,August,Electronics,Net Banking,91
+ATQCUS0445,October,Entertainment,Credit Card,571
+ATQCUS1297,July,Food,UPI,335
+ATQCUS1921,May,Entertainment,Net Banking,108
+ATQCUS2797,May,Electronics,Net Banking,219
+ATQCUS3840,July,Groceries,Credit Card,186
+ATQCUS3180,October,Food,UPI,794
+ATQCUS2548,September,Groceries,Net Banking,494
+ATQCUS1594,August,Others,Credit Card,272
+ATQCUS2832,July,Entertainment,Credit Card,126
+ATQCUS3977,June,Health & Wellness,Credit Card,1311
+ATQCUS3019,October,Groceries,UPI,1116
+ATQCUS0561,August,Health & Wellness,Net Banking,116
+ATQCUS3622,September,Electronics,Net Banking,587
+ATQCUS2828,May,Food,UPI,251
+ATQCUS2734,July,Entertainment,UPI,249
+ATQCUS2209,September,Others,UPI,439
+ATQCUS1714,July,Entertainment,Net Banking,285
+ATQCUS3236,May,Bills,Net Banking,56
+ATQCUS2939,September,Apparel,Net Banking,266
+ATQCUS1778,September,Electronics,Debit Card,765
+ATQCUS1099,June,Groceries,Credit Card,1800
+ATQCUS3808,October,Entertainment,Net Banking,389
+ATQCUS2345,October,Apparel,UPI,247
+ATQCUS3512,September,Bills,UPI,1288
+ATQCUS1985,July,Others,Net Banking,93
+ATQCUS1983,August,Bills,Net Banking,1366
+ATQCUS0885,July,Food,Debit Card,135
+ATQCUS3147,June,Groceries,Net Banking,232
+ATQCUS2481,May,Food,Debit Card,316
+ATQCUS3461,October,Groceries,UPI,3757
+ATQCUS2076,May,Health & Wellness,Debit Card,405
+ATQCUS1781,May,Food,UPI,424
+ATQCUS0397,May,Electronics,Debit Card,504
+ATQCUS3362,July,Bills,Net Banking,69
+ATQCUS0600,May,Entertainment,Debit Card,244
+ATQCUS1777,September,Groceries,Debit Card,1300
+ATQCUS3316,May,Apparel,Debit Card,691
+ATQCUS0157,May,Others,UPI,192
+ATQCUS2730,September,Bills,Debit Card,2387
+ATQCUS3008,June,Entertainment,Debit Card,145
+ATQCUS2441,September,Bills,Net Banking,187
+ATQCUS0324,September,Bills,Net Banking,1020
+ATQCUS0233,September,Health & Wellness,Debit Card,309
+ATQCUS1486,June,Others,UPI,125
+ATQCUS3491,June,Groceries,Net Banking,324
+ATQCUS2638,September,Health & Wellness,Debit Card,4444
+ATQCUS3387,July,Health & Wellness,Debit Card,142
+ATQCUS0633,July,Bills,Debit Card,1035
+ATQCUS1181,June,Electronics,Net Banking,269
+ATQCUS3616,July,Electronics,Debit Card,453
+ATQCUS2181,August,Bills,Net Banking,342
+ATQCUS3334,September,Health & Wellness,Debit Card,237
+ATQCUS3122,October,Health & Wellness,UPI,1031
+ATQCUS2445,June,Electronics,UPI,338
+ATQCUS2641,October,Travel,Net Banking,374
+ATQCUS0646,September,Health & Wellness,UPI,128
+ATQCUS3947,September,Entertainment,UPI,747
+ATQCUS3304,July,Groceries,Net Banking,161
+ATQCUS1937,August,Apparel,Credit Card,238
+ATQCUS0867,October,Bills,Credit Card,1710
+ATQCUS0947,September,Others,Debit Card,338
+ATQCUS3490,August,Health & Wellness,Credit Card,488
+ATQCUS1940,August,Others,Credit Card,132
+ATQCUS2857,October,Groceries,UPI,568
+ATQCUS2704,October,Apparel,Debit Card,538
+ATQCUS1685,October,Apparel,Debit Card,245
+ATQCUS2796,September,Others,Debit Card,304
+ATQCUS1046,May,Travel,Net Banking,168
+ATQCUS2689,July,Apparel,Credit Card,898
+ATQCUS0266,September,Entertainment,Credit Card,923
+ATQCUS3522,July,Health & Wellness,Credit Card,828
+ATQCUS1226,July,Groceries,Net Banking,787
+ATQCUS0432,June,Travel,Credit Card,947
+ATQCUS1674,October,Food,Net Banking,254
+ATQCUS0830,September,Groceries,Net Banking,560
+ATQCUS1222,October,Health & Wellness,Credit Card,1640
+ATQCUS0005,October,Electronics,UPI,1607
+ATQCUS2946,July,Others,UPI,103
+ATQCUS3996,September,Health & Wellness,Debit Card,763
+ATQCUS2630,June,Food,Debit Card,362
+ATQCUS2244,July,Food,Credit Card,615
+ATQCUS0811,September,Others,UPI,121
+ATQCUS2372,September,Bills,Credit Card,1823
+ATQCUS0297,May,Apparel,Net Banking,61
+ATQCUS2507,July,Health & Wellness,UPI,455
+ATQCUS2157,September,Electronics,Credit Card,815
+ATQCUS3926,September,Apparel,Debit Card,283
+ATQCUS3684,September,Bills,Net Banking,882
+ATQCUS0477,October,Health & Wellness,Net Banking,166
+ATQCUS3465,July,Travel,Net Banking,235
+ATQCUS0754,May,Electronics,Credit Card,1263
+ATQCUS1870,August,Bills,Net Banking,1136
+ATQCUS2509,October,Food,Debit Card,158
+ATQCUS0377,September,Travel,Debit Card,606
+ATQCUS2941,May,Travel,UPI,415
+ATQCUS3570,August,Food,UPI,375
+ATQCUS0390,October,Bills,UPI,1210
+ATQCUS2875,May,Travel,Debit Card,240
+ATQCUS1587,August,Others,Net Banking,73
+ATQCUS2251,June,Bills,UPI,766
+ATQCUS2402,August,Bills,Net Banking,137
+ATQCUS3240,August,Others,UPI,149
+ATQCUS1012,June,Health & Wellness,Credit Card,886
+ATQCUS1066,September,Groceries,Debit Card,3349
+ATQCUS3151,June,Entertainment,Net Banking,550
+ATQCUS1745,July,Bills,Net Banking,604
+ATQCUS0949,May,Bills,Net Banking,514
+ATQCUS1172,October,Entertainment,UPI,355
+ATQCUS0634,July,Groceries,Net Banking,586
+ATQCUS3747,June,Bills,Debit Card,186
+ATQCUS1981,August,Health & Wellness,UPI,535
+ATQCUS1313,July,Groceries,Credit Card,861
+ATQCUS0055,September,Health & Wellness,Net Banking,88
+ATQCUS2976,July,Others,Net Banking,146
+ATQCUS0188,July,Others,Debit Card,129
+ATQCUS1702,May,Entertainment,Debit Card,204
+ATQCUS2052,October,Electronics,Debit Card,146
+ATQCUS2703,June,Entertainment,Net Banking,60
+ATQCUS1221,September,Health & Wellness,Debit Card,1398
+ATQCUS0152,August,Food,Credit Card,2324
+ATQCUS3805,July,Bills,UPI,199
+ATQCUS1250,August,Apparel,Credit Card,499
+ATQCUS3170,July,Apparel,UPI,1049
+ATQCUS2462,June,Health & Wellness,Debit Card,613
+ATQCUS1472,September,Travel,Credit Card,844
+ATQCUS0605,August,Travel,Debit Card,469
+ATQCUS0553,June,Others,Credit Card,184
+ATQCUS1863,August,Entertainment,Credit Card,531
+ATQCUS1141,October,Others,UPI,186
+ATQCUS3294,May,Electronics,Credit Card,631
+ATQCUS2623,June,Health & Wellness,Debit Card,1476
+ATQCUS0543,July,Others,UPI,171
+ATQCUS0251,June,Entertainment,Credit Card,967
+ATQCUS3347,September,Others,Debit Card,121
+ATQCUS0204,August,Groceries,UPI,1848
+ATQCUS3669,July,Health & Wellness,UPI,408
+ATQCUS3094,August,Electronics,Debit Card,383
+ATQCUS2173,August,Others,UPI,205
+ATQCUS1281,May,Apparel,Debit Card,222
+ATQCUS2414,May,Groceries,Net Banking,104
+ATQCUS3332,June,Electronics,Net Banking,258
+ATQCUS3768,October,Travel,Debit Card,188
+ATQCUS1938,August,Bills,Credit Card,1771
+ATQCUS1982,August,Others,UPI,145
+ATQCUS3508,August,Electronics,Credit Card,4237
+ATQCUS2284,August,Electronics,UPI,1447
+ATQCUS1335,September,Bills,Debit Card,1842
+ATQCUS0548,June,Entertainment,Net Banking,133
+ATQCUS2914,July,Others,UPI,247
+ATQCUS0356,July,Entertainment,UPI,416
+ATQCUS1608,May,Groceries,Net Banking,209
+ATQCUS1403,August,Electronics,Net Banking,199
+ATQCUS1601,October,Entertainment,UPI,395
+ATQCUS0640,September,Electronics,Credit Card,2171
+ATQCUS0766,October,Health & Wellness,Net Banking,63
+ATQCUS0405,October,Travel,Net Banking,250
+ATQCUS0465,June,Entertainment,Debit Card,442
+ATQCUS0928,August,Bills,Debit Card,4825
+ATQCUS0703,August,Food,UPI,465
+ATQCUS3913,October,Bills,Credit Card,2536
+ATQCUS1589,August,Groceries,Credit Card,1413
+ATQCUS1829,September,Travel,UPI,1088
+ATQCUS3530,June,Travel,Credit Card,829
+ATQCUS3975,September,Electronics,Debit Card,232
+ATQCUS1758,October,Groceries,UPI,1781
+ATQCUS1301,October,Entertainment,Credit Card,349
+ATQCUS2322,May,Bills,UPI,500
+ATQCUS2733,May,Groceries,UPI,934
+ATQCUS3335,May,Electronics,Net Banking,281
+ATQCUS3580,July,Food,UPI,510
+ATQCUS3231,September,Apparel,Debit Card,376
+ATQCUS1409,May,Bills,UPI,430
+ATQCUS3274,October,Travel,Credit Card,274
+ATQCUS0344,June,Health & Wellness,Net Banking,159
+ATQCUS1679,October,Groceries,UPI,749
+ATQCUS2074,September,Apparel,UPI,803
+ATQCUS3998,August,Electronics,Credit Card,687
+ATQCUS2384,July,Bills,UPI,613
+ATQCUS3088,August,Health & Wellness,Debit Card,1610
+ATQCUS0482,June,Others,UPI,249
+ATQCUS1075,August,Electronics,Credit Card,3390
+ATQCUS0670,September,Bills,UPI,1033
+ATQCUS3866,August,Bills,Debit Card,82
+ATQCUS3935,July,Bills,Credit Card,1105
+ATQCUS1810,August,Travel,UPI,507
+ATQCUS3618,May,Apparel,UPI,266
+ATQCUS1492,October,Groceries,Net Banking,204
+ATQCUS2968,August,Apparel,Debit Card,795
+ATQCUS1796,June,Food,Net Banking,180
+ATQCUS2032,May,Travel,Debit Card,307
+ATQCUS2213,September,Electronics,Credit Card,3148
+ATQCUS1945,August,Health & Wellness,Credit Card,407
+ATQCUS0503,July,Travel,Net Banking,118
+ATQCUS3934,July,Electronics,Credit Card,655
+ATQCUS0982,June,Bills,Net Banking,392
+ATQCUS3014,May,Health & Wellness,UPI,960
+ATQCUS1325,October,Entertainment,Net Banking,78
+ATQCUS3370,September,Bills,UPI,245
+ATQCUS1941,October,Bills,Net Banking,445
+ATQCUS0873,September,Entertainment,Net Banking,120
+ATQCUS2714,July,Travel,UPI,831
+ATQCUS3251,June,Entertainment,Debit Card,1109
+ATQCUS0500,June,Groceries,Debit Card,713
+ATQCUS2060,June,Apparel,Net Banking,129
+ATQCUS3875,May,Others,Debit Card,38
+ATQCUS3856,June,Bills,Debit Card,97
+ATQCUS0335,May,Entertainment,Net Banking,211
+ATQCUS2236,August,Others,Credit Card,420
+ATQCUS3694,October,Bills,UPI,1285
+ATQCUS3608,August,Apparel,Credit Card,150
+ATQCUS0588,August,Travel,Net Banking,189
+ATQCUS3695,May,Food,Credit Card,464
+ATQCUS3604,June,Health & Wellness,UPI,127
+ATQCUS3273,July,Bills,Debit Card,135
+ATQCUS1229,June,Others,Debit Card,319
+ATQCUS1998,June,Bills,Net Banking,427
+ATQCUS1421,August,Others,Debit Card,130
+ATQCUS3143,September,Food,Debit Card,904
+ATQCUS3319,September,Entertainment,UPI,1240
+ATQCUS2904,June,Travel,Net Banking,121
+ATQCUS3433,July,Health & Wellness,UPI,228
+ATQCUS1592,May,Entertainment,Debit Card,168
+ATQCUS3605,July,Health & Wellness,Credit Card,315
+ATQCUS3981,September,Food,Credit Card,861
+ATQCUS1503,October,Health & Wellness,UPI,465
+ATQCUS3986,July,Electronics,Debit Card,257
+ATQCUS1992,July,Others,Net Banking,40
+ATQCUS3577,September,Apparel,Debit Card,198
+ATQCUS2755,June,Entertainment,Debit Card,115
+ATQCUS1356,September,Food,Debit Card,468
+ATQCUS0929,May,Food,Debit Card,578
+ATQCUS2045,June,Travel,Credit Card,354
+ATQCUS0119,August,Others,Credit Card,66
+ATQCUS0265,October,Entertainment,Debit Card,240
+ATQCUS3581,July,Others,UPI,81
+ATQCUS0606,June,Apparel,Net Banking,41
+ATQCUS0281,August,Travel,Net Banking,244
+ATQCUS1620,July,Apparel,Debit Card,171
+ATQCUS1872,August,Entertainment,Net Banking,249
+ATQCUS3285,October,Travel,Net Banking,59
+ATQCUS1995,May,Travel,Credit Card,422
+ATQCUS1097,October,Apparel,Net Banking,133
+ATQCUS1518,October,Travel,Credit Card,511
+ATQCUS2296,September,Groceries,Net Banking,546
+ATQCUS2141,October,Apparel,Debit Card,247
+ATQCUS1909,June,Health & Wellness,Credit Card,1104
+ATQCUS0730,June,Groceries,Credit Card,529
+ATQCUS2313,May,Bills,Debit Card,293
+ATQCUS1629,July,Health & Wellness,Net Banking,136
+ATQCUS2376,May,Travel,Net Banking,187
+ATQCUS2301,August,Groceries,Net Banking,200
+ATQCUS0745,September,Bills,Debit Card,656
+ATQCUS2945,August,Food,Debit Card,359
+ATQCUS2557,September,Travel,Credit Card,2761
+ATQCUS2891,May,Health & Wellness,Credit Card,3505
+ATQCUS3636,October,Food,Credit Card,910
+ATQCUS3562,August,Apparel,UPI,164
+ATQCUS1455,August,Groceries,Debit Card,1103
+ATQCUS2316,July,Apparel,Debit Card,344
+ATQCUS2130,October,Health & Wellness,UPI,786
+ATQCUS2683,May,Travel,Net Banking,170
+ATQCUS1450,May,Entertainment,Net Banking,129
+ATQCUS3889,September,Health & Wellness,Credit Card,371
+ATQCUS0552,May,Travel,Net Banking,107
+ATQCUS0419,August,Groceries,Credit Card,1767
+ATQCUS1456,July,Apparel,Credit Card,142
+ATQCUS1258,September,Food,Net Banking,192
+ATQCUS2628,October,Entertainment,Credit Card,419
+ATQCUS1961,August,Others,UPI,208
+ATQCUS2354,September,Health & Wellness,Net Banking,488
+ATQCUS1944,September,Health & Wellness,Debit Card,441
+ATQCUS2632,October,Groceries,Credit Card,668
+ATQCUS1134,July,Electronics,Credit Card,1489
+ATQCUS3574,June,Food,Credit Card,577
+ATQCUS0049,September,Entertainment,Debit Card,684
+ATQCUS2820,September,Others,Debit Card,144
+ATQCUS0293,October,Bills,UPI,915
+ATQCUS2057,June,Entertainment,Net Banking,196
+ATQCUS0417,August,Entertainment,Credit Card,483
+ATQCUS0305,July,Electronics,UPI,780
+ATQCUS1238,August,Bills,UPI,2069
+ATQCUS0350,May,Health & Wellness,Debit Card,338
+ATQCUS3719,August,Entertainment,UPI,294
+ATQCUS1633,July,Apparel,Net Banking,37
+ATQCUS1105,May,Travel,UPI,657
+ATQCUS1771,October,Travel,UPI,309
+ATQCUS0589,August,Electronics,Credit Card,1644
+ATQCUS3383,June,Apparel,Credit Card,551
+ATQCUS2321,July,Electronics,Net Banking,398
+ATQCUS3713,August,Health & Wellness,UPI,384
+ATQCUS2535,June,Apparel,Credit Card,1026
+ATQCUS3921,September,Bills,Debit Card,1610
+ATQCUS3079,May,Apparel,Credit Card,333
+ATQCUS3905,August,Bills,UPI,59
+ATQCUS3149,May,Groceries,Net Banking,304
+ATQCUS2597,July,Others,UPI,176
+ATQCUS3573,July,Health & Wellness,UPI,326
+ATQCUS3197,June,Electronics,Net Banking,192
+ATQCUS3624,September,Bills,Credit Card,4710
+ATQCUS0192,July,Others,UPI,120
+ATQCUS2665,September,Food,Credit Card,1176
+ATQCUS2577,June,Electronics,UPI,951
+ATQCUS2022,September,Bills,UPI,203
+ATQCUS2736,June,Apparel,Debit Card,1023
+ATQCUS1194,July,Entertainment,UPI,240
+ATQCUS0228,May,Electronics,Credit Card,2311
+ATQCUS0743,August,Electronics,UPI,965
+ATQCUS1509,September,Travel,UPI,309
+ATQCUS0250,October,Travel,Debit Card,536
+ATQCUS2235,June,Others,UPI,156
+ATQCUS3515,August,Travel,Debit Card,343
+ATQCUS2092,May,Food,Debit Card,509
+ATQCUS1843,July,Entertainment,UPI,184
+ATQCUS0263,October,Others,Credit Card,227
+ATQCUS2818,August,Apparel,Debit Card,670
+ATQCUS2746,August,Bills,UPI,540
+ATQCUS2363,October,Others,Net Banking,63
+ATQCUS2369,May,Food,Net Banking,88
+ATQCUS0812,May,Apparel,Net Banking,45
+ATQCUS0194,August,Groceries,Net Banking,561
+ATQCUS1650,June,Travel,UPI,889
+ATQCUS1605,September,Health & Wellness,Credit Card,837
+ATQCUS3140,July,Food,Credit Card,1305
+ATQCUS0610,June,Electronics,Net Banking,313
+ATQCUS1804,June,Groceries,UPI,902
+ATQCUS1959,August,Others,Debit Card,212
+ATQCUS2494,September,Apparel,Credit Card,815
+ATQCUS1574,July,Health & Wellness,Debit Card,437
+ATQCUS2066,August,Electronics,UPI,190
+ATQCUS2688,October,Food,Net Banking,259
+ATQCUS2451,September,Apparel,UPI,183
+ATQCUS3453,August,Food,Net Banking,288
+ATQCUS2007,May,Groceries,Net Banking,79
+ATQCUS1080,May,Groceries,UPI,1983
+ATQCUS2380,June,Groceries,Credit Card,976
+ATQCUS1916,September,Health & Wellness,UPI,311
+ATQCUS0319,July,Health & Wellness,UPI,433
+ATQCUS2068,August,Groceries,Debit Card,348
+ATQCUS1078,September,Bills,UPI,3171
+ATQCUS0433,October,Food,Debit Card,258
+ATQCUS2983,June,Food,Debit Card,246
+ATQCUS0550,July,Health & Wellness,Debit Card,168
+ATQCUS3519,August,Health & Wellness,Debit Card,210
+ATQCUS3665,July,Others,UPI,253
+ATQCUS0953,June,Food,UPI,456
+ATQCUS2021,August,Health & Wellness,UPI,749
+ATQCUS3973,July,Entertainment,Debit Card,90
+ATQCUS0894,October,Entertainment,Credit Card,1270
+ATQCUS3336,May,Food,Credit Card,496
+ATQCUS2443,May,Health & Wellness,Credit Card,544
+ATQCUS2499,August,Travel,Debit Card,509
+ATQCUS1805,May,Electronics,Net Banking,210
+ATQCUS0313,June,Groceries,Debit Card,812
+ATQCUS2681,July,Electronics,UPI,424
+ATQCUS3321,May,Health & Wellness,UPI,257
+ATQCUS1291,May,Travel,Credit Card,557
+ATQCUS3351,August,Groceries,UPI,589
+ATQCUS1847,August,Bills,Debit Card,1795
+ATQCUS1794,August,Entertainment,UPI,273
+ATQCUS2972,July,Travel,Debit Card,855
+ATQCUS1288,October,Others,Net Banking,82
+ATQCUS1784,September,Travel,Debit Card,614
+ATQCUS2267,October,Food,Net Banking,107
+ATQCUS1314,June,Health & Wellness,Debit Card,485
+ATQCUS1268,September,Others,UPI,145
+ATQCUS3812,October,Food,Debit Card,665
+ATQCUS1543,August,Electronics,Debit Card,1604
+ATQCUS3365,June,Groceries,UPI,635
+ATQCUS3155,October,Food,Credit Card,1188
+ATQCUS0934,September,Entertainment,Debit Card,1399
+ATQCUS2008,October,Electronics,Credit Card,989
+ATQCUS3620,October,Health & Wellness,Credit Card,941
+ATQCUS2549,May,Travel,Net Banking,446
+ATQCUS2182,September,Food,UPI,1084
+ATQCUS2167,October,Travel,UPI,589
+ATQCUS3385,August,Others,Credit Card,203
+ATQCUS3253,August,Others,UPI,353
+ATQCUS0140,October,Others,Credit Card,729
+ATQCUS1948,October,Travel,Debit Card,260
+ATQCUS0261,July,Travel,UPI,733
+ATQCUS0067,August,Entertainment,UPI,2451
+ATQCUS0872,September,Food,Net Banking,85
+ATQCUS3771,August,Electronics,Debit Card,348
+ATQCUS2149,August,Electronics,UPI,921
+ATQCUS3343,July,Travel,Credit Card,196
+ATQCUS2264,June,Groceries,Debit Card,507
+ATQCUS2890,September,Health & Wellness,Debit Card,3628
+ATQCUS3895,June,Electronics,Net Banking,112
+ATQCUS1480,September,Others,Credit Card,88
+ATQCUS3284,October,Health & Wellness,Debit Card,277
+ATQCUS1377,June,Travel,Debit Card,551
+ATQCUS3959,September,Travel,Debit Card,452
+ATQCUS0291,July,Entertainment,Credit Card,576
+ATQCUS3933,June,Travel,Credit Card,963
+ATQCUS0002,September,Food,UPI,2774
+ATQCUS2744,August,Bills,UPI,636
+ATQCUS3158,October,Groceries,Credit Card,977
+ATQCUS0571,October,Bills,Net Banking,337
+ATQCUS1724,August,Groceries,Debit Card,1012
+ATQCUS0583,September,Others,Debit Card,100
+ATQCUS2275,August,Others,Debit Card,160
+ATQCUS2266,October,Health & Wellness,Debit Card,612
+ATQCUS3809,October,Entertainment,UPI,982
+ATQCUS2722,June,Others,UPI,310
+ATQCUS1347,August,Health & Wellness,Debit Card,1317
+ATQCUS0810,October,Food,UPI,315
+ATQCUS1635,October,Bills,UPI,1127
+ATQCUS1414,August,Others,Net Banking,33
+ATQCUS3116,September,Entertainment,Credit Card,301
+ATQCUS1634,May,Bills,Net Banking,341
+ATQCUS2893,August,Electronics,UPI,1124
+ATQCUS1477,October,Bills,Debit Card,962
+ATQCUS1565,October,Others,Debit Card,117
+ATQCUS0135,October,Electronics,Debit Card,1485
+ATQCUS3826,June,Apparel,UPI,947
+ATQCUS2051,June,Travel,Net Banking,83
+ATQCUS3062,July,Groceries,Debit Card,328
+ATQCUS2397,July,Travel,Credit Card,879
+ATQCUS2454,August,Bills,Debit Card,312
+ATQCUS3084,October,Travel,Net Banking,311
+ATQCUS1275,October,Travel,Debit Card,797
+ATQCUS3425,June,Electronics,Credit Card,793
+ATQCUS3776,September,Apparel,UPI,854
+ATQCUS0601,June,Food,Net Banking,107
+ATQCUS1943,September,Entertainment,Debit Card,349
+ATQCUS0202,May,Entertainment,Debit Card,197
+ATQCUS0412,September,Travel,Net Banking,300
+ATQCUS2257,October,Apparel,UPI,362
+ATQCUS1862,June,Apparel,UPI,145
+ATQCUS2725,June,Health & Wellness,Net Banking,1007
+ATQCUS0186,October,Entertainment,Net Banking,126
+ATQCUS0560,June,Apparel,UPI,121
+ATQCUS1126,August,Travel,Credit Card,1166
+ATQCUS1290,October,Others,Net Banking,39
+ATQCUS2956,June,Health & Wellness,Net Banking,321
+ATQCUS3254,October,Health & Wellness,Net Banking,155
+ATQCUS0011,October,Others,Credit Card,348
+ATQCUS1448,May,Apparel,Net Banking,59
+ATQCUS2056,June,Apparel,Debit Card,845
+ATQCUS0846,June,Apparel,Net Banking,39
+ATQCUS3769,October,Apparel,Debit Card,714
+ATQCUS3139,June,Apparel,UPI,572
+ATQCUS3815,May,Electronics,Debit Card,388
+ATQCUS0522,September,Travel,Net Banking,358
+ATQCUS3095,June,Apparel,Net Banking,186
+ATQCUS0095,September,Others,Credit Card,113
+ATQCUS3417,May,Others,UPI,135
+ATQCUS2789,May,Entertainment,UPI,153
+ATQCUS2920,September,Apparel,Net Banking,269
+ATQCUS0547,October,Food,UPI,365
+ATQCUS3613,June,Others,Debit Card,70
+ATQCUS2827,June,Bills,Debit Card,569
+ATQCUS0299,May,Groceries,Credit Card,1244
+ATQCUS1175,May,Groceries,Debit Card,1008
+ATQCUS2915,September,Electronics,Credit Card,1410
+ATQCUS0177,October,Others,Net Banking,82
+ATQCUS2579,August,Apparel,Debit Card,455
+ATQCUS3633,July,Travel,Credit Card,1251
+ATQCUS2194,May,Electronics,Debit Card,577
+ATQCUS1098,August,Travel,Net Banking,326
+ATQCUS3842,October,Groceries,UPI,336
+ATQCUS0840,June,Entertainment,Net Banking,83
+ATQCUS3027,May,Groceries,UPI,386
+ATQCUS0838,August,Others,Net Banking,33
+ATQCUS1604,July,Apparel,UPI,90
+ATQCUS1016,May,Bills,Net Banking,487
+ATQCUS3295,September,Electronics,Credit Card,887
+ATQCUS1759,June,Others,Net Banking,130
+ATQCUS3323,June,Apparel,Debit Card,268
+ATQCUS3361,September,Health & Wellness,UPI,446
+ATQCUS3069,June,Apparel,Credit Card,573
+ATQCUS3184,August,Entertainment,Debit Card,895
+ATQCUS1214,October,Electronics,Net Banking,666
+ATQCUS0241,July,Health & Wellness,Credit Card,629
+ATQCUS2751,September,Groceries,Debit Card,614
+ATQCUS2715,May,Health & Wellness,Credit Card,2584
+ATQCUS1501,July,Electronics,Net Banking,130
+ATQCUS2750,October,Bills,Net Banking,223
+ATQCUS1818,June,Others,Net Banking,139
+ATQCUS1350,May,Others,UPI,135
+ATQCUS3210,July,Entertainment,Credit Card,1813
+ATQCUS2809,May,Entertainment,UPI,161
+ATQCUS0532,May,Apparel,UPI,171
+ATQCUS2420,August,Entertainment,Net Banking,89
+ATQCUS0604,May,Health & Wellness,Credit Card,573
+ATQCUS0048,July,Health & Wellness,Credit Card,436
+ATQCUS3534,September,Food,Net Banking,152
+ATQCUS3259,August,Others,Credit Card,239
+ATQCUS1404,August,Others,Credit Card,216
+ATQCUS3015,October,Health & Wellness,Debit Card,1684
+ATQCUS1800,May,Food,Net Banking,178
+ATQCUS0173,September,Electronics,Credit Card,3757
+ATQCUS2582,May,Food,UPI,338
+ATQCUS3506,June,Bills,Debit Card,1175
+ATQCUS0684,August,Travel,UPI,690
+ATQCUS1038,October,Electronics,UPI,1322
+ATQCUS0781,June,Electronics,Credit Card,2647
+ATQCUS3043,August,Groceries,Credit Card,671
+ATQCUS3893,June,Entertainment,Debit Card,508
+ATQCUS0439,May,Apparel,Debit Card,125
+ATQCUS3469,July,Food,Net Banking,128
+ATQCUS0010,October,Others,Credit Card,239
+ATQCUS1182,October,Apparel,Credit Card,266
+ATQCUS2095,September,Electronics,UPI,1450
+ATQCUS3563,October,Others,Net Banking,32
+ATQCUS1752,October,Others,Credit Card,331
+ATQCUS0586,May,Food,Debit Card,220
+ATQCUS3232,October,Travel,Credit Card,246
+ATQCUS0526,September,Apparel,Credit Card,506
+ATQCUS2062,June,Groceries,Debit Card,118
+ATQCUS3489,September,Others,Debit Card,145
+ATQCUS2145,September,Apparel,UPI,1064
+ATQCUS3434,September,Food,Credit Card,686
+ATQCUS2002,July,Bills,Credit Card,226
+ATQCUS1112,June,Apparel,Debit Card,191
+ATQCUS1187,September,Groceries,Debit Card,1635
+ATQCUS3346,June,Apparel,UPI,342
+ATQCUS3064,August,Apparel,Net Banking,303
+ATQCUS3246,July,Apparel,Debit Card,412
+ATQCUS0093,August,Others,Debit Card,59
+ATQCUS0544,September,Electronics,Net Banking,339
+ATQCUS0244,June,Travel,Net Banking,298
+ATQCUS3843,October,Travel,Debit Card,205
+ATQCUS2197,June,Food,UPI,1001
+ATQCUS0403,August,Others,Credit Card,384
+ATQCUS1520,July,Entertainment,UPI,114
+ATQCUS1267,October,Apparel,Credit Card,280
+ATQCUS0676,June,Apparel,Debit Card,37
+ATQCUS3814,June,Entertainment,Net Banking,162
+ATQCUS3250,September,Apparel,Debit Card,951
+ATQCUS2923,September,Bills,Credit Card,1190
+ATQCUS3378,October,Others,Debit Card,30
+ATQCUS2526,May,Entertainment,Debit Card,393
+ATQCUS1535,July,Entertainment,UPI,465
+ATQCUS1378,July,Electronics,Credit Card,1355
+ATQCUS0887,June,Bills,Net Banking,262
+ATQCUS1111,July,Apparel,UPI,126
+ATQCUS1806,June,Groceries,Debit Card,1126
+ATQCUS1762,August,Apparel,Net Banking,212
+ATQCUS1302,July,Travel,Credit Card,670
+ATQCUS2568,August,Groceries,Net Banking,460
+ATQCUS0123,June,Health & Wellness,Net Banking,49
+ATQCUS1407,October,Health & Wellness,Credit Card,576
+ATQCUS0315,August,Electronics,UPI,898
+ATQCUS3824,August,Health & Wellness,Debit Card,503
+ATQCUS2142,August,Entertainment,Net Banking,97
+ATQCUS1658,July,Health & Wellness,UPI,671
+ATQCUS1875,August,Travel,Net Banking,483
+ATQCUS3320,July,Travel,Credit Card,194
+ATQCUS0655,July,Others,UPI,90
+ATQCUS1415,June,Electronics,UPI,628
+ATQCUS3060,May,Others,Credit Card,150
+ATQCUS1990,May,Electronics,Net Banking,233
+ATQCUS2458,July,Health & Wellness,Credit Card,1823
+ATQCUS3586,September,Apparel,Debit Card,266
+ATQCUS1536,July,Health & Wellness,Net Banking,221
+ATQCUS0476,July,Bills,Net Banking,569
+ATQCUS3268,October,Groceries,Net Banking,59
+ATQCUS0327,October,Travel,Net Banking,317
+ATQCUS1793,July,Health & Wellness,Credit Card,587
+ATQCUS1695,August,Groceries,Credit Card,1561
+ATQCUS3729,August,Entertainment,Net Banking,470
+ATQCUS1710,June,Bills,Credit Card,2530
+ATQCUS1086,August,Others,UPI,311
+ATQCUS1018,May,Groceries,Credit Card,1158
+ATQCUS2166,June,Entertainment,Net Banking,54
+ATQCUS3867,October,Apparel,Debit Card,873
+ATQCUS0215,October,Food,Net Banking,191
+ATQCUS0907,May,Apparel,UPI,245
+ATQCUS1591,June,Others,UPI,129
+ATQCUS0533,May,Others,Net Banking,50
+ATQCUS0822,October,Health & Wellness,Debit Card,184
+ATQCUS3846,June,Entertainment,UPI,829
+ATQCUS2887,June,Health & Wellness,Debit Card,845
+ATQCUS3794,May,Entertainment,Debit Card,337
+ATQCUS3703,October,Food,Debit Card,363
+ATQCUS2508,June,Groceries,Credit Card,410
+ATQCUS3161,August,Entertainment,UPI,4081
+ATQCUS0955,July,Food,UPI,417
+ATQCUS3181,May,Others,Net Banking,25
+ATQCUS3548,September,Health & Wellness,Net Banking,127
+ATQCUS0744,August,Travel,UPI,526
+ATQCUS2237,June,Groceries,Debit Card,392
+ATQCUS1234,June,Travel,Credit Card,1295
+ATQCUS3535,July,Food,UPI,252
+ATQCUS0524,September,Others,Credit Card,316
+ATQCUS2277,September,Entertainment,Credit Card,1196
+ATQCUS0197,June,Electronics,Net Banking,342
+ATQCUS1538,June,Others,Credit Card,356
+ATQCUS1327,August,Travel,Debit Card,487
+ATQCUS3714,May,Health & Wellness,Credit Card,411
+ATQCUS1326,August,Entertainment,Debit Card,312
+ATQCUS1951,October,Bills,Net Banking,402
+ATQCUS1063,July,Groceries,Net Banking,308
+ATQCUS2490,September,Health & Wellness,Debit Card,345
+ATQCUS2578,October,Others,Credit Card,356
+ATQCUS1547,August,Apparel,Net Banking,160
+ATQCUS1782,August,Food,UPI,539
+ATQCUS2400,June,Entertainment,UPI,124
+ATQCUS1825,May,Electronics,Net Banking,405
+ATQCUS0046,May,Electronics,Debit Card,851
+ATQCUS2573,September,Groceries,Debit Card,1231
+ATQCUS2986,October,Food,Debit Card,261
+ATQCUS2554,August,Apparel,Net Banking,398
+ATQCUS3207,May,Entertainment,Net Banking,325
+ATQCUS0097,October,Food,UPI,465
+ATQCUS3760,June,Groceries,Debit Card,418
+ATQCUS0622,October,Food,Net Banking,166
+ATQCUS1527,August,Apparel,Net Banking,162
+ATQCUS1055,September,Health & Wellness,Credit Card,1178
+ATQCUS1892,October,Electronics,Credit Card,569
+ATQCUS0862,July,Groceries,UPI,1136
+ATQCUS3753,July,Electronics,Credit Card,846
+ATQCUS1285,June,Bills,Debit Card,1602
+ATQCUS3376,August,Food,UPI,565
+ATQCUS1413,October,Apparel,Debit Card,133
+ATQCUS0492,June,Groceries,Net Banking,372
+ATQCUS1201,July,Bills,UPI,1308
+ATQCUS2800,September,Entertainment,Net Banking,122
+ATQCUS2576,October,Entertainment,Debit Card,394
+ATQCUS2154,September,Apparel,UPI,634
+ATQCUS0382,July,Travel,Credit Card,920
+ATQCUS3675,June,Apparel,Debit Card,198
+ATQCUS2271,October,Groceries,Credit Card,705
+ATQCUS3012,August,Health & Wellness,Debit Card,2208
+ATQCUS3645,June,Travel,Net Banking,132
+ATQCUS1554,July,Apparel,UPI,166
+ATQCUS0665,May,Electronics,Credit Card,1053
+ATQCUS0358,October,Food,Net Banking,191
+ATQCUS2991,September,Health & Wellness,UPI,1299
+ATQCUS3070,September,Travel,Credit Card,1498
+ATQCUS1398,July,Others,Credit Card,91
+ATQCUS1719,May,Travel,UPI,595
+ATQCUS2334,August,Electronics,Net Banking,142
+ATQCUS1625,May,Food,Net Banking,72
+ATQCUS2738,September,Food,UPI,1331
+ATQCUS0366,May,Apparel,Net Banking,48
+ATQCUS1522,June,Bills,Net Banking,720
+ATQCUS3367,May,Groceries,Net Banking,102
+ATQCUS1230,June,Entertainment,UPI,541
+ATQCUS3610,July,Travel,Credit Card,417
+ATQCUS3013,May,Food,Net Banking,357
+ATQCUS3672,June,Entertainment,Debit Card,332
+ATQCUS0389,September,Bills,Credit Card,3102
+ATQCUS1664,July,Others,UPI,197
+ATQCUS0807,September,Entertainment,Net Banking,89
+ATQCUS3871,October,Electronics,UPI,513
+ATQCUS1073,September,Apparel,Net Banking,245
+ATQCUS1195,July,Others,Credit Card,158
+ATQCUS2302,September,Apparel,UPI,384
+ATQCUS2425,September,Bills,UPI,807
+ATQCUS0902,July,Groceries,UPI,2241
+ATQCUS2525,October,Health & Wellness,Credit Card,4267
+ATQCUS1400,July,Food,UPI,257
+ATQCUS0773,August,Bills,UPI,1373
+ATQCUS2865,June,Health & Wellness,Net Banking,247
+ATQCUS3987,August,Apparel,Debit Card,276
+ATQCUS2640,May,Travel,Credit Card,1073
+ATQCUS1833,July,Electronics,Net Banking,317
+ATQCUS3455,May,Others,UPI,229
+ATQCUS0277,October,Health & Wellness,UPI,389
+ATQCUS2620,August,Food,UPI,839
+ATQCUS0411,May,Apparel,Net Banking,41
+ATQCUS0452,August,Others,Net Banking,59
+ATQCUS3559,May,Groceries,Net Banking,232
+ATQCUS2292,June,Bills,Credit Card,1981
+ATQCUS2784,June,Health & Wellness,Debit Card,1269
+ATQCUS1663,May,Others,Credit Card,327
+ATQCUS2550,August,Others,Credit Card,522
+ATQCUS3244,May,Electronics,Net Banking,171
+ATQCUS0404,June,Food,Credit Card,571
+ATQCUS1152,August,Health & Wellness,UPI,960
+ATQCUS3290,September,Bills,Debit Card,229
+ATQCUS2551,October,Electronics,Net Banking,324
+ATQCUS0361,June,Food,Net Banking,111
+ATQCUS3134,July,Groceries,Debit Card,372
+ATQCUS0446,October,Electronics,UPI,740
+ATQCUS3590,August,Groceries,Debit Card,577
+ATQCUS1459,June,Food,Net Banking,133
+ATQCUS2851,October,Apparel,UPI,212
+ATQCUS1494,August,Food,Credit Card,308
+ATQCUS1756,August,Entertainment,UPI,374
+ATQCUS3552,September,Entertainment,Debit Card,450
+ATQCUS3983,June,Health & Wellness,UPI,704
+ATQCUS3992,September,Groceries,Net Banking,133
+ATQCUS1757,May,Travel,Debit Card,844
+ATQCUS2448,September,Travel,UPI,392
+ATQCUS3890,June,Travel,Debit Card,183
+ATQCUS3999,August,Food,Credit Card,481
+ATQCUS3411,September,Food,Net Banking,329
+ATQCUS2906,June,Groceries,Debit Card,844
+ATQCUS2034,September,Entertainment,Credit Card,1079
+ATQCUS3892,May,Entertainment,Debit Card,367
+ATQCUS3558,May,Groceries,Credit Card,798
+ATQCUS3373,October,Groceries,Debit Card,224
+ATQCUS2159,May,Travel,Credit Card,1220
+ATQCUS2595,September,Others,Debit Card,77
+ATQCUS0469,September,Health & Wellness,Net Banking,137
+ATQCUS0230,July,Apparel,UPI,156
+ATQCUS2492,September,Apparel,UPI,183
+ATQCUS3968,September,Bills,Debit Card,664
+ATQCUS3010,July,Electronics,Credit Card,507
+ATQCUS1357,October,Others,Debit Card,195
+ATQCUS2933,August,Electronics,Debit Card,262
+ATQCUS1361,June,Apparel,Net Banking,66
+ATQCUS3194,August,Travel,Credit Card,347
+ATQCUS0301,July,Groceries,Debit Card,750
+ATQCUS2242,October,Health & Wellness,Credit Card,1622
+ATQCUS1531,August,Travel,Debit Card,809
+ATQCUS1996,October,Electronics,Net Banking,230
+ATQCUS2765,September,Health & Wellness,Net Banking,610
+ATQCUS0227,May,Travel,Net Banking,237
+ATQCUS1171,July,Groceries,Debit Card,737
+ATQCUS0691,June,Electronics,UPI,714
+ATQCUS1713,October,Others,Credit Card,184
+ATQCUS0298,June,Groceries,Net Banking,429
+ATQCUS2502,June,Groceries,Net Banking,145
+ATQCUS2187,June,Groceries,UPI,954
+ATQCUS2071,May,Travel,Credit Card,241
+ATQCUS3484,June,Electronics,Net Banking,296
+ATQCUS0052,June,Food,Credit Card,774
+ATQCUS2023,May,Food,Credit Card,338
+ATQCUS0989,July,Food,UPI,1146
+ATQCUS2700,May,Others,UPI,215
+ATQCUS1216,October,Others,Credit Card,466
+ATQCUS1783,June,Bills,Debit Card,1692
+ATQCUS0285,June,Travel,Net Banking,241
+ATQCUS3337,October,Apparel,Debit Card,441
+ATQCUS3096,October,Electronics,Net Banking,185
+ATQCUS0630,July,Food,UPI,474
+ATQCUS0172,July,Food,UPI,716
+ATQCUS1146,May,Health & Wellness,Credit Card,956
+ATQCUS1391,July,Electronics,Debit Card,741
+ATQCUS1853,September,Food,Credit Card,583
+ATQCUS3529,October,Groceries,UPI,1903
+ATQCUS2600,August,Food,Net Banking,168
+ATQCUS0145,October,Health & Wellness,Net Banking,269
+ATQCUS1791,June,Electronics,Credit Card,1017
+ATQCUS2932,July,Food,Net Banking,119
+ATQCUS1425,August,Groceries,Credit Card,976
+ATQCUS3499,June,Groceries,Debit Card,845
+ATQCUS2517,September,Electronics,Credit Card,733
+ATQCUS1700,August,Entertainment,UPI,329
+ATQCUS1498,July,Food,UPI,358
+ATQCUS3848,July,Groceries,Net Banking,78
+ATQCUS2114,July,Food,Net Banking,161
+ATQCUS1370,May,Others,UPI,116
+ATQCUS0916,October,Food,Net Banking,328
+ATQCUS3234,October,Electronics,Net Banking,193
+ATQCUS1120,August,Electronics,Net Banking,324
+ATQCUS0426,October,Entertainment,Debit Card,206
+ATQCUS3381,July,Apparel,Credit Card,269
+ATQCUS0312,September,Groceries,Credit Card,2237
+ATQCUS1023,May,Health & Wellness,UPI,311
+ATQCUS2544,October,Food,Net Banking,383
+ATQCUS1449,June,Groceries,Net Banking,334
+ATQCUS1898,June,Apparel,Net Banking,67
+ATQCUS2245,September,Electronics,UPI,839
+ATQCUS1926,August,Others,Credit Card,216
+ATQCUS0950,September,Health & Wellness,UPI,704
+ATQCUS3752,October,Others,Net Banking,86
+ATQCUS3851,September,Health & Wellness,Credit Card,606
+ATQCUS3544,September,Electronics,Net Banking,304
+ATQCUS2505,September,Health & Wellness,Net Banking,170
+ATQCUS0888,August,Others,Debit Card,97
+ATQCUS2863,October,Food,UPI,316
+ATQCUS1328,September,Others,Debit Card,166
+ATQCUS3585,August,Apparel,Net Banking,87
+ATQCUS3163,August,Travel,UPI,793
+ATQCUS3262,August,Entertainment,Net Banking,722
+ATQCUS1217,August,Electronics,Debit Card,2460
+ATQCUS3863,July,Entertainment,Debit Card,158
+ATQCUS2812,September,Bills,UPI,768
+ATQCUS3724,May,Food,Net Banking,193
+ATQCUS2966,July,Food,Debit Card,603
+ATQCUS2005,July,Health & Wellness,Debit Card,1068
+ATQCUS1009,June,Health & Wellness,Debit Card,906
+ATQCUS2758,June,Others,Net Banking,80
+ATQCUS1866,October,Bills,Net Banking,1196
+ATQCUS1136,October,Groceries,Debit Card,1284
+ATQCUS2225,May,Food,Credit Card,396
+ATQCUS1656,October,Apparel,Debit Card,531
+ATQCUS3765,July,Food,UPI,1682
+ATQCUS0758,September,Health & Wellness,UPI,149
+ATQCUS3080,October,Others,Net Banking,63
+ATQCUS0644,May,Entertainment,Debit Card,92
+ATQCUS1153,September,Electronics,Debit Card,1263
+ATQCUS3091,May,Others,Net Banking,103
+ATQCUS1673,October,Health & Wellness,Net Banking,315
+ATQCUS2072,October,Groceries,Debit Card,223
+ATQCUS0625,August,Apparel,UPI,187
+ATQCUS2113,September,Electronics,Net Banking,728
+ATQCUS2070,May,Health & Wellness,Credit Card,606
+ATQCUS0441,June,Food,Credit Card,374
+ATQCUS3615,October,Travel,UPI,337
+ATQCUS0573,July,Entertainment,Debit Card,104
+ATQCUS2698,June,Bills,Net Banking,192
+ATQCUS0698,May,Bills,Net Banking,244
+ATQCUS2467,October,Travel,Net Banking,277
+ATQCUS1104,May,Food,Debit Card,427
+ATQCUS3872,May,Health & Wellness,UPI,569
+ATQCUS0253,August,Electronics,Debit Card,1025
+ATQCUS0779,June,Bills,Debit Card,1214
+ATQCUS3191,October,Entertainment,Net Banking,418
+ATQCUS2567,May,Food,Net Banking,216
+ATQCUS2612,October,Apparel,UPI,428
+ATQCUS0970,June,Groceries,Credit Card,1231
+ATQCUS0967,October,Entertainment,Net Banking,97
+ATQCUS2375,June,Apparel,Debit Card,367
+ATQCUS1541,September,Groceries,Net Banking,597
+ATQCUS3918,July,Electronics,Credit Card,2506
+ATQCUS3709,September,Health & Wellness,Credit Card,575
+ATQCUS1954,June,Bills,Debit Card,1299
+ATQCUS0930,May,Food,Debit Card,393
+ATQCUS2686,September,Apparel,Credit Card,1154
+ATQCUS3804,September,Entertainment,Credit Card,2046
+ATQCUS0787,May,Electronics,Net Banking,276
+ATQCUS3583,June,Bills,Debit Card,851
+ATQCUS2433,May,Electronics,Credit Card,465
+ATQCUS2735,May,Bills,Debit Card,964
+ATQCUS2390,October,Travel,Net Banking,165
+ATQCUS0449,July,Groceries,Debit Card,912
+ATQCUS3641,September,Apparel,UPI,167
+ATQCUS0990,October,Bills,Net Banking,787
+ATQCUS2671,May,Bills,Net Banking,272
+ATQCUS1150,September,Entertainment,Credit Card,754
+ATQCUS3072,October,Health & Wellness,Credit Card,1552
+ATQCUS2290,September,Others,Credit Card,753
+ATQCUS2434,May,Food,Net Banking,60
+ATQCUS0294,October,Bills,Debit Card,1550
+ATQCUS0795,August,Food,UPI,773
+ATQCUS2520,September,Electronics,Credit Card,1028
+ATQCUS2254,October,Food,Net Banking,141
+ATQCUS1408,September,Apparel,UPI,118
+ATQCUS1883,August,Health & Wellness,UPI,352
+ATQCUS3404,September,Bills,Credit Card,264
+ATQCUS2470,September,Others,Debit Card,168
+ATQCUS2219,July,Travel,Debit Card,781
+ATQCUS0783,July,Health & Wellness,Credit Card,786
+ATQCUS3954,October,Entertainment,Net Banking,87
+ATQCUS0801,May,Electronics,Debit Card,383
+ATQCUS2518,October,Groceries,UPI,628
+ATQCUS3117,June,Groceries,Net Banking,436
+ATQCUS3818,August,Groceries,Net Banking,112
+ATQCUS0557,September,Bills,Debit Card,1203
+ATQCUS2953,July,Apparel,Credit Card,328
+ATQCUS2118,June,Food,Net Banking,128
+ATQCUS1516,October,Others,Net Banking,56
+ATQCUS0609,July,Travel,Debit Card,339
+ATQCUS1096,June,Groceries,Credit Card,2263
+ATQCUS2530,September,Entertainment,Credit Card,1122
+ATQCUS0739,October,Entertainment,Net Banking,89
+ATQCUS3242,June,Others,Credit Card,83
+ATQCUS2987,July,Health & Wellness,Net Banking,878
+ATQCUS2667,August,Bills,UPI,666
+ATQCUS0592,June,Health & Wellness,Net Banking,101
+ATQCUS0236,May,Bills,Net Banking,563
+ATQCUS1389,August,Health & Wellness,Net Banking,256
+ATQCUS1342,October,Apparel,Net Banking,51
+ATQCUS1639,October,Entertainment,Net Banking,65
+ATQCUS3988,September,Bills,Net Banking,265
+ATQCUS2343,May,Food,Credit Card,509
+ATQCUS3462,July,Electronics,UPI,1054
+ATQCUS1860,August,Electronics,Net Banking,604
+ATQCUS2894,October,Others,Net Banking,145
+ATQCUS1867,June,Groceries,Credit Card,1019
+ATQCUS2365,August,Entertainment,Credit Card,515
+ATQCUS1505,September,Groceries,Net Banking,250
+ATQCUS3693,July,Entertainment,Credit Card,608
+ATQCUS2922,September,Apparel,Debit Card,516
+ATQCUS2895,May,Apparel,UPI,287
+ATQCUS3327,May,Electronics,Debit Card,453
+ATQCUS0870,June,Others,Net Banking,18
+ATQCUS0535,September,Others,Net Banking,76
+ATQCUS1154,May,Apparel,Debit Card,247
+ATQCUS3227,October,Health & Wellness,UPI,425
+ATQCUS1880,July,Health & Wellness,Debit Card,553
+ATQCUS1582,August,Apparel,Credit Card,448
+ATQCUS1333,August,Entertainment,Debit Card,347
+ATQCUS3967,August,Entertainment,Debit Card,138
+ATQCUS3406,May,Electronics,Net Banking,249
+ATQCUS1035,May,Travel,Net Banking,157
+ATQCUS2069,July,Food,Debit Card,357
+ATQCUS2381,August,Electronics,UPI,803
+ATQCUS3419,September,Bills,UPI,357
+ATQCUS1832,June,Food,Credit Card,399
+ATQCUS1688,August,Bills,UPI,1651
+ATQCUS2572,June,Apparel,Debit Card,1032
+ATQCUS1484,August,Others,Credit Card,188
+ATQCUS3800,October,Entertainment,Net Banking,141
+ATQCUS1542,October,Bills,Net Banking,818
+ATQCUS3629,June,Electronics,UPI,774
+ATQCUS2534,June,Groceries,Debit Card,1223
+ATQCUS2135,September,Health & Wellness,Debit Card,943
+ATQCUS0287,June,Bills,Debit Card,1154
+ATQCUS1512,June,Groceries,UPI,612
+ATQCUS2675,July,Electronics,Credit Card,850
+ATQCUS0092,May,Apparel,Debit Card,301
+ATQCUS1788,June,Apparel,UPI,123
+ATQCUS3925,May,Health & Wellness,UPI,500
+ATQCUS3459,July,Travel,UPI,1264
+ATQCUS3046,May,Groceries,Debit Card,790
+ATQCUS1677,August,Apparel,UPI,179
+ATQCUS2555,July,Travel,UPI,892
+ATQCUS3679,June,Health & Wellness,Debit Card,887
+ATQCUS0569,July,Others,Debit Card,42
+ATQCUS3137,July,Health & Wellness,Net Banking,160
+ATQCUS3264,July,Bills,Debit Card,377
+ATQCUS0794,August,Travel,Debit Card,759
+ATQCUS2661,September,Food,UPI,1262
+ATQCUS1358,September,Health & Wellness,Net Banking,211
+ATQCUS1978,August,Bills,Credit Card,1816
+ATQCUS0320,July,Entertainment,UPI,814
+ATQCUS1583,October,Food,UPI,428
+ATQCUS1058,May,Electronics,Net Banking,181
+ATQCUS0717,July,Electronics,Debit Card,314
+ATQCUS1213,September,Electronics,UPI,2158
+ATQCUS0138,June,Electronics,Credit Card,4669
+ATQCUS3510,October,Bills,Debit Card,1973
+ATQCUS3690,June,Entertainment,Credit Card,371
+ATQCUS1149,August,Bills,Net Banking,862
+ATQCUS3463,October,Entertainment,UPI,355
+ATQCUS1243,September,Electronics,UPI,2464
+ATQCUS2916,September,Electronics,Debit Card,916
+ATQCUS3835,May,Groceries,Credit Card,236
+ATQCUS2543,August,Food,Credit Card,741
+ATQCUS0751,October,Electronics,Net Banking,249
+ATQCUS0651,August,Food,Net Banking,111
+ATQCUS2523,August,Food,Debit Card,888
+ATQCUS1030,August,Travel,Credit Card,866
+ATQCUS2583,August,Bills,Credit Card,1634
+ATQCUS1801,August,Bills,Net Banking,900
+ATQCUS1965,August,Food,Credit Card,368
+ATQCUS2937,October,Electronics,Net Banking,113
+ATQCUS1660,June,Health & Wellness,UPI,958
+ATQCUS0998,August,Entertainment,Credit Card,765
+ATQCUS2344,August,Others,Net Banking,52
+ATQCUS0645,June,Apparel,UPI,49
+ATQCUS3743,September,Electronics,Net Banking,224
+ATQCUS2528,July,Health & Wellness,UPI,1314
+ATQCUS1549,May,Bills,Net Banking,643
+ATQCUS3288,May,Others,Net Banking,31
+ATQCUS0374,May,Entertainment,Net Banking,86
+ATQCUS1303,June,Others,Credit Card,203
+ATQCUS0091,October,Bills,Credit Card,483
+ATQCUS1432,July,Travel,UPI,334
+ATQCUS2016,August,Food,UPI,1111
+ATQCUS0833,October,Travel,UPI,738
+ATQCUS1042,September,Others,Net Banking,69
+ATQCUS1300,October,Health & Wellness,Net Banking,151
+ATQCUS0576,September,Others,Net Banking,38
+ATQCUS2659,October,Groceries,Credit Card,1220
+ATQCUS3410,June,Electronics,Net Banking,358
+ATQCUS1703,May,Entertainment,Net Banking,188
+ATQCUS0380,July,Bills,Net Banking,405
+ATQCUS3742,August,Travel,Debit Card,345
+ATQCUS0081,May,Health & Wellness,UPI,306
+ATQCUS0418,August,Apparel,Credit Card,325
+ATQCUS1980,October,Travel,Net Banking,449
+ATQCUS0058,October,Health & Wellness,UPI,253
+ATQCUS2910,September,Groceries,UPI,1178
+ATQCUS1595,October,Groceries,UPI,1280
+ATQCUS1460,May,Health & Wellness,UPI,286
+ATQCUS1579,September,Bills,Net Banking,477
+ATQCUS3939,October,Food,Debit Card,500
+ATQCUS2670,September,Food,Credit Card,588
+ATQCUS2935,September,Entertainment,Credit Card,366
+ATQCUS2805,July,Apparel,Credit Card,810
+ATQCUS1789,August,Health & Wellness,Credit Card,1187
+ATQCUS3051,August,Food,Credit Card,792
+ATQCUS3206,May,Bills,Debit Card,241
+ATQCUS1653,October,Bills,Debit Card,2880
+ATQCUS0786,May,Apparel,Debit Card,121
+ATQCUS2440,July,Apparel,Credit Card,509
+ATQCUS1753,July,Health & Wellness,Net Banking,737
+ATQCUS0841,October,Others,Net Banking,58
+ATQCUS2631,October,Others,UPI,92
+ATQCUS2093,July,Electronics,Debit Card,792
+ATQCUS2652,June,Bills,Debit Card,1516
+ATQCUS0442,October,Food,Credit Card,491
+ATQCUS3936,July,Others,UPI,99
+ATQCUS0310,October,Bills,Net Banking,395
+ATQCUS0322,September,Apparel,Net Banking,167
+ATQCUS1534,September,Apparel,Debit Card,480
+ATQCUS3504,June,Bills,Net Banking,665
+ATQCUS3750,October,Electronics,Net Banking,246
+ATQCUS0719,September,Electronics,UPI,849
+ATQCUS0104,October,Apparel,Net Banking,123
+ATQCUS1770,July,Health & Wellness,Credit Card,519
+ATQCUS0479,July,Health & Wellness,Debit Card,231
+ATQCUS3828,October,Bills,Net Banking,53
+ATQCUS2038,August,Travel,Net Banking,121
+ATQCUS2563,May,Entertainment,Debit Card,171
+ATQCUS1103,July,Groceries,Net Banking,752
+ATQCUS2780,July,Apparel,Net Banking,237
+ATQCUS3662,July,Travel,Net Banking,133
+ATQCUS2398,May,Electronics,Credit Card,540
+ATQCUS2547,August,Travel,UPI,1127
+ATQCUS0302,May,Entertainment,UPI,192
+ATQCUS1798,July,Apparel,Credit Card,187
+ATQCUS1559,May,Travel,Credit Card,456
+ATQCUS3113,October,Food,Credit Card,228
+ATQCUS1289,June,Health & Wellness,Debit Card,741
+ATQCUS1962,October,Food,UPI,609
+ATQCUS1508,June,Apparel,UPI,72
+ATQCUS2333,September,Food,Net Banking,131
+ATQCUS2930,September,Electronics,Net Banking,282
+ATQCUS0736,July,Apparel,Credit Card,155
+ATQCUS2480,October,Health & Wellness,Debit Card,487
+ATQCUS0437,July,Travel,UPI,422
+ATQCUS2295,August,Entertainment,Debit Card,200
+ATQCUS2464,September,Apparel,Credit Card,1268
+ATQCUS2417,July,Health & Wellness,Credit Card,882
+ATQCUS3377,July,Food,Debit Card,231
+ATQCUS1918,July,Entertainment,Debit Card,144
+ATQCUS3276,July,Others,UPI,141
+ATQCUS1864,October,Entertainment,Credit Card,435
+ATQCUS3617,October,Apparel,Net Banking,43
+ATQCUS0961,October,Travel,Credit Card,1282
+ATQCUS2328,September,Groceries,Net Banking,266
+ATQCUS1206,August,Groceries,UPI,1020
+ATQCUS0587,June,Food,Credit Card,468
+ATQCUS3862,May,Entertainment,Credit Card,366
+ATQCUS3301,October,Groceries,Net Banking,327
+ATQCUS0602,October,Health & Wellness,Net Banking,257
+ATQCUS3773,June,Entertainment,Credit Card,560
+ATQCUS0155,June,Others,Credit Card,438
+ATQCUS3788,October,Travel,Net Banking,101
+ATQCUS2538,August,Health & Wellness,Debit Card,2720
+ATQCUS2842,June,Travel,Credit Card,493
+ATQCUS1952,May,Entertainment,Debit Card,169
+ATQCUS0951,September,Electronics,Credit Card,3015
+ATQCUS3022,July,Others,Credit Card,488
+ATQCUS2885,September,Health & Wellness,Net Banking,390
+ATQCUS2010,May,Groceries,Net Banking,120
+ATQCUS1807,June,Electronics,Net Banking,373
+ATQCUS3447,July,Groceries,Net Banking,118
+ATQCUS3025,October,Travel,Credit Card,738
+ATQCUS1617,June,Travel,UPI,548
+ATQCUS1003,August,Bills,Credit Card,3633
+ATQCUS0450,May,Health & Wellness,Credit Card,474
+ATQCUS0198,October,Groceries,Debit Card,1331
+ATQCUS3030,May,Groceries,Credit Card,529
+ATQCUS3538,October,Bills,Credit Card,3909
+ATQCUS1931,June,Health & Wellness,Net Banking,262
+ATQCUS2050,October,Food,Net Banking,119
+ATQCUS1256,May,Others,Net Banking,47
+ATQCUS1212,October,Bills,Net Banking,930
+ATQCUS0461,July,Electronics,Debit Card,1086
+ATQCUS0948,August,Others,Net Banking,104
+ATQCUS2250,July,Health & Wellness,Debit Card,606
+ATQCUS0444,August,Entertainment,Net Banking,134
+ATQCUS3017,October,Apparel,Net Banking,406
+ATQCUS2249,June,Groceries,Net Banking,376
+ATQCUS0229,October,Others,Net Banking,110
+ATQCUS2584,July,Bills,Debit Card,851
+ATQCUS2299,September,Others,Debit Card,69
+ATQCUS0517,July,Groceries,Debit Card,1040
+ATQCUS0271,July,Groceries,Debit Card,871
+ATQCUS1912,October,Health & Wellness,Net Banking,707
+ATQCUS1701,October,Travel,UPI,569
+ATQCUS3446,October,Others,UPI,82
+ATQCUS1280,August,Bills,UPI,1437
+ATQCUS2855,May,Electronics,Debit Card,301
+ATQCUS0513,August,Others,Net Banking,58
+ATQCUS3631,August,Bills,UPI,1232
+ATQCUS0126,May,Health & Wellness,Debit Card,596
+ATQCUS0927,May,Travel,Net Banking,305
+ATQCUS1463,June,Bills,Credit Card,1588
+ATQCUS2957,August,Travel,Credit Card,638
+ATQCUS0144,June,Groceries,Credit Card,3054
+ATQCUS2829,June,Entertainment,Debit Card,79
+ATQCUS3444,July,Entertainment,Debit Card,411
+ATQCUS1906,June,Bills,Credit Card,1533
+ATQCUS0654,October,Apparel,Net Banking,23
+ATQCUS0153,May,Food,UPI,773
+ATQCUS1581,October,Travel,Net Banking,169
+ATQCUS3623,October,Food,Debit Card,387
+ATQCUS3598,May,Apparel,Debit Card,81
+ATQCUS3479,August,Bills,Net Banking,658
+ATQCUS1005,October,Electronics,Net Banking,433
+ATQCUS0359,June,Health & Wellness,UPI,439
+ATQCUS3380,June,Bills,Debit Card,87
+ATQCUS2484,July,Apparel,Net Banking,56
+ATQCUS3706,September,Health & Wellness,UPI,493
+ATQCUS2571,May,Entertainment,Debit Card,266
+ATQCUS3102,July,Entertainment,UPI,46
+ATQCUS3909,October,Electronics,Net Banking,83
+ATQCUS0898,May,Entertainment,Debit Card,511
+ATQCUS1572,September,Travel,Net Banking,268
+ATQCUS0800,August,Health & Wellness,Credit Card,1139
+ATQCUS1127,August,Apparel,Credit Card,323
+ATQCUS2346,May,Groceries,Net Banking,92
+ATQCUS2247,July,Groceries,Credit Card,1107
+ATQCUS3710,July,Health & Wellness,UPI,839
+ATQCUS3217,August,Entertainment,Credit Card,2458
+ATQCUS2834,June,Bills,Credit Card,794
+ATQCUS1294,July,Others,Net Banking,49
+ATQCUS3118,September,Groceries,Net Banking,467
+ATQCUS3154,July,Entertainment,Debit Card,1119
+ATQCUS0371,May,Electronics,Debit Card,430
+ATQCUS3886,May,Bills,UPI,53
+ATQCUS1102,July,Bills,Net Banking,972
+ATQCUS2626,August,Health & Wellness,UPI,1173
+ATQCUS2731,June,Electronics,Debit Card,589
+ATQCUS0189,July,Groceries,Net Banking,391
+ATQCUS2208,July,Health & Wellness,UPI,957
+ATQCUS2897,June,Travel,Credit Card,1161
+ATQCUS0339,October,Bills,Net Banking,902
+ATQCUS1754,June,Groceries,Credit Card,1463
+ATQCUS3440,July,Others,Debit Card,50
+ATQCUS3656,October,Electronics,Credit Card,1797
+ATQCUS2059,May,Others,Net Banking,50
+ATQCUS1773,June,Electronics,UPI,296
+ATQCUS3225,July,Food,UPI,826
+ATQCUS3602,August,Food,Credit Card,588
+ATQCUS2315,May,Travel,Net Banking,140
+ATQCUS3735,September,Bills,Net Banking,149
+ATQCUS2446,May,Health & Wellness,UPI,193
+ATQCUS1670,May,Food,Net Banking,268
+ATQCUS2721,August,Entertainment,Credit Card,478
+ATQCUS2947,August,Entertainment,Net Banking,47
+ATQCUS1482,August,Food,Credit Card,314
+ATQCUS2804,October,Bills,Net Banking,278
+ATQCUS3502,July,Groceries,Debit Card,1617
+ATQCUS1156,September,Health & Wellness,Credit Card,1651
+ATQCUS3432,June,Others,Credit Card,192
+ATQCUS1242,August,Others,Net Banking,74
+ATQCUS0078,July,Groceries,Debit Card,236
+ATQCUS2868,June,Apparel,Debit Card,271
+ATQCUS3033,July,Others,Net Banking,107
+ATQCUS0845,October,Apparel,Debit Card,124
+ATQCUS0238,October,Others,Debit Card,186
+ATQCUS3903,June,Bills,Net Banking,24
+ATQCUS0045,May,Apparel,UPI,528
+ATQCUS3085,May,Health & Wellness,Debit Card,668
+ATQCUS3035,July,Others,UPI,91
+ATQCUS3946,October,Entertainment,Net Banking,171
+ATQCUS2098,May,Bills,Debit Card,928
+ATQCUS0139,September,Groceries,Net Banking,892
+ATQCUS3635,May,Bills,UPI,819
+ATQCUS3171,August,Others,Credit Card,366
+ATQCUS2104,August,Travel,Net Banking,470
+ATQCUS2431,May,Apparel,Net Banking,47
+ATQCUS2044,August,Entertainment,UPI,1250
+ATQCUS1147,June,Food,UPI,434
+ATQCUS3736,July,Entertainment,Debit Card,518
+ATQCUS0923,August,Health & Wellness,Debit Card,1827
+ATQCUS3855,September,Health & Wellness,Net Banking,254
+ATQCUS2226,August,Apparel,Credit Card,917
+ATQCUS0033,May,Entertainment,Debit Card,505
+ATQCUS1443,June,Apparel,Debit Card,158
+ATQCUS2876,May,Food,Debit Card,220
+ATQCUS0984,September,Apparel,Debit Card,365
+ATQCUS2892,May,Health & Wellness,Credit Card,3093
+ATQCUS0069,July,Bills,Credit Card,449
+ATQCUS3497,May,Apparel,Credit Card,313
+ATQCUS2655,October,Groceries,Net Banking,513
+ATQCUS2437,August,Electronics,Net Banking,112
+ATQCUS3651,September,Entertainment,UPI,578
+ATQCUS2772,July,Others,Credit Card,143
+ATQCUS2190,July,Electronics,Debit Card,574
+ATQCUS3807,May,Bills,UPI,169
+ATQCUS2087,September,Groceries,Credit Card,1948
+ATQCUS0943,July,Health & Wellness,Credit Card,2309
+ATQCUS3520,October,Groceries,Debit Card,1031
+ATQCUS3716,September,Groceries,Credit Card,2289
+ATQCUS3133,August,Entertainment,Debit Card,94
+ATQCUS1697,October,Food,Debit Card,439
+ATQCUS3036,September,Others,Net Banking,125
+ATQCUS1259,September,Others,Net Banking,95
+ATQCUS0710,May,Electronics,Credit Card,1322
+ATQCUS1157,October,Bills,UPI,1248
+ATQCUS2293,June,Apparel,Net Banking,156
+ATQCUS1739,June,Food,Debit Card,358
+ATQCUS3834,August,Bills,Credit Card,179
+ATQCUS0687,August,Others,Debit Card,119
+ATQCUS2143,August,Bills,Net Banking,363
+ATQCUS2955,October,Travel,UPI,513
+ATQCUS0475,August,Apparel,UPI,369
+ATQCUS3310,June,Health & Wellness,Debit Card,253
+ATQCUS3403,October,Bills,UPI,165
+ATQCUS1976,June,Travel,Credit Card,722
+ATQCUS2004,May,Food,Net Banking,296
+ATQCUS1084,July,Food,Credit Card,745
+ATQCUS1429,June,Travel,Net Banking,81
+ATQCUS3949,July,Entertainment,Net Banking,54
+ATQCUS1675,September,Electronics,Credit Card,932
+ATQCUS3554,August,Bills,Debit Card,1376
+ATQCUS0029,May,Health & Wellness,UPI,330
+ATQCUS2013,September,Entertainment,Credit Card,1532
+ATQCUS3360,August,Others,UPI,237
+ATQCUS0564,August,Electronics,Debit Card,660
+ATQCUS1470,May,Entertainment,Debit Card,158
+ATQCUS2341,July,Others,Credit Card,298
+ATQCUS2512,August,Electronics,Credit Card,1024
+ATQCUS3882,October,Bills,UPI,63
+ATQCUS2094,October,Others,Debit Card,221
+ATQCUS1775,August,Travel,Debit Card,483
+ATQCUS0284,June,Travel,Net Banking,164
+ATQCUS1997,May,Apparel,UPI,48
+ATQCUS0767,August,Bills,Debit Card,689
+ATQCUS3325,October,Others,Debit Card,72
+ATQCUS1641,September,Electronics,Credit Card,1437
+ATQCUS1792,October,Travel,UPI,477
+ATQCUS1364,August,Health & Wellness,Debit Card,778
+ATQCUS0006,June,Electronics,UPI,1630
+ATQCUS1894,September,Electronics,Credit Card,758
+ATQCUS0174,September,Electronics,Credit Card,3430
+ATQCUS2965,May,Entertainment,Net Banking,85
+ATQCUS0168,July,Electronics,Net Banking,588
+ATQCUS2707,October,Apparel,Credit Card,502
+ATQCUS0623,June,Bills,Debit Card,913
+ATQCUS1088,August,Bills,UPI,3156
+ATQCUS1002,May,Apparel,Net Banking,132
+ATQCUS1964,October,Groceries,Credit Card,827
+ATQCUS3625,May,Food,Debit Card,245
+ATQCUS3911,August,Entertainment,Debit Card,483
+ATQCUS3452,May,Entertainment,Credit Card,1115
+ATQCUS0722,May,Apparel,Debit Card,58
+ATQCUS2727,July,Food,Credit Card,1143
+ATQCUS2430,September,Bills,Credit Card,728
+ATQCUS2319,August,Bills,Net Banking,372
+ATQCUS1651,September,Health & Wellness,UPI,990
+ATQCUS0900,July,Others,UPI,326
+ATQCUS2198,September,Entertainment,UPI,578
+ATQCUS2460,September,Electronics,UPI,1274
+ATQCUS0912,August,Entertainment,Credit Card,824
+ATQCUS0827,August,Food,Net Banking,134
+ATQCUS2926,October,Bills,Credit Card,623
+ATQCUS1478,July,Others,UPI,116
+ATQCUS0370,July,Travel,Net Banking,249
+ATQCUS0413,October,Bills,Net Banking,749
+ATQCUS0017,August,Food,Credit Card,713
+ATQCUS0398,June,Travel,Credit Card,1583
+ATQCUS0014,July,Apparel,Debit Card,274
+ATQCUS1209,June,Electronics,UPI,619
+ATQCUS0493,October,Others,Debit Card,88
+ATQCUS1338,June,Apparel,UPI,58
+ATQCUS0761,July,Travel,UPI,297
+ATQCUS1618,October,Others,UPI,88
+ATQCUS3829,October,Electronics,Debit Card,353
+ATQCUS1590,September,Bills,Debit Card,1973
+ATQCUS3002,June,Health & Wellness,Credit Card,981
+ATQCUS0525,September,Food,Credit Card,1163
+ATQCUS0070,August,Entertainment,UPI,1031
+ATQCUS0431,July,Apparel,UPI,189
+ATQCUS2617,September,Apparel,Credit Card,920
+ATQCUS0083,May,Travel,Credit Card,128
+ATQCUS1707,October,Travel,Credit Card,934
+ATQCUS3755,June,Others,Net Banking,108
+ATQCUS0036,October,Travel,Debit Card,185
+ATQCUS2639,May,Entertainment,Debit Card,151
+ATQCUS0582,September,Groceries,Net Banking,643
+ATQCUS1272,August,Travel,Credit Card,1093
+ATQCUS0897,May,Travel,UPI,575
+ATQCUS2260,September,Food,UPI,577
+ATQCUS2522,October,Food,Debit Card,150
+ATQCUS0826,May,Travel,Net Banking,152
+ATQCUS3822,May,Electronics,Net Banking,86
+ATQCUS3859,September,Others,Net Banking,36
+ATQCUS0387,May,Bills,Net Banking,272
+ATQCUS1727,May,Electronics,Net Banking,304
+ATQCUS2116,June,Groceries,Debit Card,285
+ATQCUS3252,July,Health & Wellness,Net Banking,107
+ATQCUS2958,August,Travel,Credit Card,794
+ATQCUS0764,June,Electronics,UPI,513
+ATQCUS1052,May,Groceries,UPI,1170
+ATQCUS0373,May,Electronics,Debit Card,450
+ATQCUS0379,August,Bills,Debit Card,1425
+ATQCUS0909,July,Travel,Debit Card,722
+ATQCUS1645,June,Entertainment,Debit Card,203
+ATQCUS0959,July,Entertainment,UPI,343
+ATQCUS3003,July,Food,Net Banking,257
+ATQCUS2588,September,Travel,Net Banking,267
+ATQCUS1485,September,Others,Credit Card,242
+ATQCUS2743,August,Food,Credit Card,780
+ATQCUS2657,May,Apparel,UPI,579
+ATQCUS1684,July,Entertainment,UPI,171
+ATQCUS3081,July,Electronics,Credit Card,266
+ATQCUS3031,August,Apparel,Debit Card,568
+ATQCUS2699,June,Travel,UPI,600
+ATQCUS2749,June,Groceries,Net Banking,299
+ATQCUS3786,August,Groceries,Debit Card,162
+ATQCUS1748,May,Electronics,Credit Card,1215
+ATQCUS0222,June,Entertainment,Credit Card,797
+ATQCUS1857,August,Entertainment,Credit Card,815
+ATQCUS0175,June,Groceries,Debit Card,681
+ATQCUS0940,June,Travel,Debit Card,834
+ATQCUS3037,September,Groceries,Debit Card,713
+ATQCUS0958,September,Apparel,Credit Card,621
+ATQCUS3591,May,Health & Wellness,Debit Card,79
+ATQCUS2874,May,Bills,Net Banking,121
+ATQCUS1861,May,Health & Wellness,UPI,256
+ATQCUS2025,August,Food,UPI,1110
+ATQCUS1627,July,Food,Debit Card,275
+ATQCUS1228,June,Health & Wellness,Debit Card,871
+ATQCUS1953,July,Apparel,Net Banking,91
+ATQCUS2405,June,Bills,Net Banking,123
+ATQCUS1269,October,Entertainment,UPI,248
+ATQCUS0125,June,Electronics,Net Banking,507
+ATQCUS2196,September,Food,Debit Card,699
+ATQCUS3680,May,Food,Credit Card,697
+ATQCUS2332,July,Health & Wellness,Debit Card,523
+ATQCUS2969,August,Groceries,Credit Card,929
+ATQCUS2650,July,Travel,Debit Card,1000
+ATQCUS3307,September,Others,Credit Card,300
+ATQCUS2171,June,Electronics,Net Banking,158
+ATQCUS1405,May,Groceries,UPI,435
+ATQCUS1966,July,Travel,UPI,197
+ATQCUS0537,September,Groceries,Net Banking,625
+ATQCUS2396,June,Health & Wellness,Debit Card,343
+ATQCUS3697,August,Groceries,UPI,785
+ATQCUS0478,August,Apparel,Net Banking,77
+ATQCUS3910,August,Food,Credit Card,262
+ATQCUS0196,June,Food,Credit Card,583
+ATQCUS0148,September,Apparel,UPI,409
+ATQCUS1616,August,Electronics,Credit Card,962
+ATQCUS1428,August,Food,Credit Card,413
+ATQCUS1145,September,Bills,UPI,1462
+ATQCUS1769,June,Food,Credit Card,429
+ATQCUS0723,August,Others,Credit Card,102
+ATQCUS0260,October,Electronics,UPI,969
+ATQCUS3667,June,Electronics,Debit Card,1934
+ATQCUS0296,May,Others,Credit Card,280
+ATQCUS0176,June,Entertainment,UPI,190
+ATQCUS1114,October,Bills,Credit Card,2155
+ATQCUS3599,August,Food,UPI,405
+ATQCUS3219,August,Entertainment,UPI,1251
+ATQCUS3487,June,Groceries,Credit Card,1352
+ATQCUS2155,September,Travel,Credit Card,1453
+ATQCUS2184,June,Apparel,Debit Card,447
+ATQCUS3185,August,Groceries,Net Banking,144
+ATQCUS3389,October,Travel,Debit Card,104
+ATQCUS2221,September,Health & Wellness,Debit Card,1095
+ATQCUS0303,October,Health & Wellness,Credit Card,583
+ATQCUS3393,May,Food,UPI,363
+ATQCUS3241,August,Entertainment,Net Banking,403
+ATQCUS3275,October,Apparel,Net Banking,111
+ATQCUS3813,June,Travel,Net Banking,78
+ATQCUS1282,May,Groceries,Net Banking,475
+ATQCUS0778,September,Groceries,UPI,2956
+ATQCUS3976,September,Entertainment,Net Banking,144
+ATQCUS1841,August,Bills,Credit Card,1728
+ATQCUS1137,May,Apparel,Debit Card,146
+ATQCUS0799,August,Others,UPI,178
+ATQCUS1011,August,Electronics,Debit Card,1632
+ATQCUS0391,September,Groceries,Debit Card,1774
+ATQCUS1626,May,Bills,Credit Card,1320
+ATQCUS1631,June,Electronics,Debit Card,420
+ATQCUS0082,May,Bills,UPI,168
+ATQCUS3507,September,Groceries,Debit Card,1925
+ATQCUS2669,October,Health & Wellness,Net Banking,383
+ATQCUS0750,May,Bills,Debit Card,465
+ATQCUS3382,August,Food,Net Banking,117
+ATQCUS3164,June,Apparel,Credit Card,764
+ATQCUS0839,October,Others,Net Banking,41
+ATQCUS1813,October,Entertainment,Credit Card,621
+ATQCUS0585,September,Food,Debit Card,380
+ATQCUS2036,August,Entertainment,Net Banking,225
+ATQCUS2781,August,Health & Wellness,Debit Card,2027
+ATQCUS3413,July,Groceries,Credit Card,486
+ATQCUS3189,May,Others,Credit Card,110
+ATQCUS3881,September,Others,Debit Card,90
+ATQCUS1767,September,Travel,Net Banking,470
+ATQCUS3852,October,Entertainment,UPI,668
+ATQCUS3257,May,Groceries,Credit Card,475
+ATQCUS3399,May,Bills,UPI,104
+ATQCUS2054,May,Travel,Credit Card,275
+ATQCUS0903,July,Others,UPI,318
+ATQCUS0351,June,Others,Net Banking,51
+ATQCUS2952,October,Health & Wellness,UPI,1189
+ATQCUS3513,July,Entertainment,Debit Card,158
+ATQCUS0041,May,Others,Net Banking,32
+ATQCUS1368,July,Food,Net Banking,209
+ATQCUS1369,July,Electronics,Net Banking,249
+ATQCUS1811,October,Food,UPI,625
+ATQCUS0187,June,Apparel,UPI,78
+ATQCUS1730,October,Others,Net Banking,91
+ATQCUS0983,May,Electronics,Net Banking,263
+ATQCUS0120,September,Travel,UPI,481
+ATQCUS2079,July,Others,Net Banking,88
+ATQCUS1240,October,Entertainment,Debit Card,672
+ATQCUS3784,October,Groceries,UPI,332
+ATQCUS1848,September,Entertainment,UPI,317
+ATQCUS2497,September,Electronics,Credit Card,1363
+ATQCUS0883,June,Apparel,Debit Card,54
+ATQCUS3179,September,Health & Wellness,UPI,302
+ATQCUS0115,July,Entertainment,Debit Card,398
+ATQCUS1065,August,Travel,Net Banking,213
+ATQCUS0056,June,Groceries,Net Banking,157
+ATQCUS1884,May,Others,Net Banking,38
+ATQCUS0976,September,Electronics,Debit Card,1271
+ATQCUS3415,October,Bills,Net Banking,116
+ATQCUS0485,October,Travel,UPI,834
+ATQCUS0565,September,Bills,Credit Card,1978
+ATQCUS3165,May,Bills,UPI,462
+ATQCUS0584,July,Electronics,Net Banking,229
+ATQCUS3985,August,Entertainment,Credit Card,465
+ATQCUS0399,October,Entertainment,UPI,365
+ATQCUS2823,May,Travel,Credit Card,398
+ATQCUS2485,May,Food,Net Banking,100
+ATQCUS0835,June,Food,Credit Card,536
+ATQCUS0707,July,Travel,Credit Card,978
+ATQCUS2228,August,Electronics,UPI,485
+ATQCUS2449,June,Health & Wellness,Debit Card,250
+ATQCUS2970,October,Food,Debit Card,587
+ATQCUS0715,October,Apparel,Net Banking,34
+ATQCUS3781,June,Travel,Debit Card,116
+ATQCUS3156,July,Bills,Debit Card,304
+ATQCUS3201,October,Food,Credit Card,533
+ATQCUS1168,July,Others,UPI,100
+ATQCUS1381,October,Bills,Debit Card,1826
+ATQCUS2180,July,Others,Debit Card,112
+ATQCUS0071,August,Electronics,Credit Card,1028
+ATQCUS1180,September,Entertainment,UPI,277
+ATQCUS3448,June,Apparel,Net Banking,74
+ATQCUS1720,May,Electronics,Credit Card,818
+ATQCUS2552,May,Entertainment,Net Banking,91
+ATQCUS1911,June,Apparel,UPI,97
+ATQCUS1672,October,Apparel,Net Banking,112
+ATQCUS2603,October,Others,Credit Card,346
+ATQCUS1722,May,Bills,Net Banking,640
+ATQCUS1671,October,Bills,Debit Card,1317
+ATQCUS0864,August,Entertainment,UPI,424
+ATQCUS1930,May,Bills,UPI,520
+ATQCUS3700,October,Apparel,Net Banking,33
+ATQCUS2337,July,Travel,UPI,713
+ATQCUS0937,October,Food,Credit Card,1052
+ATQCUS0221,May,Electronics,UPI,1324
+ATQCUS2606,October,Others,UPI,114
+ATQCUS0757,June,Apparel,UPI,66
+ATQCUS3160,July,Apparel,UPI,996
+ATQCUS0211,July,Others,UPI,167
+ATQCUS2459,August,Entertainment,Net Banking,132
+ATQCUS3115,May,Entertainment,UPI,79
+ATQCUS2262,September,Groceries,Credit Card,1096
+ATQCUS0823,July,Travel,Net Banking,156
+ATQCUS2753,October,Travel,Credit Card,856
+ATQCUS3109,May,Apparel,Net Banking,207
+ATQCUS1264,May,Entertainment,Net Banking,88
+ATQCUS2265,September,Groceries,Debit Card,812
+ATQCUS0147,June,Others,Debit Card,188
+ATQCUS3528,July,Groceries,Net Banking,342
+ATQCUS1166,June,Health & Wellness,Debit Card,751
+ATQCUS2685,July,Groceries,UPI,958
+ATQCUS3357,June,Others,Credit Card,171
+ATQCUS3937,August,Health & Wellness,Credit Card,1564
+ATQCUS3379,October,Bills,UPI,104
+ATQCUS3929,July,Food,Credit Card,838
+ATQCUS0512,July,Electronics,Credit Card,1526
+ATQCUS2001,August,Electronics,Credit Card,952
+ATQCUS0001,June,Travel,UPI,474
+ATQCUS2514,July,Travel,Net Banking,91
+ATQCUS2359,August,Travel,Credit Card,1829
+ATQCUS3283,August,Electronics,Net Banking,381
+ATQCUS1619,September,Apparel,Debit Card,223
+ATQCUS3825,July,Bills,Credit Card,210
+ATQCUS2931,September,Food,Credit Card,611
+ATQCUS3857,August,Bills,Credit Card,264
+ATQCUS0216,October,Others,Debit Card,166
+ATQCUS2720,June,Groceries,UPI,872
+ATQCUS3727,September,Apparel,Credit Card,399
+ATQCUS0106,October,Groceries,Net Banking,88
+ATQCUS0105,June,Entertainment,Credit Card,849
+ATQCUS0018,September,Others,UPI,293
+ATQCUS2444,September,Bills,Credit Card,1005
+ATQCUS0705,October,Travel,UPI,532
+ATQCUS1497,July,Groceries,Credit Card,567
+ATQCUS0925,September,Bills,Credit Card,6087
+ATQCUS0695,May,Groceries,Net Banking,234
+ATQCUS3532,September,Food,Credit Card,490
+ATQCUS0044,July,Travel,Debit Card,195
+ATQCUS3646,October,Entertainment,Debit Card,214
+ATQCUS3853,May,Groceries,Net Banking,30
+ATQCUS0965,August,Food,Debit Card,460
+ATQCUS1922,May,Food,Net Banking,78
+ATQCUS0714,June,Bills,Debit Card,512
+ATQCUS2258,June,Bills,Debit Card,400
+ATQCUS3261,June,Health & Wellness,Credit Card,516
+ATQCUS0348,August,Groceries,Net Banking,869
+ATQCUS2662,September,Others,Credit Card,997
+ATQCUS3951,June,Others,Credit Card,280
+ATQCUS1897,July,Groceries,Debit Card,750
+ATQCUS3431,May,Bills,UPI,170
+ATQCUS2678,May,Bills,Credit Card,1083
+ATQCUS1721,August,Electronics,Credit Card,855
+ATQCUS1263,May,Groceries,Net Banking,247
+ATQCUS2741,August,Food,Debit Card,457
+ATQCUS3790,July,Travel,Debit Card,216
+ATQCUS1440,May,Others,Debit Card,77
+ATQCUS3267,August,Health & Wellness,Net Banking,75
+ATQCUS3965,October,Food,UPI,869
+ATQCUS2963,June,Entertainment,Debit Card,176
+ATQCUS1020,May,Entertainment,Debit Card,209
+ATQCUS1652,September,Food,UPI,812
+ATQCUS1434,October,Bills,Credit Card,1358
+ATQCUS1383,October,Electronics,Net Banking,444
+ATQCUS2542,June,Others,Credit Card,525
+ATQCUS3215,June,Travel,UPI,619
+ATQCUS1786,August,Travel,Net Banking,826
+ATQCUS0425,May,Apparel,UPI,75
+ATQCUS0488,September,Others,Credit Card,394
+ATQCUS1955,August,Others,Net Banking,222
+ATQCUS1838,September,Health & Wellness,Net Banking,530
+ATQCUS3494,August,Food,Credit Card,579
+ATQCUS1661,October,Groceries,Credit Card,1286
+ATQCUS0820,July,Groceries,UPI,1053
+ATQCUS2404,September,Electronics,Debit Card,269
+ATQCUS0190,August,Bills,Net Banking,549
+ATQCUS0191,July,Health & Wellness,UPI,280
+ATQCUS0231,May,Food,Net Banking,126
+ATQCUS0089,July,Travel,Credit Card,257
+ATQCUS3576,May,Others,Credit Card,328
+ATQCUS0960,July,Others,Net Banking,52
+ATQCUS2998,August,Electronics,Debit Card,466
+ATQCUS1760,May,Apparel,Net Banking,145
+ATQCUS3894,August,Health & Wellness,UPI,937
+ATQCUS0267,July,Bills,Credit Card,1754
+ATQCUS1517,September,Travel,Credit Card,920
+ATQCUS0798,July,Health & Wellness,Debit Card,234
+ATQCUS0559,October,Others,Net Banking,39
+ATQCUS3173,July,Electronics,Credit Card,1473
+ATQCUS1070,June,Food,Debit Card,558
+ATQCUS3956,October,Travel,Credit Card,846
+ATQCUS0388,July,Travel,UPI,339
+ATQCUS2314,June,Others,Debit Card,124
+ATQCUS0855,July,Entertainment,UPI,337
+ATQCUS0534,September,Travel,Credit Card,2102
+ATQCUS0824,August,Health & Wellness,Debit Card,347
+ATQCUS1247,May,Health & Wellness,Credit Card,1771
+ATQCUS1845,September,Electronics,Credit Card,1296
+ATQCUS1254,May,Others,Net Banking,38
+ATQCUS0086,May,Entertainment,Net Banking,237
+ATQCUS1363,October,Apparel,UPI,170
+ATQCUS0865,July,Health & Wellness,Net Banking,49
+ATQCUS0328,May,Others,Net Banking,76
+ATQCUS3000,October,Apparel,Net Banking,218
+ATQCUS0596,September,Health & Wellness,Credit Card,637
+ATQCUS3584,August,Others,Net Banking,74
+ATQCUS2909,June,Entertainment,UPI,351
+ATQCUS1905,July,Health & Wellness,UPI,423
+ATQCUS3104,September,Others,UPI,35
+ATQCUS1173,June,Entertainment,UPI,397
+ATQCUS0458,May,Travel,UPI,898
+ATQCUS1143,October,Travel,UPI,646
+ATQCUS0932,September,Entertainment,Debit Card,1072
+ATQCUS2728,July,Travel,Debit Card,920
+ATQCUS3674,July,Health & Wellness,Debit Card,661
+ATQCUS0484,September,Entertainment,Credit Card,1132
+ATQCUS2990,July,Apparel,Debit Card,582
+ATQCUS1483,July,Electronics,Credit Card,693
+ATQCUS1569,June,Entertainment,Debit Card,193
+ATQCUS0580,May,Bills,UPI,823
+ATQCUS0392,July,Apparel,Net Banking,104
+ATQCUS0270,July,Health & Wellness,Debit Card,199
+ATQCUS2808,August,Health & Wellness,UPI,1161
+ATQCUS2300,September,Others,Credit Card,499
+ATQCUS0913,September,Bills,Debit Card,3758
+ATQCUS1751,August,Electronics,Net Banking,919
+ATQCUS3628,October,Health & Wellness,Debit Card,120
+ATQCUS0466,August,Food,UPI,693
+ATQCUS2285,May,Others,Debit Card,131
+ATQCUS2279,October,Others,UPI,341
+ATQCUS1255,July,Electronics,Credit Card,1685
+ATQCUS1191,October,Food,Debit Card,272
+ATQCUS1575,July,Entertainment,UPI,228
+ATQCUS0338,June,Electronics,Credit Card,3531
+ATQCUS2233,August,Apparel,Credit Card,442
+ATQCUS2099,May,Others,Net Banking,74
+ATQCUS0408,May,Food,Net Banking,284
+ATQCUS3850,June,Health & Wellness,UPI,452
+ATQCUS2973,May,Groceries,Credit Card,883
+ATQCUS1532,July,Travel,UPI,543
+ATQCUS0326,August,Others,Credit Card,636
+ATQCUS1079,September,Food,Credit Card,1454
+ATQCUS2455,August,Apparel,UPI,165
+ATQCUS1928,June,Health & Wellness,Net Banking,183
+ATQCUS0733,May,Travel,Credit Card,506
+ATQCUS1059,June,Health & Wellness,Debit Card,781
+ATQCUS1332,October,Groceries,Net Banking,429
+ATQCUS0575,June,Travel,UPI,609
+ATQCUS0225,August,Entertainment,Debit Card,446
+ATQCUS1577,September,Entertainment,Debit Card,424
+ATQCUS3486,October,Bills,UPI,1282
+ATQCUS0372,October,Apparel,Net Banking,36
+ATQCUS3912,September,Food,Net Banking,179
+ATQCUS2471,August,Travel,Net Banking,417
+ATQCUS2144,May,Health & Wellness,UPI,661
+ATQCUS0747,July,Health & Wellness,Net Banking,48
+ATQCUS2762,June,Travel,Net Banking,159
+ATQCUS0501,July,Groceries,Net Banking,247
+ATQCUS0280,August,Groceries,Credit Card,1661
+ATQCUS1416,September,Entertainment,Credit Card,518
+ATQCUS2886,September,Food,Debit Card,465
+ATQCUS2370,August,Entertainment,Net Banking,69
+ATQCUS1772,July,Travel,Net Banking,244
+ATQCUS3791,September,Electronics,UPI,651
+ATQCUS2366,October,Travel,Credit Card,2137
+ATQCUS1179,June,Electronics,Credit Card,813
+ATQCUS1683,May,Food,Net Banking,243
+ATQCUS2112,August,Entertainment,Debit Card,489
+ATQCUS3952,June,Apparel,Credit Card,648
+ATQCUS3266,September,Food,Debit Card,787
+ATQCUS3864,May,Electronics,UPI,331
+ATQCUS2305,August,Others,Net Banking,56
+ATQCUS0647,July,Food,UPI,256
+ATQCUS1310,June,Apparel,Debit Card,181
+ATQCUS2709,May,Apparel,Credit Card,648
+ATQCUS3428,August,Entertainment,Debit Card,438
+ATQCUS2610,May,Bills,UPI,891
+ATQCUS1706,October,Bills,Net Banking,1294
+ATQCUS0574,October,Others,Debit Card,48
+ATQCUS2821,August,Entertainment,Debit Card,99
+ATQCUS0171,July,Groceries,UPI,2745
+ATQCUS3076,August,Entertainment,Net Banking,161
+ATQCUS3396,September,Entertainment,Debit Card,696
+ATQCUS3135,July,Others,UPI,67
+ATQCUS2162,June,Electronics,Debit Card,261
+ATQCUS3555,May,Others,UPI,185
+ATQCUS0424,May,Travel,Net Banking,108
+ATQCUS3542,July,Entertainment,Net Banking,174
+ATQCUS1750,June,Health & Wellness,Credit Card,1082
+ATQCUS1718,October,Health & Wellness,Net Banking,762
+ATQCUS3474,May,Entertainment,UPI,327
+ATQCUS2602,July,Bills,Credit Card,1467
+ATQCUS2624,July,Entertainment,UPI,302
+ATQCUS2691,May,Apparel,Net Banking,131
+ATQCUS1091,May,Food,Credit Card,865
+ATQCUS0813,September,Travel,Debit Card,262
+ATQCUS1276,October,Groceries,UPI,1047
+ATQCUS3123,May,Travel,Debit Card,616
+ATQCUS2164,May,Groceries,Credit Card,736
+ATQCUS2540,September,Electronics,UPI,1049
+ATQCUS2566,June,Entertainment,UPI,420
+ATQCUS2085,June,Electronics,Net Banking,237
+ATQCUS0200,October,Electronics,Credit Card,2048
+ATQCUS3068,October,Bills,Debit Card,775
+ATQCUS1550,September,Apparel,Debit Card,593
+ATQCUS0212,August,Groceries,Credit Card,3253
+ATQCUS0784,May,Travel,UPI,855
+ATQCUS1766,October,Others,Credit Card,165
+ATQCUS1308,October,Groceries,Debit Card,997
+ATQCUS2177,August,Food,UPI,611
+ATQCUS2107,May,Entertainment,Net Banking,82
+ATQCUS3797,September,Others,Debit Card,57
+ATQCUS0713,October,Apparel,Credit Card,146
+ATQCUS3443,July,Food,Debit Card,211
+ATQCUS1248,August,Bills,UPI,2151
+ATQCUS1318,August,Apparel,Debit Card,245
+ATQCUS0386,October,Groceries,Credit Card,1680
+ATQCUS0844,May,Travel,UPI,594
+ATQCUS2378,October,Entertainment,Credit Card,393
+ATQCUS3087,June,Groceries,UPI,239
+ATQCUS2273,June,Others,Credit Card,646
+ATQCUS0510,June,Apparel,Net Banking,23
+ATQCUS0777,July,Travel,UPI,784
+ATQCUS2126,September,Electronics,Credit Card,1275
+ATQCUS1493,May,Entertainment,Debit Card,198
+ATQCUS1056,June,Travel,Debit Card,397
+ATQCUS1373,June,Health & Wellness,Credit Card,905
+ATQCUS3904,July,Groceries,Credit Card,110
+ATQCUS1561,May,Others,Debit Card,90
+ATQCUS3145,October,Health & Wellness,Debit Card,370
+ATQCUS2879,August,Travel,Credit Card,534
+ATQCUS3879,July,Groceries,Net Banking,62
+ATQCUS0246,October,Entertainment,UPI,502
+ATQCUS3524,June,Health & Wellness,Debit Card,250
+ATQCUS3962,May,Bills,Debit Card,735
+ATQCUS1121,May,Electronics,Debit Card,526
+ATQCUS1551,July,Food,Net Banking,161
+ATQCUS1844,June,Bills,Net Banking,765
+ATQCUS0352,September,Apparel,Debit Card,314
+ATQCUS3938,September,Health & Wellness,Net Banking,396
+ATQCUS1567,July,Travel,Net Banking,149
+ATQCUS3125,June,Food,Credit Card,246
+ATQCUS2807,October,Bills,Credit Card,1947
+ATQCUS2732,May,Electronics,Credit Card,1044
+ATQCUS3639,June,Groceries,UPI,1093
+ATQCUS0179,October,Health & Wellness,UPI,346
+ATQCUS3270,September,Travel,Credit Card,241
+ATQCUS2466,August,Groceries,Debit Card,649
+ATQCUS2127,May,Travel,UPI,713
+ATQCUS2423,August,Bills,Debit Card,478
+ATQCUS3816,October,Entertainment,Credit Card,1552
+ATQCUS3670,October,Entertainment,Net Banking,91
+ATQCUS0292,September,Electronics,Net Banking,278
+ATQCUS2647,September,Apparel,Debit Card,1387
+ATQCUS3341,September,Apparel,UPI,723
+ATQCUS0137,October,Groceries,Debit Card,1761
+ATQCUS3142,June,Health & Wellness,UPI,475
+ATQCUS1004,September,Food,Debit Card,924
+ATQCUS0785,October,Electronics,Debit Card,669
+ATQCUS3038,May,Health & Wellness,Net Banking,678
+ATQCUS3059,August,Electronics,UPI,589
+ATQCUS2468,July,Apparel,UPI,471
+ATQCUS2482,July,Apparel,Credit Card,700
+ATQCUS3049,May,Groceries,Net Banking,297
+ATQCUS1649,June,Health & Wellness,Debit Card,740
+ATQCUS3247,May,Others,Debit Card,39
+ATQCUS1871,October,Apparel,UPI,163
+ATQCUS0456,June,Bills,Net Banking,328
+ATQCUS3400,May,Apparel,UPI,129
+ATQCUS2908,June,Others,Net Banking,94
+ATQCUS3107,August,Entertainment,Credit Card,238
+ATQCUS3249,May,Electronics,Credit Card,1509
+ATQCUS0918,June,Groceries,Debit Card,2471
+ATQCUS0629,October,Electronics,Net Banking,346
+ATQCUS3795,July,Groceries,Credit Card,124
+ATQCUS1886,June,Bills,Credit Card,990
+ATQCUS2872,September,Health & Wellness,UPI,949
+ATQCUS2984,August,Travel,Credit Card,1094
+ATQCUS2174,October,Travel,UPI,674
+ATQCUS1467,September,Travel,Net Banking,130
+ATQCUS0562,September,Others,Credit Card,216
+ATQCUS2102,October,Travel,UPI,1935
+ATQCUS1742,July,Entertainment,Net Banking,186
+ATQCUS3841,July,Groceries,Credit Card,218
+ATQCUS3877,May,Groceries,UPI,179
+ATQCUS2742,October,Entertainment,Net Banking,62
+ATQCUS1812,July,Bills,UPI,1300
+ATQCUS0110,July,Apparel,Net Banking,176
+ATQCUS1488,June,Entertainment,Debit Card,131
+ATQCUS3272,June,Food,UPI,626
+ATQCUS0850,September,Bills,Net Banking,468
+ATQCUS2183,June,Entertainment,UPI,472
+ATQCUS0742,July,Health & Wellness,Net Banking,92
+ATQCUS3065,August,Apparel,UPI,302
+ATQCUS1914,July,Apparel,Debit Card,221
+ATQCUS0480,June,Electronics,Credit Card,2758
+ATQCUS1270,July,Electronics,Net Banking,288
+ATQCUS0141,July,Electronics,UPI,1624
+ATQCUS2996,September,Food,Credit Card,763
+ATQCUS0851,September,Travel,Debit Card,789
+ATQCUS3001,July,Health & Wellness,Net Banking,584
+ATQCUS3344,August,Food,Credit Card,504
+ATQCUS0103,June,Groceries,Debit Card,187
+ATQCUS2220,September,Food,Debit Card,916
+ATQCUS2565,October,Bills,Net Banking,678
+ATQCUS2598,October,Apparel,Debit Card,609
+ATQCUS1979,October,Travel,Credit Card,750
+ATQCUS1606,June,Apparel,Debit Card,160
+ATQCUS0797,July,Food,Credit Card,956
+ATQCUS3831,May,Entertainment,Credit Card,401
+ATQCUS2318,August,Apparel,Debit Card,402
+ATQCUS3009,June,Electronics,UPI,124
+ATQCUS1821,July,Travel,Net Banking,688
+ATQCUS2086,September,Others,UPI,685
+ATQCUS2090,July,Food,Net Banking,191
+ATQCUS2524,July,Apparel,Net Banking,283
+ATQCUS0032,July,Others,Net Banking,24
+ATQCUS3296,September,Food,Debit Card,448
+ATQCUS2040,September,Health & Wellness,UPI,451
+ATQCUS0631,August,Groceries,Credit Card,2228
+ATQCUS3845,August,Electronics,UPI,1020
+ATQCUS1183,October,Apparel,Debit Card,182
+ATQCUS0436,August,Health & Wellness,UPI,353
+ATQCUS3178,June,Food,Debit Card,215
+ATQCUS2289,May,Health & Wellness,Net Banking,304
+ATQCUS1320,July,Apparel,Net Banking,96
+ATQCUS0741,October,Others,Net Banking,27
+ATQCUS1251,September,Bills,UPI,2004
+ATQCUS2383,August,Bills,Credit Card,1837
+ATQCUS0598,October,Travel,UPI,770
+ATQCUS3652,June,Food,Credit Card,1188
+ATQCUS0968,July,Apparel,Debit Card,202
+ATQCUS2811,September,Health & Wellness,Net Banking,633
+ATQCUS1298,October,Bills,Net Banking,422
+ATQCUS1578,June,Health & Wellness,Debit Card,564
+ATQCUS0832,June,Bills,Net Banking,289
+ATQCUS2705,October,Apparel,Net Banking,196
+ATQCUS2186,October,Groceries,Credit Card,2629
+ATQCUS3057,September,Others,Net Banking,163
+ATQCUS1050,June,Entertainment,Debit Card,215
+ATQCUS3777,June,Food,Debit Card,303
+ATQCUS0991,October,Electronics,Debit Card,1459
+ATQCUS1828,May,Health & Wellness,Debit Card,857
+ATQCUS1681,May,Apparel,Credit Card,251
+ATQCUS0349,October,Others,Credit Card,527
+ATQCUS3518,August,Bills,Net Banking,454
+ATQCUS1887,September,Apparel,Net Banking,115
+ATQCUS1116,September,Apparel,UPI,233
+ATQCUS0593,September,Others,Debit Card,87
+ATQCUS0566,October,Travel,UPI,901
+ATQCUS1417,September,Bills,UPI,765
+ATQCUS0572,October,Electronics,Credit Card,1067
+ATQCUS1699,June,Others,Debit Card,116
+ATQCUS0788,September,Others,Credit Card,562
+ATQCUS1200,August,Health & Wellness,Debit Card,534
+ATQCUS3439,July,Groceries,Debit Card,243
+ATQCUS1045,August,Health & Wellness,Credit Card,1270
+ATQCUS1973,May,Entertainment,UPI,275
+ATQCUS3702,July,Apparel,Credit Card,301
+ATQCUS3058,September,Others,Net Banking,119
+ATQCUS1319,June,Health & Wellness,Debit Card,353
+ATQCUS0416,June,Food,Debit Card,330
+ATQCUS0694,September,Apparel,Credit Card,337
+ATQCUS2082,September,Food,Credit Card,1726
+ATQCUS3945,July,Entertainment,Debit Card,211
+ATQCUS2533,August,Apparel,Debit Card,1498
+ATQCUS0815,July,Apparel,UPI,98
+ATQCUS3854,June,Electronics,Credit Card,339
+ATQCUS0156,May,Travel,Debit Card,583
+ATQCUS0957,July,Apparel,Credit Card,706
+ATQCUS2486,October,Bills,UPI,481
+ATQCUS3166,June,Entertainment,Credit Card,2241
+ATQCUS0454,October,Entertainment,Credit Card,798
+ATQCUS3644,September,Groceries,UPI,1839
+ATQCUS3029,October,Entertainment,Debit Card,52
+ATQCUS3144,August,Apparel,UPI,1197
+ATQCUS1725,May,Entertainment,Debit Card,276
+ATQCUS2752,June,Electronics,Debit Card,294
+ATQCUS1061,October,Groceries,Net Banking,469
+ATQCUS3619,May,Health & Wellness,Net Banking,96
+ATQCUS1410,June,Bills,Net Banking,326
+ATQCUS2810,October,Entertainment,UPI,257
+ATQCUS0877,May,Food,Credit Card,306
+ATQCUS1155,May,Bills,UPI,1400
+ATQCUS0289,October,Food,Credit Card,430
+ATQCUS1069,September,Apparel,Debit Card,577
+ATQCUS0169,May,Apparel,Credit Card,521
+ATQCUS3353,July,Others,Debit Card,42
+ATQCUS3468,August,Apparel,UPI,161
+ATQCUS2979,May,Entertainment,Debit Card,93
+ATQCUS1130,June,Apparel,Debit Card,241
+ATQCUS1768,September,Others,Debit Card,104
+ATQCUS2844,May,Electronics,UPI,181
+ATQCUS3287,September,Entertainment,Credit Card,2242
+ATQCUS3054,July,Health & Wellness,UPI,902
+ATQCUS0072,July,Others,UPI,132
+ATQCUS1555,May,Others,Net Banking,39
+ATQCUS3582,August,Entertainment,UPI,364
+ATQCUS1636,October,Health & Wellness,Credit Card,500
+ATQCUS0966,August,Health & Wellness,Credit Card,1301
+ATQCUS0910,August,Groceries,Debit Card,2479
+ATQCUS0614,October,Bills,Credit Card,2816
+ATQCUS3338,October,Others,Net Banking,49
+ATQCUS0199,July,Food,Debit Card,196
+ATQCUS3483,August,Health & Wellness,Net Banking,115
+ATQCUS3593,August,Travel,Net Banking,138
+ATQCUS3188,May,Electronics,Debit Card,433
+ATQCUS0472,June,Travel,Credit Card,1833
+ATQCUS1687,October,Groceries,Net Banking,708
+ATQCUS2710,October,Electronics,Net Banking,127
+ATQCUS3414,May,Bills,Credit Card,372
+ATQCUS0816,June,Groceries,Credit Card,912
+ATQCUS0182,July,Bills,Debit Card,599
+ATQCUS3972,August,Bills,Net Banking,257
+ATQCUS0546,October,Electronics,UPI,805
+ATQCUS2679,June,Entertainment,Credit Card,186
+ATQCUS0369,September,Apparel,Net Banking,36
+ATQCUS0165,July,Others,UPI,158
+ATQCUS1117,June,Health & Wellness,Net Banking,259
+ATQCUS0486,May,Health & Wellness,Credit Card,995
+ATQCUS3233,June,Others,Debit Card,73
+ATQCUS3333,May,Others,UPI,124
+ATQCUS3876,May,Apparel,Debit Card,476
+ATQCUS2288,October,Bills,Credit Card,2275
+ATQCUS2270,September,Electronics,Net Banking,225
+ATQCUS0577,September,Groceries,Net Banking,500
+ATQCUS3868,August,Electronics,UPI,580
+ATQCUS3205,October,Travel,Net Banking,88
+ATQCUS1469,September,Others,Net Banking,52
+ATQCUS2401,August,Apparel,UPI,244
+ATQCUS0987,August,Health & Wellness,Credit Card,1474
+ATQCUS3861,October,Electronics,UPI,352
+ATQCUS0746,August,Health & Wellness,Debit Card,194
+ATQCUS1092,September,Others,Debit Card,636
+ATQCUS3597,June,Food,Net Banking,81
+ATQCUS2770,September,Electronics,Credit Card,786
+ATQCUS0854,October,Food,UPI,493
+ATQCUS2374,June,Bills,Net Banking,165
+ATQCUS1418,October,Food,UPI,278
+ATQCUS0447,August,Travel,UPI,654
+ATQCUS3168,June,Bills,UPI,373
+ATQCUS2695,May,Others,UPI,127
+ATQCUS0729,September,Food,Credit Card,370
+ATQCUS1305,June,Electronics,Debit Card,759
+ATQCUS0540,July,Apparel,Net Banking,63
+ATQCUS1740,July,Others,UPI,49
+ATQCUS2570,October,Others,Credit Card,280
+ATQCUS3471,July,Bills,Credit Card,3211
+ATQCUS0496,October,Health & Wellness,UPI,184
+ATQCUS3258,October,Entertainment,UPI,2099
+ATQCUS1142,September,Apparel,Debit Card,468
+ATQCUS2928,July,Bills,Net Banking,263
+ATQCUS1237,July,Apparel,Net Banking,153
+ATQCUS3045,October,Entertainment,UPI,188
+ATQCUS0255,July,Electronics,Credit Card,976
+ATQCUS0329,October,Entertainment,Debit Card,310
+ATQCUS3720,May,Groceries,Debit Card,585
+ATQCUS1558,September,Food,UPI,509
+ATQCUS2110,September,Electronics,Credit Card,2659
+ATQCUS0357,August,Electronics,Credit Card,4700
+ATQCUS0964,September,Electronics,UPI,1154
+ATQCUS1170,September,Apparel,Debit Card,203
+ATQCUS1260,October,Electronics,Net Banking,282
+ATQCUS2452,August,Groceries,UPI,384
+ATQCUS0249,July,Others,UPI,159
+ATQCUS3757,May,Others,Net Banking,46
+ATQCUS2030,June,Health & Wellness,Credit Card,898
+ATQCUS3187,June,Bills,Net Banking,66
+ATQCUS3263,July,Groceries,UPI,914
+ATQCUS1994,September,Entertainment,UPI,236
+ATQCUS0760,June,Others,Debit Card,73
+ATQCUS0406,June,Entertainment,Credit Card,589
+ATQCUS3052,August,Electronics,Credit Card,873
+ATQCUS0568,October,Food,Credit Card,307
+ATQCUS0354,June,Travel,Credit Card,2510
+ATQCUS2760,June,Others,Credit Card,91
+ATQCUS0608,August,Apparel,Net Banking,97
+ATQCUS0749,July,Entertainment,Debit Card,141
+ATQCUS1989,July,Health & Wellness,Net Banking,458
+ATQCUS2739,May,Apparel,Net Banking,210
+ATQCUS0170,May,Travel,UPI,1187
+ATQCUS3761,September,Others,Net Banking,96
+ATQCUS3874,August,Groceries,Credit Card,222
+ATQCUS3592,October,Health & Wellness,Credit Card,339
+ATQCUS0988,September,Groceries,Net Banking,731
+ATQCUS3203,September,Entertainment,Debit Card,1464
+ATQCUS2633,July,Entertainment,Net Banking,78
+ATQCUS1458,September,Entertainment,Debit Card,324
+ATQCUS3802,October,Health & Wellness,Credit Card,549
+ATQCUS3717,August,Groceries,UPI,1103
+ATQCUS1438,July,Apparel,Net Banking,50
+ATQCUS0922,May,Entertainment,Credit Card,1085
+ATQCUS1245,September,Health & Wellness,Debit Card,1197
+ATQCUS1728,August,Entertainment,UPI,239
+ATQCUS0817,June,Others,Net Banking,37
+ATQCUS3896,August,Health & Wellness,Credit Card,1297
+ATQCUS0506,August,Travel,Net Banking,198
+ATQCUS0207,July,Health & Wellness,Net Banking,118
+ATQCUS3725,May,Bills,Debit Card,1596
+ATQCUS1646,July,Entertainment,Net Banking,62
+ATQCUS2646,September,Entertainment,Net Banking,221
+ATQCUS0334,August,Groceries,UPI,3092
+ATQCUS1901,June,Entertainment,Credit Card,328
+ATQCUS3090,August,Food,Debit Card,403
+ATQCUS0921,July,Apparel,Debit Card,238
+ATQCUS1785,September,Food,Debit Card,497
+ATQCUS2017,September,Electronics,Credit Card,972
+ATQCUS3817,June,Groceries,Debit Card,257
+ATQCUS1197,October,Travel,Debit Card,604
+ATQCUS3061,September,Entertainment,Credit Card,203
+ATQCUS2408,May,Apparel,Debit Card,88
+ATQCUS1423,September,Others,Credit Card,198
+ATQCUS2350,October,Health & Wellness,Debit Card,523
+ATQCUS3475,May,Food,Net Banking,142
+ATQCUS2323,May,Health & Wellness,UPI,735
+ATQCUS0660,June,Health & Wellness,Debit Card,131
+ATQCUS1049,May,Food,Net Banking,85
+ATQCUS1161,October,Travel,UPI,694
+ATQCUS2101,July,Others,Net Banking,143
+ATQCUS2027,May,Entertainment,Debit Card,348
+ATQCUS3182,October,Travel,Net Banking,82
+ATQCUS3671,August,Bills,Credit Card,4469
+ATQCUS3106,May,Apparel,UPI,108
+ATQCUS2877,July,Bills,UPI,227
+ATQCUS3643,July,Groceries,Credit Card,967
+ATQCUS2388,June,Others,Debit Card,135
+ATQCUS3940,September,Bills,Net Banking,611
+ATQCUS0972,May,Entertainment,Credit Card,508
+ATQCUS2763,June,Others,Debit Card,153
+ATQCUS0180,June,Health & Wellness,Debit Card,238
+ATQCUS1388,August,Others,Debit Card,249
+ATQCUS2096,June,Others,Debit Card,219
+ATQCUS2501,October,Entertainment,Debit Card,157
+ATQCUS3500,July,Groceries,UPI,2886
+ATQCUS1067,September,Groceries,Credit Card,3108
+ATQCUS0201,September,Travel,Debit Card,336
+ATQCUS0683,July,Travel,UPI,389
+ATQCUS3412,May,Groceries,Debit Card,272
+ATQCUS1507,September,Health & Wellness,Net Banking,230
+ATQCUS0980,September,Electronics,Net Banking,496
+ATQCUS1991,September,Travel,Credit Card,824
+ATQCUS0793,October,Bills,Debit Card,1366
+ATQCUS3177,October,Food,UPI,631
+ATQCUS1366,June,Health & Wellness,UPI,379
+ATQCUS2899,September,Food,Debit Card,571
+ATQCUS1447,August,Bills,Net Banking,764
+ATQCUS3028,August,Apparel,Net Banking,314
+ATQCUS2871,May,Travel,Net Banking,90
+ATQCUS3869,June,Entertainment,Debit Card,283
+ATQCUS3589,June,Travel,Net Banking,93
+ATQCUS1519,September,Others,Net Banking,32
+ATQCUS2421,June,Apparel,UPI,228
+ATQCUS2041,June,Food,Credit Card,376
+ATQCUS3055,June,Electronics,UPI,261
+ATQCUS1529,May,Apparel,Net Banking,69
+ATQCUS0290,May,Travel,Debit Card,284
+ATQCUS3953,September,Health & Wellness,Credit Card,1890
+ATQCUS3209,July,Electronics,Debit Card,712
+ATQCUS3392,August,Food,UPI,407
+ATQCUS3245,August,Travel,Debit Card,229
+ATQCUS3098,June,Electronics,Credit Card,669
+ATQCUS1479,October,Travel,Credit Card,437
+ATQCUS1100,July,Health & Wellness,Debit Card,1286
+ATQCUS2854,August,Entertainment,Net Banking,47
+ATQCUS1026,October,Others,UPI,216
+ATQCUS1910,August,Travel,Debit Card,504
+ATQCUS2989,July,Health & Wellness,Net Banking,544
+ATQCUS3056,September,Apparel,Debit Card,1000
+ATQCUS0895,August,Entertainment,Debit Card,1074
+ATQCUS1967,October,Food,UPI,300
+ATQCUS0235,August,Apparel,Debit Card,295
+ATQCUS0259,July,Bills,Debit Card,745
+ATQCUS1580,August,Health & Wellness,Debit Card,368
+ATQCUS1208,May,Groceries,Credit Card,819
+ATQCUS1915,July,Health & Wellness,Debit Card,470
+ATQCUS0628,May,Others,Debit Card,83
+ATQCUS0963,June,Bills,Credit Card,2183
+ATQCUS1637,May,Others,UPI,61
+ATQCUS1856,October,Electronics,Debit Card,501
+ATQCUS0863,October,Travel,Credit Card,688
+ATQCUS2326,September,Health & Wellness,UPI,1102
+ATQCUS2815,June,Entertainment,Net Banking,55
+ATQCUS2754,September,Food,Net Banking,100
+ATQCUS3129,June,Entertainment,Credit Card,127
+ATQCUS0065,October,Electronics,Net Banking,363
+ATQCUS2745,June,Groceries,Credit Card,433
+ATQCUS1178,June,Entertainment,Credit Card,377
+ATQCUS0680,July,Groceries,Credit Card,1602
+ATQCUS3339,September,Entertainment,Credit Card,1077
+ATQCUS2971,October,Bills,UPI,881
+ATQCUS0656,May,Food,Debit Card,91
+ATQCUS3606,September,Electronics,UPI,788
+ATQCUS1060,July,Food,Net Banking,118
+ATQCUS0936,August,Health & Wellness,Debit Card,1610
+ATQCUS3445,May,Electronics,Net Banking,85
+ATQCUS0679,September,Others,Debit Card,61
+ATQCUS1128,August,Bills,UPI,1459
+ATQCUS0515,June,Food,Credit Card,553
+ATQCUS1375,May,Groceries,UPI,1246
+ATQCUS3596,July,Travel,Credit Card,1332
+ATQCUS3630,May,Travel,Net Banking,76
+ATQCUS2207,May,Food,Net Banking,272
+ATQCUS2148,October,Travel,Debit Card,709
+ATQCUS1731,August,Others,Net Banking,111
+ATQCUS4000,September,Bills,Credit Card,1038
+ATQCUS0896,July,Travel,Debit Card,1040
+ATQCUS3543,August,Apparel,UPI,298
+ATQCUS1349,May,Groceries,Debit Card,982
+ATQCUS1716,August,Health & Wellness,Debit Card,702
+ATQCUS3127,June,Health & Wellness,Debit Card,598
+ATQCUS1454,October,Apparel,Net Banking,90
+ATQCUS3138,June,Others,UPI,292
+ATQCUS2616,October,Groceries,Net Banking,187
+ATQCUS1624,July,Food,Debit Card,347
+ATQCUS3032,September,Health & Wellness,Credit Card,2882
+ATQCUS0220,June,Entertainment,Debit Card,400
+ATQCUS3311,July,Electronics,Debit Card,815
+ATQCUS3472,July,Electronics,UPI,1632
+ATQCUS0554,August,Apparel,Net Banking,45
+ATQCUS2168,October,Others,Debit Card,108
+ATQCUS3860,August,Travel,Debit Card,151
+ATQCUS1506,July,Food,UPI,355
+ATQCUS3611,July,Others,Debit Card,70
+ATQCUS2320,August,Travel,UPI,1008
+ATQCUS2263,August,Entertainment,Net Banking,65
+ATQCUS3111,August,Groceries,Credit Card,244
+ATQCUS1815,July,Travel,Net Banking,616
+ATQCUS3092,August,Travel,UPI,658
+ATQCUS3993,September,Travel,Debit Card,369
+ATQCUS0681,October,Apparel,Credit Card,238
+ATQCUS3430,October,Bills,Debit Card,187
+ATQCUS2012,October,Entertainment,UPI,1463
+ATQCUS3195,June,Bills,UPI,224
+ATQCUS2918,October,Entertainment,Credit Card,187
+ATQCUS1341,June,Apparel,Debit Card,158
+ATQCUS2324,July,Bills,Credit Card,701
+ATQCUS2824,May,Groceries,Credit Card,309
+ATQCUS1648,October,Travel,Credit Card,542
+ATQCUS1638,May,Apparel,UPI,80
+ATQCUS2029,June,Food,Credit Card,860
+ATQCUS3011,October,Apparel,Net Banking,338
+ATQCUS0242,September,Entertainment,Credit Card,1667
+ATQCUS0410,September,Travel,UPI,924
+ATQCUS3650,September,Travel,UPI,979
+ATQCUS2222,September,Apparel,Debit Card,251
+ATQCUS1747,October,Groceries,Credit Card,1834
+ATQCUS0796,June,Health & Wellness,Credit Card,567
+ATQCUS2608,May,Groceries,Net Banking,258
+ATQCUS1427,May,Electronics,UPI,507
+ATQCUS2609,June,Electronics,UPI,938
+ATQCUS1869,May,Food,UPI,217
+ATQCUS0345,May,Food,UPI,494
+ATQCUS2850,May,Apparel,Net Banking,83
+ATQCUS1611,August,Travel,Net Banking,176
+ATQCUS2122,July,Travel,Credit Card,1289
+ATQCUS1219,September,Entertainment,Debit Card,654
+ATQCUS3891,June,Bills,Credit Card,212
+ATQCUS2432,August,Health & Wellness,Debit Card,356
+ATQCUS0129,June,Bills,Credit Card,5262
+ATQCUS0756,July,Others,Debit Card,47
+ATQCUS2412,October,Entertainment,Net Banking,51
+ATQCUS1199,June,Groceries,Debit Card,808
+ATQCUS1743,August,Apparel,Credit Card,467
+ATQCUS2558,August,Apparel,Net Banking,322
+ATQCUS1573,August,Travel,UPI,342
+ATQCUS1437,September,Bills,Credit Card,1921
+ATQCUS1348,August,Travel,UPI,690
+ATQCUS0997,September,Apparel,Net Banking,115
+ATQCUS0256,October,Groceries,UPI,2225
+ATQCUS3553,June,Bills,UPI,1169
+ATQCUS2870,June,Apparel,Debit Card,318
+ATQCUS1225,August,Others,Net Banking,131
+ATQCUS2150,August,Entertainment,Credit Card,538
+ATQCUS1340,May,Health & Wellness,Credit Card,536
+ATQCUS1899,June,Travel,UPI,269
+ATQCUS2438,July,Entertainment,Credit Card,181
+ATQCUS1262,July,Health & Wellness,Debit Card,698
+ATQCUS2788,August,Entertainment,Net Banking,87
+ATQCUS0708,October,Electronics,Credit Card,1910
+ATQCUS3799,October,Entertainment,Debit Card,367
+ATQCUS0973,June,Health & Wellness,Net Banking,200
+ATQCUS1439,August,Electronics,Debit Card,556
+ATQCUS3105,August,Travel,UPI,276
+ATQCUS3990,August,Travel,Net Banking,177
+ATQCUS1007,September,Health & Wellness,Debit Card,820
+ATQCUS3418,August,Others,Credit Card,318
+ATQCUS1902,June,Travel,Net Banking,381
+ATQCUS3594,October,Food,Net Banking,93
+ATQCUS0317,September,Apparel,Net Banking,175
+ATQCUS0581,August,Bills,Net Banking,317
+ATQCUS0880,October,Health & Wellness,Credit Card,300
+ATQCUS1868,August,Food,Net Banking,331
+ATQCUS2510,August,Food,Credit Card,307
+ATQCUS0038,July,Electronics,Credit Card,813
+ATQCUS0716,May,Health & Wellness,Credit Card,183
+ATQCUS2491,August,Health & Wellness,Credit Card,1132
+ATQCUS2176,June,Groceries,Credit Card,999
+ATQCUS1031,June,Health & Wellness,Net Banking,185
+ATQCUS0101,October,Entertainment,Net Banking,284
+ATQCUS0875,July,Electronics,Debit Card,431
+ATQCUS0901,June,Health & Wellness,Net Banking,874
+ATQCUS2545,October,Others,Debit Card,278
+ATQCUS3146,June,Others,Credit Card,207
+ATQCUS1189,October,Health & Wellness,Net Banking,345
+ATQCUS2622,October,Groceries,Debit Card,419
+ATQCUS2304,September,Apparel,Debit Card,237
+ATQCUS0578,September,Travel,Debit Card,298
+ATQCUS3806,May,Others,Debit Card,118
+ATQCUS2997,September,Food,Credit Card,552
+ATQCUS1072,June,Travel,Net Banking,405
+ATQCUS2475,October,Apparel,Debit Card,454
+ATQCUS1657,May,Food,Credit Card,878
+ATQCUS0094,October,Bills,Net Banking,45
+ATQCUS2676,May,Electronics,Credit Card,828
+ATQCUS3097,June,Food,UPI,345
+ATQCUS2336,August,Groceries,Debit Card,486
+ATQCUS0262,August,Entertainment,UPI,660
+ATQCUS0364,October,Electronics,Debit Card,459
+ATQCUS1252,June,Food,UPI,358
+ATQCUS2105,September,Electronics,Credit Card,2186
+ATQCUS3359,August,Electronics,Net Banking,239
+ATQCUS1552,October,Health & Wellness,UPI,688
+ATQCUS0942,September,Bills,Net Banking,1291
+ATQCUS1746,May,Others,Net Banking,76
+ATQCUS1499,October,Entertainment,Debit Card,297
+ATQCUS1557,July,Health & Wellness,UPI,337
+ATQCUS2942,July,Food,UPI,448
+ATQCUS3364,May,Entertainment,UPI,1520
+ATQCUS1017,September,Electronics,UPI,1475
+ATQCUS1131,July,Food,UPI,560
+ATQCUS3366,June,Electronics,UPI,946
+ATQCUS1598,August,Groceries,Debit Card,1277
+ATQCUS0279,August,Entertainment,UPI,701
+ATQCUS2395,September,Others,UPI,120
+ATQCUS1167,September,Health & Wellness,Debit Card,637
+ATQCUS3067,September,Apparel,Debit Card,614
+ATQCUS2297,July,Health & Wellness,UPI,1562
+ATQCUS1158,May,Entertainment,UPI,273
+ATQCUS3689,May,Groceries,Debit Card,1127
+ATQCUS2995,May,Bills,Debit Card,842
+ATQCUS3943,September,Apparel,UPI,806
+ATQCUS2580,May,Travel,Debit Card,491
+ATQCUS0066,September,Bills,Net Banking,167
+ATQCUS2058,May,Apparel,UPI,831
+ATQCUS2456,June,Health & Wellness,Credit Card,877
+ATQCUS3722,August,Health & Wellness,Debit Card,517
+ATQCUS3460,July,Others,Credit Card,456
+ATQCUS0178,October,Others,Debit Card,126
+ATQCUS1426,May,Entertainment,UPI,109
+ATQCUS3280,June,Electronics,UPI,1064
+ATQCUS0682,October,Bills,Debit Card,664
+ATQCUS0661,October,Entertainment,Credit Card,424
+ATQCUS0130,June,Bills,Debit Card,1656
+ATQCUS2232,September,Travel,Debit Card,471
+ATQCUS0931,July,Entertainment,Debit Card,795
+ATQCUS0814,May,Travel,Debit Card,321
+ATQCUS0183,May,Electronics,Credit Card,1522
+ATQCUS0939,October,Food,UPI,1264
+ATQCUS3900,October,Health & Wellness,Debit Card,500
+ATQCUS0511,May,Apparel,UPI,89
+ATQCUS3839,May,Apparel,Credit Card,1085
+ATQCUS3746,July,Others,Credit Card,320
+ATQCUS3039,May,Bills,Net Banking,293
+ATQCUS2924,August,Apparel,Debit Card,333
+ATQCUS3281,October,Entertainment,UPI,1329
+ATQCUS3766,September,Apparel,Net Banking,614
+ATQCUS3358,October,Groceries,UPI,521
+ATQCUS0474,October,Groceries,Debit Card,1839
+ATQCUS1539,October,Health & Wellness,Net Banking,247
+ATQCUS1360,October,Electronics,UPI,1020
+ATQCUS2934,June,Apparel,UPI,173
+ATQCUS2282,September,Food,Credit Card,1517
+ATQCUS1623,May,Groceries,Net Banking,259
+ATQCUS2802,August,Bills,Credit Card,2767
+ATQCUS2379,July,Travel,Debit Card,525
+ATQCUS0701,May,Entertainment,Net Banking,79
+ATQCUS0353,October,Groceries,Debit Card,1062
+ATQCUS3136,June,Others,Credit Card,95
+ATQCUS2929,October,Health & Wellness,Credit Card,1633
+ATQCUS2210,October,Electronics,Credit Card,1361
+ATQCUS0789,September,Food,Debit Card,352
+ATQCUS3789,July,Bills,Credit Card,186
+ATQCUS0434,October,Apparel,Net Banking,36
+ATQCUS3704,June,Travel,UPI,500
+ATQCUS2473,May,Food,Credit Card,997
+ATQCUS2307,May,Health & Wellness,Net Banking,183
+ATQCUS2419,July,Groceries,Debit Card,337
+ATQCUS3994,October,Electronics,Net Banking,81
+ATQCUS1286,July,Food,UPI,498
+ATQCUS1903,May,Food,UPI,285
+ATQCUS2061,August,Apparel,UPI,722
+ATQCUS1218,July,Bills,Net Banking,821
+ATQCUS1924,October,Apparel,Net Banking,55
+ATQCUS3354,October,Entertainment,Credit Card,1093
+ATQCUS3101,June,Bills,Credit Card,447
+ATQCUS2896,October,Entertainment,Net Banking,100
+ATQCUS0944,July,Electronics,Credit Card,4444
+ATQCUS2488,May,Health & Wellness,Net Banking,109
+ATQCUS2199,September,Food,Credit Card,2101
+ATQCUS2205,October,Electronics,Debit Card,426
+ATQCUS1510,June,Others,UPI,74
+ATQCUS3238,August,Others,UPI,119
+ATQCUS0926,August,Groceries,Debit Card,2347
+ATQCUS0237,June,Bills,Debit Card,1048
+ATQCUS2429,May,Health & Wellness,Net Banking,81
+ATQCUS2613,August,Health & Wellness,UPI,1715
+ATQCUS1686,August,Others,Credit Card,223
+ATQCUS2791,May,Groceries,UPI,705
+ATQCUS3715,August,Others,Credit Card,385
+ATQCUS0149,May,Groceries,Net Banking,549
+ATQCUS1511,July,Food,UPI,172
+ATQCUS2521,August,Bills,UPI,259
+ATQCUS1087,June,Groceries,Net Banking,468
+ATQCUS3239,May,Others,UPI,160
+ATQCUS2203,September,Travel,Credit Card,3090
+ATQCUS1780,June,Health & Wellness,UPI,445
+ATQCUS1113,July,Food,UPI,399
+ATQCUS3754,September,Travel,Debit Card,378
+ATQCUS1523,September,Entertainment,Debit Card,534
+ATQCUS1106,October,Electronics,UPI,1209
+ATQCUS0383,June,Others,UPI,79
+ATQCUS2774,October,Bills,Net Banking,305
+ATQCUS1556,July,Apparel,Net Banking,41
+ATQCUS1585,August,Electronics,Credit Card,1544
+ATQCUS0402,July,Apparel,Net Banking,86
+ATQCUS0275,September,Health & Wellness,Debit Card,253
+ATQCUS1457,August,Food,Net Banking,166
+ATQCUS1353,July,Food,Net Banking,145
+ATQCUS0748,May,Travel,Credit Card,481
+ATQCUS2191,September,Health & Wellness,Debit Card,1160
+ATQCUS1324,October,Apparel,Credit Card,201
+ATQCUS0226,May,Food,Debit Card,267
+ATQCUS3783,October,Health & Wellness,UPI,705
+ATQCUS0536,August,Travel,UPI,890
+ATQCUS0752,June,Travel,UPI,227
+ATQCUS1401,September,Entertainment,Credit Card,484
+ATQCUS2673,October,Groceries,Debit Card,573
+ATQCUS2349,June,Food,UPI,316
+ATQCUS2200,June,Food,Credit Card,682
+ATQCUS3309,October,Groceries,Debit Card,469
+ATQCUS1851,September,Travel,Debit Card,925
+ATQCUS2108,September,Bills,Credit Card,3583
+ATQCUS3315,September,Food,Net Banking,343
+ATQCUS0696,June,Entertainment,Credit Card,492
+ATQCUS0567,August,Apparel,Credit Card,270
+ATQCUS3093,August,Others,Credit Card,279
+ATQCUS1827,July,Bills,Net Banking,1291
+ATQCUS2453,June,Health & Wellness,Debit Card,465
+ATQCUS0460,August,Electronics,UPI,1732
+ATQCUS1644,September,Bills,Net Banking,564
+ATQCUS1919,May,Food,UPI,213
+ATQCUS3213,September,Health & Wellness,UPI,514
+ATQCUS2272,October,Travel,Debit Card,524
+ATQCUS2654,May,Apparel,Credit Card,1143
+ATQCUS2252,September,Bills,Credit Card,1469
+ATQCUS3686,June,Electronics,UPI,953
+ATQCUS1273,August,Travel,Net Banking,261
+ATQCUS1390,August,Groceries,UPI,1682
+ATQCUS2642,June,Bills,Debit Card,2468
+ATQCUS1502,June,Food,UPI,400
+ATQCUS3525,May,Food,Debit Card,277
+ATQCUS1715,June,Health & Wellness,UPI,346
+ATQCUS2881,October,Health & Wellness,UPI,442
+ATQCUS3077,August,Electronics,Credit Card,290
+ATQCUS1820,September,Travel,Credit Card,2524
+ATQCUS0999,October,Electronics,Net Banking,432
+ATQCUS3767,August,Food,Credit Card,782
+ATQCUS0087,July,Entertainment,Credit Card,1822
+ATQCUS2259,August,Groceries,Credit Card,676
+ATQCUS2531,May,Food,UPI,935
+ATQCUS3668,October,Bills,Credit Card,6755
+ATQCUS0952,May,Entertainment,UPI,282
+ATQCUS3782,August,Food,Net Banking,223
+ATQCUS0384,October,Groceries,Net Banking,333
+ATQCUS0443,October,Groceries,UPI,1598
+ATQCUS0804,August,Entertainment,Debit Card,236
+ATQCUS3924,August,Others,Net Banking,58
+ATQCUS1929,October,Electronics,Net Banking,324
+ATQCUS0131,August,Bills,Debit Card,1953
+ATQCUS3908,June,Food,Credit Card,535
+ATQCUS3476,May,Health & Wellness,Credit Card,700
+ATQCUS1452,June,Food,UPI,359
+ATQCUS3355,October,Electronics,Credit Card,936
+ATQCUS0624,August,Health & Wellness,UPI,385
+ATQCUS1680,August,Groceries,UPI,749
+ATQCUS2009,July,Electronics,Credit Card,941
+ATQCUS0051,June,Electronics,Net Banking,253
+ATQCUS0941,July,Electronics,UPI,1661
+ATQCUS3654,June,Groceries,Credit Card,973
+ATQCUS1352,May,Entertainment,Net Banking,96
+ATQCUS3082,May,Bills,Debit Card,455
+ATQCUS1362,September,Travel,Debit Card,733
+ATQCUS3966,June,Health & Wellness,Debit Card,761
+ATQCUS2883,June,Bills,Debit Card,557
+ATQCUS1816,July,Electronics,Debit Card,651
+ATQCUS2216,September,Bills,Debit Card,1337
+ATQCUS1082,May,Groceries,UPI,1366
+ATQCUS2992,May,Electronics,Net Banking,273
+ATQCUS3969,June,Apparel,Credit Card,713
+ATQCUS2901,October,Travel,Debit Card,660
+ATQCUS2775,September,Apparel,Debit Card,501
+ATQCUS3130,August,Food,Debit Card,356
+ATQCUS1691,May,Bills,UPI,906
+ATQCUS1198,August,Groceries,Net Banking,438
+ATQCUS2674,May,Bills,Debit Card,644
+ATQCUS1207,July,Electronics,Credit Card,1361
+ATQCUS3456,May,Travel,Debit Card,414
+ATQCUS3159,September,Health & Wellness,Debit Card,416
+ATQCUS0978,July,Food,Credit Card,588
+ATQCUS2614,August,Entertainment,Net Banking,83
+ATQCUS2435,September,Health & Wellness,Net Banking,141
+ATQCUS3762,August,Entertainment,UPI,1143
+ATQCUS0858,September,Bills,Debit Card,787
+ATQCUS3778,June,Electronics,UPI,374
+ATQCUS2902,June,Apparel,UPI,410
+ATQCUS3961,July,Food,UPI,959
+ATQCUS1655,October,Bills,Credit Card,4586
+ATQCUS1051,July,Apparel,Credit Card,159
+ATQCUS0459,May,Electronics,Credit Card,2449
+ATQCUS1970,September,Groceries,Net Banking,468
+ATQCUS2081,May,Electronics,Credit Card,1243
+ATQCUS3007,October,Health & Wellness,Debit Card,1203
+ATQCUS2515,July,Health & Wellness,Net Banking,199
+ATQCUS1089,September,Food,UPI,1312
+ATQCUS1095,July,Health & Wellness,UPI,942
+ATQCUS1984,October,Bills,Debit Card,900
+ATQCUS3885,August,Entertainment,Debit Card,257
+ATQCUS2153,October,Food,Credit Card,458
+ATQCUS1689,September,Health & Wellness,Credit Card,1007
+ATQCUS0473,July,Entertainment,Debit Card,321
+ATQCUS3041,July,Bills,Debit Card,860
+ATQCUS2757,September,Bills,UPI,898
+ATQCUS0637,May,Bills,Debit Card,806
+ATQCUS3350,September,Apparel,Debit Card,304
+ATQCUS0252,August,Others,Credit Card,166
+ATQCUS1151,August,Travel,UPI,623
+ATQCUS0268,July,Electronics,Credit Card,1253
+ATQCUS2317,August,Bills,Credit Card,2210
+ATQCUS0528,July,Others,Credit Card,267
+ATQCUS3427,May,Bills,UPI,179
+ATQCUS2046,June,Health & Wellness,Credit Card,920
+ATQCUS2852,June,Health & Wellness,Debit Card,956
+ATQCUS3421,June,Bills,Credit Card,421
+ATQCUS3282,September,Others,Net Banking,109
+ATQCUS1817,October,Electronics,Debit Card,796
+ATQCUS1465,October,Electronics,Credit Card,731
+ATQCUS2719,July,Apparel,Net Banking,232
+ATQCUS3820,July,Food,Net Banking,251
+ATQCUS1385,June,Electronics,UPI,1231
+ATQCUS3114,July,Travel,Debit Card,354
+ATQCUS0467,October,Bills,UPI,1950
+ATQCUS1241,June,Apparel,Debit Card,372
+ATQCUS2238,August,Electronics,Net Banking,123
+ATQCUS2311,May,Electronics,Debit Card,296
+ATQCUS1299,September,Bills,Net Banking,674
+ATQCUS2943,August,Travel,Net Banking,140
+ATQCUS2913,June,Travel,Debit Card,677
+ATQCUS3384,June,Electronics,Debit Card,424
+ATQCUS3495,October,Groceries,UPI,1477
+ATQCUS3330,September,Travel,Credit Card,591
+ATQCUS3587,July,Health & Wellness,Credit Card,215
+ATQCUS2329,August,Groceries,Net Banking,185
+ATQCUS2246,August,Others,Debit Card,114
+ATQCUS2147,May,Others,UPI,224
+ATQCUS2848,June,Groceries,Debit Card,248
+ATQCUS0429,October,Health & Wellness,Debit Card,175
+ATQCUS1879,July,Health & Wellness,Debit Card,633
+ATQCUS0024,June,Apparel,Debit Card,349
+ATQCUS3279,May,Bills,Net Banking,76
+ATQCUS1849,August,Food,Credit Card,693
+ATQCUS3243,July,Groceries,Credit Card,334
+ATQCUS0597,July,Entertainment,Credit Card,711
+ATQCUS3647,June,Groceries,UPI,825
+ATQCUS2967,July,Groceries,Net Banking,450
+ATQCUS2981,August,Entertainment,Net Banking,73
+ATQCUS2389,May,Bills,Debit Card,742
+ATQCUS0986,July,Travel,Net Banking,155
+ATQCUS2294,May,Apparel,UPI,331
+ATQCUS2988,September,Apparel,UPI,472
+ATQCUS3792,May,Food,Credit Card,398
+ATQCUS3712,October,Electronics,Credit Card,1075
+ATQCUS0617,August,Apparel,Credit Card,252
+ATQCUS1545,July,Electronics,Net Banking,418
+ATQCUS0210,August,Others,Credit Card,242
+ATQCUS1043,May,Food,UPI,468
+ATQCUS2783,June,Food,Debit Card,397
+ATQCUS2386,September,Electronics,UPI,739
+ATQCUS2306,August,Electronics,Debit Card,357
+ATQCUS0549,August,Food,Debit Card,270
+ATQCUS0124,July,Groceries,UPI,2616
+ATQCUS3751,October,Health & Wellness,Credit Card,1560
+ATQCUS1779,September,Entertainment,Net Banking,522
+ATQCUS1436,July,Apparel,Credit Card,216
+ATQCUS2031,May,Food,UPI,1090
+ATQCUS0080,September,Food,Credit Card,430
+ATQCUS2353,July,Entertainment,UPI,262
+ATQCUS0435,June,Groceries,Debit Card,851
+ATQCUS0347,July,Groceries,Net Banking,635
+ATQCUS1942,July,Others,Debit Card,56
+ATQCUS0497,August,Travel,Debit Card,411
+ATQCUS3779,September,Electronics,Debit Card,257
+ATQCUS1015,June,Entertainment,UPI,665
+ATQCUS1613,September,Others,Net Banking,67
+ATQCUS2042,October,Health & Wellness,Net Banking,365
+ATQCUS1367,September,Travel,Credit Card,2051
+ATQCUS0933,June,Food,Net Banking,256
+ATQCUS2138,June,Electronics,Credit Card,792
+ATQCUS2312,September,Entertainment,Net Banking,81
+ATQCUS3884,October,Apparel,Net Banking,219
+ATQCUS0869,May,Travel,Net Banking,77
+ATQCUS0882,October,Travel,UPI,334
+ATQCUS2117,September,Health & Wellness,Net Banking,203
+ATQCUS3016,July,Travel,UPI,712
+ATQCUS0470,August,Health & Wellness,UPI,368
+ATQCUS2201,July,Others,UPI,234
+ATQCUS3821,September,Food,Credit Card,440
+ATQCUS3749,July,Entertainment,Net Banking,320
+ATQCUS2124,September,Entertainment,UPI,400
+ATQCUS1354,July,Health & Wellness,Net Banking,258
+ATQCUS1736,September,Entertainment,Credit Card,553
+ATQCUS0718,October,Electronics,UPI,889
+ATQCUS1737,May,Electronics,UPI,430
+ATQCUS0243,September,Apparel,UPI,334
+ATQCUS0061,June,Entertainment,Net Banking,364
+ATQCUS2717,July,Health & Wellness,Net Banking,738
+ATQCUS3112,May,Electronics,Net Banking,94
+ATQCUS1490,June,Travel,Net Banking,100
+ATQCUS2360,August,Food,Net Banking,267
+ATQCUS3772,September,Travel,UPI,495
+ATQCUS1846,May,Entertainment,Credit Card,324
+ATQCUS0657,September,Groceries,Credit Card,995
+ATQCUS3349,May,Others,Credit Card,83
+ATQCUS0954,May,Electronics,UPI,831
+ATQCUS1176,September,Others,Net Banking,116
+ATQCUS2993,June,Entertainment,Credit Card,367
+ATQCUS2403,May,Bills,Debit Card,191
+ATQCUS2211,June,Others,Debit Card,143
+ATQCUS0295,October,Electronics,Credit Card,1173
+ATQCUS3730,June,Apparel,Credit Card,482
+ATQCUS2111,September,Food,UPI,1475
+ATQCUS0023,May,Bills,Credit Card,357
+ATQCUS0409,October,Travel,Credit Card,1428
+ATQCUS3578,June,Bills,UPI,1377
+ATQCUS2539,August,Food,UPI,1060
+ATQCUS2357,July,Travel,Net Banking,280
+ATQCUS1814,July,Food,UPI,511
+ATQCUS0890,June,Apparel,Net Banking,128
